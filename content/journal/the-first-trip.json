@@ -1,0 +1,137 @@
+{
+  "image": "packing-preview.webp",
+  "editions": {
+    "en": {
+      "title": "The first trip starts in the trunk",
+      "summary": "How a packing puzzle became a night at camp.",
+      "body": [
+        "We began with an empty trunk and a tent that was just one turn away from fitting. Finding the right spot felt good. We wanted it to matter after the car was packed, too.",
+        "What you bring now shapes the trip. With a camp stove, you can make coffee in the morning. Pack a lantern and you can light it at dusk. We’re drawing those little moments in warm colors as we build the first release."
+      ],
+      "alt": "Packing concept with camping gear on a trunk grid",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "ko": {
+      "title": "첫 캠핑은 트렁크에서 시작됩니다",
+      "summary": "짐 싸기 퍼즐이 캠핑장의 하룻밤으로 이어진 이야기.",
+      "body": [
+        "빈 트렁크와 한 번만 돌리면 들어갈 것 같은 텐트에서 시작했어요. 빈칸에 꼭 맞는 자리를 찾는 게 재미있었고, 그 선택이 캠핑장에서도 이어지면 좋겠다고 생각했어요.",
+        "이제 무엇을 싣느냐에 따라 여행이 달라져요. 버너를 실으면 아침에 커피를 내리고, 랜턴을 챙기면 저녁에 불을 밝힐 수 있어요. 첫 출시를 준비하며 그런 작은 순간들을 따뜻한 색으로 그리고 있어요."
+      ],
+      "alt": "트렁크 격자에 캠핑 장비를 배치하는 짐 싸기 시안",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "ja": {
+      "title": "最初のキャンプはトランクから",
+      "summary": "荷造りパズルが、キャンプ場での一晩につながるまで。",
+      "body": [
+        "最初にあったのは、空っぽのトランクと、もう一度回せば入りそうなテントでした。ぴったり収まる場所を探すのは楽しい。その選択をキャンプ場にも持っていこうと考えました。",
+        "積んだ道具で旅が変わります。バーナーがあれば朝にコーヒーを淹れ、ランタンがあれば、日が暮れるころに明かりを灯せます。初リリースに向けて、そんな小さなひとときを温かな色で描いています。"
+      ],
+      "alt": "トランクのマスにキャンプ道具を並べた荷造りの画面案",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "zh-Hant": {
+      "title": "第一趟露營，從後車廂開始",
+      "summary": "從後車廂裡的收納謎題，到營地的一夜。",
+      "body": [
+        "一開始只有一個空後車廂，和一頂好像再轉一下就放得進去的帳篷。找到剛剛好的位置很有趣，我們也希望這個選擇到了營地還有用。",
+        "帶什麼裝備，決定這趟旅程怎麼過。帶了爐具，早上就能煮咖啡。騰出空間放營燈，傍晚就能點亮它。我們正為首發版本用暖色畫下這些小小的時刻。"
+      ],
+      "alt": "將露營裝備放進後車廂格子的收納畫面設計稿",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "es": {
+      "title": "El primer viaje empieza en el maletero",
+      "summary": "Cómo un puzle de equipaje se convirtió en una noche de acampada.",
+      "body": [
+        "Empezamos con un maletero vacío y una tienda que encajaba con solo un giro más. Encontrar su sitio resultaba divertido. Queríamos que esa decisión también contara al llegar al campamento.",
+        "Lo que llevas marca el viaje. Con un hornillo puedes preparar café por la mañana. Si haces sitio para un farol, podrás encenderlo al anochecer. Estamos dibujando esos pequeños momentos con colores cálidos para el lanzamiento."
+      ],
+      "alt": "Boceto de la cuadrícula del maletero con equipo de acampada",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "pt-BR": {
+      "title": "A primeira viagem começa no porta-malas",
+      "summary": "Como um quebra-cabeça de bagagem virou uma noite no acampamento.",
+      "body": [
+        "Começamos com um porta-malas vazio e uma barraca que caberia com mais um giro. Encontrar o lugar certo era divertido. Queríamos que essa escolha também fizesse diferença no acampamento.",
+        "O que você leva muda a viagem. Com um fogareiro, dá para fazer café de manhã. Se você levar uma lanterna de camping, pode acendê-la ao anoitecer. Estamos ilustrando esses pequenos momentos em cores quentes para o lançamento."
+      ],
+      "alt": "Esboço da grade do porta-malas com equipamentos de acampamento",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "fr": {
+      "title": "Le premier voyage commence dans le coffre",
+      "summary": "Comment un puzzle de rangement est devenu une nuit au camping.",
+      "body": [
+        "Tout a commencé avec un coffre vide et une tente qu’il suffisait de faire pivoter d’un quart de tour pour qu’elle rentre. Trouver sa place était déjà un plaisir. Nous voulions que ce choix compte aussi au camping.",
+        "Le matériel emporté change le séjour. Avec un réchaud, on peut faire du café le matin. Avec une lanterne, on peut s’éclairer le soir. Nous dessinons ces petits moments dans des couleurs chaudes pour la première version."
+      ],
+      "alt": "Maquette de la grille du coffre avec du matériel de camping",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "de": {
+      "title": "Die erste Reise beginnt im Kofferraum",
+      "summary": "Wie aus einem Packrätsel eine Nacht auf dem Campingplatz wurde.",
+      "body": [
+        "Am Anfang standen ein leerer Kofferraum und ein Zelt, das nur noch eine Drehung brauchte, um hineinzupassen. Den richtigen Platz zu finden machte Spaß. Diese Entscheidung sollte sich auch auf dem Campingplatz auszahlen.",
+        "Was du einpackst, bestimmt deinen Ausflug. Mit einem Kocher kannst du morgens Kaffee kochen. Packst du eine Laterne ein, kannst du sie abends anmachen. Für die erste Veröffentlichung zeichnen wir diese kleinen Momente in warmen Farben."
+      ],
+      "alt": "Entwurf des Kofferraumrasters mit Campingausrüstung",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "id": {
+      "title": "Perjalanan pertama dimulai dari bagasi",
+      "summary": "Dari teka-teki menata bagasi hingga semalam di perkemahan.",
+      "body": [
+        "Awalnya hanya ada bagasi kosong dan tenda yang akan muat jika diputar sekali lagi. Menemukan tempat yang pas terasa menyenangkan. Kami ingin pilihan itu juga berguna saat tiba di perkemahan.",
+        "Perlengkapan yang kamu bawa menentukan perjalananmu. Dengan kompor, kamu bisa membuat kopi di pagi hari. Jika membawa lentera, kamu bisa menyalakannya saat senja. Kami menggambar momen-momen kecil itu dengan warna hangat untuk rilis perdana."
+      ],
+      "alt": "Rancangan kisi bagasi dengan perlengkapan berkemah",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "th": {
+      "title": "ทริปแรกเริ่มที่ท้ายรถ",
+      "summary": "จากเกมจัดของสู่หนึ่งคืนที่ลานกางเต็นท์",
+      "body": [
+        "เราเริ่มจากท้ายรถที่ว่างเปล่ากับเต็นท์ที่หมุนอีกนิดก็ใส่ได้พอดี การหาช่องให้เต็นท์ลงพอดีเป็นเรื่องสนุก เราอยากให้การเลือกนั้นมีผลเมื่อไปถึงลานกางเต็นท์ด้วย",
+        "ของที่พกไปเปลี่ยนทริปของคุณ มีเตาก็ชงกาแฟตอนเช้าได้ ถ้าพกตะเกียงไปด้วย พอตกเย็นก็เปิดไฟได้ เรากำลังวาดช่วงเวลาเล็ก ๆ เหล่านี้ด้วยสีโทนอุ่นสำหรับการเปิดตัวครั้งแรก"
+      ],
+      "alt": "ภาพร่างช่องท้ายรถพร้อมอุปกรณ์ตั้งแคมป์",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "vi": {
+      "title": "Chuyến đi đầu tiên bắt đầu từ cốp xe",
+      "summary": "Từ câu đố xếp đồ đến một đêm ở khu cắm trại.",
+      "body": [
+        "Mọi thứ bắt đầu với một cốp xe trống và chiếc lều chỉ cần xoay thêm một lần là vừa. Tìm đúng chỗ cho nó thật thú vị. Chúng tôi muốn lựa chọn ấy cũng có ích khi đến nơi cắm trại.",
+        "Những món bạn mang theo sẽ định hình chuyến đi. Có bếp, bạn có thể pha cà phê vào buổi sáng. Nếu mang theo đèn cắm trại, bạn có thể bật đèn lúc chập tối. Chúng tôi đang vẽ những khoảnh khắc nhỏ ấy bằng gam màu ấm cho bản phát hành đầu tiên."
+      ],
+      "alt": "Bản phác thảo màn hình xếp đồ cắm trại vào các ô trong cốp xe",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    },
+    "tr": {
+      "title": "İlk yolculuk bagajda başlar",
+      "summary": "Bir eşya yerleştirme bulmacası nasıl kampta geçirilen bir geceye dönüştü?",
+      "body": [
+        "Her şey boş bir bagaj ve bir kez daha çevrilince sığacak bir çadırla başladı. Doğru yeri bulmak eğlenceliydi. Bu seçimin kamp alanında da işe yaramasını istedik.",
+        "Yanına aldıkların yolculuğunu şekillendiriyor. Kamp ocağın varsa sabah kahve yapabilirsin. Kamp fenerine yer açarsan akşam onu yakabilirsin. İlk sürüm için bu küçük anları sıcak renklerle çiziyoruz."
+      ],
+      "alt": "Bagaj ızgarasına kamp malzemelerinin yerleştirildiği ekran taslağı",
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-27"
+    }
+  }
+}

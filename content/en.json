@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Camping Pack Puzzle",
+  "nav": {
+    "": "Overview",
+    "journal": "Journal",
+    "play": "Release",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "menu": "Menu",
+    "footer": "Footer"
+  },
+  "home": {
+    "tagline": "Pack the trunk. Stay the night.",
+    "description": "Turn and fit your gear into the trunk grid, then set up camp with what you packed. Spend a night outdoors and collect gear for your next trip.",
+    "features_title": "From trunk to campsite",
+    "features": [
+      [
+        "Find the right fit",
+        "Rotate tents, chairs and other gear to fill the trunk. Make room for the items on your checklist."
+      ],
+      [
+        "Make camp your own",
+        "Set up the equipment you bring and discover 45 activities from the first pitch to the next morning. Be ready for rain, wind or snow."
+      ],
+      [
+        "Pack something new next time",
+        "Earn coins on your trips, then unlock new camping gear and vehicles."
+      ]
+    ],
+    "screens": [
+      "Packing screen concept",
+      "Campsite screen concept"
+    ],
+    "pricing": "Free to start. No ads. Optional in-app purchases."
+  },
+  "coming": "Coming soon",
+  "play": "Tentrunk is in development for iOS and Android. Store links will appear here when the game launches.",
+  "journal": {
+    "description": "Notes from the making of Tentrunk.",
+    "empty": "The first entry is on its way."
+  },
+  "contact": "Contact",
+  "privacy": {
+    "description": "How Tentrunk and this website handle data.",
+    "sections": [
+      [
+        "In the game",
+        "Tentrunk has no ads. ipe Studio does not collect personal information through the game. The game stores progress and settings on your device."
+      ],
+      [
+        "Cloud saves and leaderboards",
+        "If you use platform services, Apple handles iCloud saves and Game Center leaderboards on iOS. Google handles Play Games saves and leaderboards on Android. These services are subject to the providers’ policies."
+      ],
+      [
+        "Purchases",
+        "The four optional purchases are the Camper Van Pack, Autumn Camp, Vintage Car Customization and Full Camping Set. Apple or Google processes payments through its store. ipe Studio does not receive your payment card details."
+      ],
+      [
+        "On this website",
+        "The site remembers your language in your browser. GitHub Pages hosts the site and logs visitors’ IP addresses for security."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Terms for using Tentrunk, a game by ipe Studio.",
+    "sections": [
+      [
+        "Using the game",
+        "You may use the game for personal entertainment. ipe Studio and its licensors retain their rights in the game, artwork and audio."
+      ],
+      [
+        "Store purchases",
+        "The game is free to download, with optional in-app purchases. Payments and refund requests are handled by the store you used, under its terms and applicable law."
+      ],
+      [
+        "Availability",
+        "Game features and platform services may change. These terms do not limit any rights you have under applicable law."
+      ]
+    ]
+  }
+}

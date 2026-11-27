@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Puzzle de bagages pour le camping",
+  "nav": {
+    "": "Le jeu",
+    "journal": "Journal",
+    "play": "Sortie",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "menu": "Menu",
+    "footer": "Pied de page"
+  },
+  "home": {
+    "tagline": "Remplissez le coffre. Dormez au camping.",
+    "description": "Tournez votre matériel pour le faire entrer dans la grille du coffre, puis installez le camp avec ce que vous avez emporté. Passez une nuit dehors et collectionnez du matériel pour votre prochaine escapade.",
+    "features_title": "Du coffre au camping",
+    "features": [
+      [
+        "Trouvez la bonne place",
+        "Tournez les tentes, les chaises et le reste du matériel pour remplir le coffre. Gardez de la place pour les affaires de la liste."
+      ],
+      [
+        "Campez à votre façon",
+        "Installez votre matériel et découvrez 45 activités, du montage de la tente au petit matin. Préparez-vous à la pluie, au vent et à la neige."
+      ],
+      [
+        "Du matériel neuf pour la prochaine sortie",
+        "Gagnez des pièces en camping pour débloquer du matériel et des véhicules."
+      ]
+    ],
+    "screens": [
+      "Maquette de l’écran de rangement",
+      "Maquette de l’écran du camping"
+    ],
+    "pricing": "Jouez gratuitement. Sans publicité. Achats facultatifs dans le jeu."
+  },
+  "coming": "Bientôt disponible",
+  "play": "Le jeu est en cours de développement pour iOS et Android. Les liens vers les boutiques seront disponibles ici à sa sortie.",
+  "journal": {
+    "description": "Carnet de développement de Tentrunk.",
+    "empty": "Le premier article est en préparation."
+  },
+  "contact": "Contact",
+  "privacy": {
+    "description": "Comment Tentrunk et ce site traitent les données.",
+    "sections": [
+      [
+        "Dans le jeu",
+        "Tentrunk ne diffuse pas de publicité. ipe Studio ne collecte aucune donnée personnelle par l’intermédiaire du jeu. La progression et les réglages sont enregistrés sur l’appareil."
+      ],
+      [
+        "Sauvegardes en ligne et classements",
+        "Si vous utilisez les services de la plateforme, Apple gère les sauvegardes iCloud et les classements Game Center sur iOS. Google gère les sauvegardes et les classements Play Jeux sur Android. Les politiques de chaque prestataire s’appliquent."
+      ],
+      [
+        "Achats",
+        "Les quatre achats facultatifs sont le Pack van aménagé, Camping d’automne, Personnalisation de voitures vintage et Kit de camping complet. Apple ou Google traite les paiements dans sa boutique. ipe Studio ne reçoit pas vos coordonnées bancaires."
+      ],
+      [
+        "Sur ce site",
+        "Le site mémorise la langue dans votre navigateur. GitHub Pages héberge le site et enregistre les adresses IP des visiteurs à des fins de sécurité."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Conditions d’utilisation de Tentrunk, un jeu d’ipe Studio.",
+    "sections": [
+      [
+        "Utilisation du jeu",
+        "Vous pouvez utiliser le jeu à des fins de divertissement personnel. ipe Studio et ses concédants conservent leurs droits sur le jeu, les illustrations et les éléments sonores."
+      ],
+      [
+        "Achats en boutique",
+        "Le jeu est gratuit au téléchargement et propose des achats facultatifs. La boutique utilisée traite les paiements et les demandes de remboursement selon ses conditions et la loi applicable."
+      ],
+      [
+        "Disponibilité",
+        "Les fonctionnalités du jeu et les services des plateformes peuvent évoluer. Ces conditions ne limitent pas les droits prévus par la loi applicable."
+      ]
+    ]
+  }
+}

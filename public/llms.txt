@@ -1,0 +1,9 @@
+# Tentrunk - Camping Pack Puzzle / 트렁크 캠핑
+
+> Turn and fit your gear into the trunk grid, then set up camp with what you packed. Spend a night outdoors and collect gear for your next trip.
+
+- [Game overview](https://tentrunk.ipe.rest/)
+- [Release and stores](https://tentrunk.ipe.rest/play/)
+- [Development journal](https://tentrunk.ipe.rest/journal/)
+- [Privacy policy](https://tentrunk.ipe.rest/privacy/)
+- [Terms of use](https://tentrunk.ipe.rest/terms/)

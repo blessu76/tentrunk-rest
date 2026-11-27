@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Trò giải đố xếp đồ đi cắm trại",
+  "nav": {
+    "": "Giới thiệu",
+    "journal": "Nhật ký",
+    "play": "Phát hành",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "menu": "Trình đơn",
+    "footer": "Chân trang"
+  },
+  "home": {
+    "tagline": "Xếp đồ vào cốp. Ở lại trại một đêm.",
+    "description": "Xoay đồ cho vừa các ô trong cốp xe, rồi dựng trại bằng những gì bạn mang theo. Ngủ một đêm ngoài trời và sưu tầm dụng cụ cho chuyến đi sau.",
+    "features_title": "Từ cốp xe đến khu cắm trại",
+    "features": [
+      [
+        "Tìm chỗ vừa khít",
+        "Xoay lều, ghế và các món đồ khác để lấp đầy cốp. Nhớ chừa chỗ cho các món trong danh sách."
+      ],
+      [
+        "Dựng trại theo ý bạn",
+        "Sắp xếp dụng cụ và khám phá 45 hoạt động, từ lúc dựng lều đến sáng hôm sau. Hãy chuẩn bị cho mưa, gió hoặc tuyết."
+      ],
+      [
+        "Đồ mới cho chuyến đi sau",
+        "Kiếm xu từ những chuyến cắm trại để mở khóa dụng cụ và xe mới."
+      ]
+    ],
+    "screens": [
+      "Bản thiết kế màn hình xếp đồ",
+      "Bản thiết kế màn hình khu cắm trại"
+    ],
+    "pricing": "Chơi miễn phí. Không quảng cáo. Có giao dịch mua tùy chọn trong trò chơi."
+  },
+  "coming": "Sắp ra mắt",
+  "play": "Trò chơi đang được phát triển cho iOS và Android. Liên kết đến cửa hàng sẽ xuất hiện ở đây khi trò chơi ra mắt.",
+  "journal": {
+    "description": "Chuyện hậu trường làm nên Tentrunk.",
+    "empty": "Bài viết đầu tiên đang được chuẩn bị."
+  },
+  "contact": "Liên hệ",
+  "privacy": {
+    "description": "Cách Tentrunk và trang web này xử lý dữ liệu.",
+    "sections": [
+      [
+        "Trong trò chơi",
+        "Tentrunk không có quảng cáo. ipe Studio không thu thập thông tin cá nhân qua trò chơi. Tiến trình và cài đặt được lưu trên thiết bị của bạn."
+      ],
+      [
+        "Lưu trên đám mây và bảng xếp hạng",
+        "Nếu bạn dùng dịch vụ nền tảng, Apple xử lý bản lưu iCloud và bảng xếp hạng Game Center trên iOS. Google xử lý bản lưu và bảng xếp hạng Play Games trên Android. Chính sách của từng nhà cung cấp được áp dụng."
+      ],
+      [
+        "Mua hàng",
+        "Bốn gói tùy chọn gồm Gói xe cắm trại, Trại mùa thu, Trang trí xe cổ điển và Bộ cắm trại đầy đủ. Apple hoặc Google xử lý thanh toán qua cửa hàng của họ. ipe Studio không nhận thông tin thẻ thanh toán của bạn."
+      ],
+      [
+        "Trên trang web này",
+        "Trang web ghi nhớ ngôn ngữ trong trình duyệt. GitHub Pages lưu trữ trang web và ghi lại địa chỉ IP của khách truy cập vì mục đích bảo mật."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Điều khoản sử dụng Tentrunk, trò chơi của ipe Studio.",
+    "sections": [
+      [
+        "Sử dụng trò chơi",
+        "Bạn có thể dùng trò chơi để giải trí cá nhân. ipe Studio và các bên cấp phép giữ quyền đối với trò chơi, hình ảnh và âm thanh."
+      ],
+      [
+        "Mua qua cửa hàng",
+        "Trò chơi được tải miễn phí và có các giao dịch mua tùy chọn. Cửa hàng bạn sử dụng xử lý thanh toán và yêu cầu hoàn tiền theo điều khoản của họ và luật hiện hành."
+      ],
+      [
+        "Tính khả dụng",
+        "Các tính năng và dịch vụ nền tảng có thể thay đổi. Điều khoản này không giới hạn quyền của bạn theo luật hiện hành."
+      ]
+    ]
+  }
+}

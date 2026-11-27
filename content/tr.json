@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Kamp eşyası yerleştirme bulmacası",
+  "nav": {
+    "": "Oyun",
+    "journal": "Geliştirme günlüğü",
+    "play": "Çıkış",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "menu": "Menü",
+    "footer": "Alt bilgi"
+  },
+  "home": {
+    "tagline": "Bagajı doldur. Geceyi kampta geçir.",
+    "description": "Eşyalarını döndürüp bagajdaki karelere sığdır, sonra yanına aldıklarınla kamp kur. Açık havada bir gece geçir ve sonraki yolculuk için ekipman biriktir.",
+    "features_title": "Bagajdan kamp alanına",
+    "features": [
+      [
+        "Her eşyaya uygun bir yer",
+        "Çadırı, sandalyeleri ve diğer eşyaları döndürerek bagajı doldur. Listedekilere de yer ayır."
+      ],
+      [
+        "Kendi kampını kur",
+        "Ekipmanını yerleştir ve çadırı kurduğun andan ertesi sabaha kadar 45 etkinlik keşfet. Yağmura, rüzgâra ya da kara hazırlıklı ol."
+      ],
+      [
+        "Sonraki geziye yeni ekipman",
+        "Kampta para kazan, yeni ekipmanların ve araçların kilidini aç."
+      ]
+    ],
+    "screens": [
+      "Bagaj yerleştirme ekranı taslağı",
+      "Kamp alanı ekranı taslağı"
+    ],
+    "pricing": "Ücretsiz başla. Reklam yok. İsteğe bağlı uygulama içi satın almalar var."
+  },
+  "coming": "Çok yakında",
+  "play": "Oyun iOS ve Android için geliştiriliyor. Oyun çıktığında mağaza bağlantıları burada yer alacak.",
+  "journal": {
+    "description": "Tentrunk’un yapımından notlar.",
+    "empty": "İlk yazı hazırlanıyor."
+  },
+  "contact": "İletişim",
+  "privacy": {
+    "description": "Tentrunk ve bu web sitesinde verilerin nasıl işlendiğini öğrenin.",
+    "sections": [
+      [
+        "Oyunda",
+        "Tentrunk reklam içermez. ipe Studio oyun üzerinden kişisel veri toplamaz. İlerleme ve ayarlar cihazınızda saklanır."
+      ],
+      [
+        "Bulut kayıtları ve liderlik tabloları",
+        "Platform hizmetlerini kullanırsanız iOS’ta iCloud kayıtlarını ve Game Center tablolarını Apple, Android’de Play Games kayıtlarını ve tablolarını Google işler. İlgili sağlayıcının politikaları geçerlidir."
+      ],
+      [
+        "Satın alma işlemleri",
+        "Dört isteğe bağlı satın alma Karavan Paketi, Sonbahar Kampı, Vintage Araç Özelleştirmesi ve Tam Kamp Seti’dir. Ödemeleri Apple veya Google kendi mağazası üzerinden işler. ipe Studio ödeme kartı bilgilerinizi almaz."
+      ],
+      [
+        "Bu web sitesinde",
+        "Site, dil tercihinizi tarayıcınızda saklar. Siteyi barındıran GitHub Pages, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydeder."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "ipe Studio’nun oyunu Tentrunk için kullanım koşulları.",
+    "sections": [
+      [
+        "Oyunun kullanımı",
+        "Oyunu kişisel eğlence amacıyla kullanabilirsiniz. Oyun, görseller ve sesler üzerindeki haklar ipe Studio ile lisans verenlerine aittir."
+      ],
+      [
+        "Mağazadan satın alma",
+        "Oyun ücretsiz indirilebilir ve isteğe bağlı uygulama içi satın almalar sunar. Ödemeleri ve iade taleplerini kullandığınız mağaza, kendi koşulları ve yürürlükteki yasalar uyarınca işler."
+      ],
+      [
+        "Kullanılabilirlik",
+        "Oyun özellikleri ve platform hizmetleri değişebilir. Bu koşullar yürürlükteki yasalar kapsamındaki haklarınızı sınırlamaz."
+      ]
+    ]
+  }
+}

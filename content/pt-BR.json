@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Quebra-cabeça de bagagem para acampar",
+  "nav": {
+    "": "O jogo",
+    "journal": "Diário",
+    "play": "Lançamento",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de uso",
+    "menu": "Menu",
+    "footer": "Rodapé"
+  },
+  "home": {
+    "tagline": "Encha o porta-malas. Passe a noite no acampamento.",
+    "description": "Gire o equipamento para encaixá-lo na grade do porta-malas e monte o acampamento com o que você levou. Passe uma noite ao ar livre e junte equipamentos para a próxima viagem.",
+    "features_title": "Do porta-malas ao acampamento",
+    "features": [
+      [
+        "Encontre o encaixe certo",
+        "Gire barracas, cadeiras e outros itens para preencher o porta-malas. Reserve espaço para os itens da lista."
+      ],
+      [
+        "Acampe do seu jeito",
+        "Monte seu equipamento e descubra 45 atividades, da montagem da barraca à manhã seguinte. Prepare-se para chuva, vento ou neve."
+      ],
+      [
+        "Equipamento novo para a próxima viagem",
+        "Ganhe moedas nas viagens e desbloqueie equipamentos e veículos."
+      ]
+    ],
+    "screens": [
+      "Esboço da tela de arrumação",
+      "Esboço da tela do acampamento"
+    ],
+    "pricing": "Comece de graça. Sem anúncios. Compras opcionais no jogo."
+  },
+  "coming": "Em breve",
+  "play": "O jogo está em desenvolvimento para iOS e Android. Os links das lojas aparecerão aqui no lançamento.",
+  "journal": {
+    "description": "Notas sobre a criação de Tentrunk.",
+    "empty": "Estamos preparando a primeira publicação."
+  },
+  "contact": "Contato",
+  "privacy": {
+    "description": "Como Tentrunk e este site tratam dados.",
+    "sections": [
+      [
+        "No jogo",
+        "Tentrunk não exibe anúncios. A ipe Studio não coleta dados pessoais por meio do jogo. O progresso e as configurações são salvos no seu dispositivo."
+      ],
+      [
+        "Salvamento na nuvem e rankings",
+        "Se você usar os serviços da plataforma, a Apple processa os dados do iCloud e dos rankings do Game Center no iOS. O Google processa os dados de salvamento e rankings do Play Games no Android. Aplicam-se as políticas dos respectivos provedores."
+      ],
+      [
+        "Compras",
+        "As quatro compras opcionais são o Pacote Motorhome, Acampamento de Outono, Personalização de Carros Vintage e Kit de Camping Completo. A Apple ou o Google processam os pagamentos em suas lojas. A ipe Studio não recebe os dados do seu cartão."
+      ],
+      [
+        "Neste site",
+        "O site guarda o idioma no seu navegador. O GitHub Pages hospeda o site e registra os endereços IP dos visitantes por motivos de segurança."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Termos para o uso de Tentrunk, um jogo da ipe Studio.",
+    "sections": [
+      [
+        "Uso do jogo",
+        "Você pode usar o jogo para entretenimento pessoal. A ipe Studio e seus licenciantes detêm seus direitos sobre o jogo, as ilustrações e o áudio."
+      ],
+      [
+        "Compras nas lojas",
+        "O download é gratuito e o jogo oferece compras opcionais. A loja usada processa os pagamentos e os pedidos de reembolso de acordo com seus termos e a legislação aplicável."
+      ],
+      [
+        "Disponibilidade",
+        "Os recursos do jogo e os serviços das plataformas podem mudar. Estes termos não limitam seus direitos previstos na legislação aplicável."
+      ]
+    ]
+  }
+}

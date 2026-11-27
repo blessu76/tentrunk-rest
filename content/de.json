@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Packpuzzle fürs Camping",
+  "nav": {
+    "": "Das Spiel",
+    "journal": "Journal",
+    "play": "Veröffentlichung",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "menu": "Menü",
+    "footer": "Fußbereich"
+  },
+  "home": {
+    "tagline": "Pack den Kofferraum. Übernachte auf dem Campingplatz.",
+    "description": "Dreh deine Ausrüstung so, dass sie ins Raster des Kofferraums passt. Bau mit dem Gepäck dein Lager auf, verbringe eine Nacht im Freien und sammle Ausrüstung für den nächsten Ausflug.",
+    "features_title": "Vom Kofferraum zum Campingplatz",
+    "features": [
+      [
+        "Alles findet seinen Platz",
+        "Dreh Zelte, Stühle und andere Ausrüstung, bis der Kofferraum voll ist. Lass Platz für alles auf der Checkliste."
+      ],
+      [
+        "Zelte auf deine Art",
+        "Bau deine Ausrüstung auf und entdecke 45 Aktivitäten vom Zeltaufbau bis zum nächsten Morgen. Bereite dich auf Regen, Wind oder Schnee vor."
+      ],
+      [
+        "Neue Ausrüstung für die nächste Reise",
+        "Verdiene beim Campen Münzen, um Ausrüstung und Fahrzeuge freizuschalten."
+      ]
+    ],
+    "screens": [
+      "Entwurf der Packansicht",
+      "Entwurf der Campingplatzansicht"
+    ],
+    "pricing": "Kostenlos starten. Ohne Werbung. Optionale In-App-Käufe."
+  },
+  "coming": "Demnächst verfügbar",
+  "play": "Das Spiel wird für iOS und Android entwickelt. Zum Start erscheinen hier die Links zu den Stores.",
+  "journal": {
+    "description": "Notizen zur Entwicklung von Tentrunk.",
+    "empty": "Der erste Beitrag ist in Arbeit."
+  },
+  "contact": "Kontakt",
+  "privacy": {
+    "description": "Wie Tentrunk und diese Website mit Daten umgehen.",
+    "sections": [
+      [
+        "Im Spiel",
+        "Tentrunk enthält keine Werbung. ipe Studio erhebt über das Spiel keine personenbezogenen Daten. Spielfortschritt und Einstellungen werden auf dem Gerät gespeichert."
+      ],
+      [
+        "Cloud-Speicherstände und Bestenlisten",
+        "Wenn du Plattformdienste nutzt, verarbeitet Apple unter iOS die iCloud-Speicherstände und Game-Center-Bestenlisten. Google verarbeitet unter Android die Speicherstände und Bestenlisten von Play Spiele. Es gelten die Richtlinien des jeweiligen Anbieters."
+      ],
+      [
+        "Käufe",
+        "Die vier optionalen Käufe sind das Campervan-Paket, Herbstcamp, Oldtimer-Designpaket und das komplette Campingset. Apple oder Google wickelt Zahlungen über den jeweiligen Store ab. ipe Studio erhält keine Kartendaten."
+      ],
+      [
+        "Auf dieser Website",
+        "Die Website merkt sich deine Sprache im Browser. GitHub Pages hostet die Website und protokolliert IP-Adressen von Besuchern zu Sicherheitszwecken."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Nutzungsbedingungen für Tentrunk, ein Spiel von ipe Studio.",
+    "sections": [
+      [
+        "Nutzung des Spiels",
+        "Du darfst das Spiel zur persönlichen Unterhaltung nutzen. ipe Studio und seine Lizenzgeber behalten ihre Rechte am Spiel, an den Grafiken und am Ton."
+      ],
+      [
+        "Käufe im Store",
+        "Das Spiel ist kostenlos herunterladbar und bietet optionale In-App-Käufe. Der jeweilige Store bearbeitet Zahlungen und Erstattungsanträge nach seinen Bedingungen und geltendem Recht."
+      ],
+      [
+        "Verfügbarkeit",
+        "Spielfunktionen und Plattformdienste können sich ändern. Diese Bedingungen schränken deine Rechte nach geltendem Recht nicht ein."
+      ]
+    ]
+  }
+}

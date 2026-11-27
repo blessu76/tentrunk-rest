@@ -1,0 +1,82 @@
+{
+  "brand": "Tentrunk",
+  "genre": "Teka-teki mengepak perlengkapan kemah",
+  "nav": {
+    "": "Tentang game",
+    "journal": "Jurnal",
+    "play": "Perilisan",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Penggunaan",
+    "menu": "Menu",
+    "footer": "Bagian bawah"
+  },
+  "home": {
+    "tagline": "Isi bagasi. Bermalam di perkemahan.",
+    "description": "Putar perlengkapan agar pas di petak-petak bagasi, lalu dirikan kemah dengan barang bawaanmu. Bermalamlah di alam terbuka dan kumpulkan perlengkapan untuk perjalanan berikutnya.",
+    "features_title": "Dari bagasi ke perkemahan",
+    "features": [
+      [
+        "Cari posisi yang pas",
+        "Putar tenda, kursi, dan barang lain untuk memenuhi bagasi. Sisakan tempat untuk perlengkapan dalam daftar."
+      ],
+      [
+        "Berkemah dengan caramu",
+        "Tata perlengkapan dan temukan 45 kegiatan, dari mendirikan tenda hingga pagi berikutnya. Bersiaplah menghadapi hujan, angin, atau salju."
+      ],
+      [
+        "Perlengkapan baru untuk perjalanan berikutnya",
+        "Raih koin saat berkemah untuk membuka perlengkapan dan kendaraan baru."
+      ]
+    ],
+    "screens": [
+      "Rancangan layar pengepakan",
+      "Rancangan layar perkemahan"
+    ],
+    "pricing": "Mulai gratis. Tanpa iklan. Pembelian dalam game bersifat opsional."
+  },
+  "coming": "Segera hadir",
+  "play": "Game ini sedang dikembangkan untuk iOS dan Android. Tautan toko akan tersedia di sini saat dirilis.",
+  "journal": {
+    "description": "Catatan pembuatan Tentrunk.",
+    "empty": "Entri pertama sedang disiapkan."
+  },
+  "contact": "Kontak",
+  "privacy": {
+    "description": "Cara Tentrunk dan situs web ini menangani data.",
+    "sections": [
+      [
+        "Di dalam game",
+        "Tentrunk tidak menampilkan iklan. ipe Studio tidak mengumpulkan data pribadi melalui game ini. Progres dan pengaturan tersimpan di perangkatmu."
+      ],
+      [
+        "Simpanan cloud dan papan peringkat",
+        "Jika kamu memakai layanan platform, Apple menangani simpanan iCloud dan papan peringkat Game Center di iOS. Google menangani simpanan dan papan peringkat Play Games di Android. Kebijakan penyedia masing-masing berlaku."
+      ],
+      [
+        "Pembelian",
+        "Empat pembelian opsionalnya adalah Paket Mobil Kemah, Kemah Musim Gugur, Kustomisasi Mobil Klasik, dan Set Kemah Lengkap. Apple atau Google memproses pembayaran melalui toko masing-masing. ipe Studio tidak menerima detail kartu pembayaranmu."
+      ],
+      [
+        "Di situs web ini",
+        "Situs menyimpan pilihan bahasa di browser. GitHub Pages menghosting situs ini dan mencatat alamat IP pengunjung untuk keamanan."
+      ]
+    ]
+  },
+  "terms": {
+    "description": "Ketentuan penggunaan Tentrunk, sebuah game dari ipe Studio.",
+    "sections": [
+      [
+        "Penggunaan game",
+        "Kamu boleh menggunakan game untuk hiburan pribadi. Hak atas game, ilustrasi, dan audio tetap dimiliki ipe Studio dan para pemberi lisensinya."
+      ],
+      [
+        "Pembelian di toko",
+        "Game tersedia untuk diunduh gratis dengan pembelian di dalam game yang bersifat opsional. Toko yang kamu gunakan menangani pembayaran dan permintaan pengembalian dana sesuai ketentuannya serta hukum yang berlaku."
+      ],
+      [
+        "Ketersediaan",
+        "Fitur game dan layanan platform dapat berubah. Ketentuan ini tidak membatasi hakmu berdasarkan hukum yang berlaku."
+      ]
+    ]
+  }
+}
