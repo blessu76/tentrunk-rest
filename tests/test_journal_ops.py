@@ -1,5 +1,9 @@
 import json
+import os
 import random
+import shutil
+import subprocess
+import sys
 import unittest
 from datetime import datetime
 from pathlib import Path
@@ -115,3 +119,252 @@ class JournalPublisherTests(unittest.TestCase):
         self.assertEqual(ticks, {(hour, minute) for hour in range(12, 19) for minute in range(0, 60, 15)})
         self.assertEqual(job["EnvironmentVariables"]["TENTRUNK_PUSH"], "1")
         self.assertIn("$HOME/.ipe/tentrunk-publish/repo/ops/journal_gate.py", job["ProgramArguments"][-1])
+
+
+class JournalRecoveryTests(unittest.TestCase):
+    day = "2026-11-28"
+    next_day = "2026-11-29"
+    folder = "01-from-trunk-to-campsite"
+    article = "content/journal/from-trunk-to-campsite.json"
+    second = "content/journal/room-for-a-corner.json"
+    base_check = "python3 scripts/kit_lock.py check && python3 scripts/build_site.py --check\n"
+
+    def setUp(self):
+        temporary = TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.repo = self.root / "repo"
+        self.repo.mkdir()
+        self.remote = self.root / "remote.git"
+        self.queue = self.root / "queue"
+        for name in ("assets", "content", "ops", "scripts", "vendor"):
+            shutil.copytree(site.ROOT / name, self.repo / name,
+                            ignore=shutil.ignore_patterns("__pycache__"))
+        for name in (".gitignore", "CNAME"):
+            shutil.copyfile(site.ROOT / name, self.repo / name)
+        for article in (self.repo / "content/journal").glob("*.json"):
+            if article.name != "the-first-trip.json":
+                article.unlink()
+        # The outer green gate runs this test suite. The fixture checks the real build and kit.
+        (self.repo / "scripts/check.sh").write_text(self.base_check, encoding="utf-8")
+        self.build()
+        shutil.copytree(self.repo / "ops/queue_seed", self.queue)
+        self.git("init", "-b", "main")
+        self.git("config", "user.name", "Journal Test")
+        self.git("config", "user.email", "journal@example.test")
+        self.git("add", ".")
+        self.git("commit", "-m", "Fixture")
+        self.base = self.git("rev-parse", "HEAD")
+        self.git("init", "--bare", "-b", "main", str(self.remote))
+        self.git("remote", "add", "origin", str(self.remote))
+        self.git("push", "origin", "main")
+
+    def build(self):
+        subprocess.run([sys.executable, "scripts/build_site.py"], cwd=self.repo,
+                       check=True, capture_output=True)
+
+    def git(self, *args):
+        return subprocess.run(["git", *args], cwd=self.repo, check=True,
+                              capture_output=True, text=True).stdout.strip()
+
+    def remote_head(self):
+        return self.git("--git-dir", str(self.remote), "rev-parse", "main")
+
+    def issue(self, article):
+        return json.loads(self.git("--git-dir", str(self.remote), "show", f"main:{article}"))
+
+    def publish(self, day=day, time="13:10", interrupt="", push=True):
+        script = """
+import os
+import sys
+from pathlib import Path
+from ops import publish_next as publisher
+
+phase = os.environ["JOURNAL_TEST_INTERRUPT"]
+command = publisher.command
+write_text = Path.write_text
+rename = Path.rename
+
+def write(path, *args, **kwargs):
+    result = write_text(path, *args, **kwargs)
+    if phase == "write" and path.name == "from-trunk-to-campsite.json":
+        os._exit(86)
+    return result
+
+def execute(*args, **kwargs):
+    if phase == "before-push" and args[:2] == ("git", "push"):
+        os._exit(86)
+    result = command(*args, **kwargs)
+    after = {
+        "build": "scripts/build_site.py" in args,
+        "stage": args[0] == "git" and "add" in args,
+        "commit": args[0] == "git" and ("commit" in args or "commit-tree" in args),
+        "push": args[:2] == ("git", "push"),
+    }
+    if after.get(phase):
+        os._exit(86)
+    return result
+
+def move(path, target):
+    if phase == "before-archive" and target.parent.name == ".published":
+        os._exit(86)
+    result = rename(path, target)
+    if phase == "after-archive" and target.parent.name == ".published":
+        os._exit(86)
+    return result
+
+Path.write_text = write
+Path.rename = move
+publisher.command = execute
+sys.exit(publisher.main())
+"""
+        return subprocess.run(
+            [sys.executable, "-c", script, "--date", day, "--time", time, "--queue", str(self.queue)],
+            cwd=self.repo, capture_output=True, text=True, timeout=30,
+            env={**os.environ, "TENTRUNK_PUSH": "1" if push else "0",
+                 "JOURNAL_TEST_INTERRUPT": interrupt, "TMPDIR": str(self.root),
+                 "PYTHONDONTWRITEBYTECODE": "1"},
+        )
+
+    def assert_result(self, result, expected=0):
+        self.assertEqual(result.returncode, expected, result.stdout + result.stderr)
+
+    def assert_pending(self, head):
+        self.assertEqual(self.remote_head(), head)
+        self.assertTrue((self.queue / self.folder).is_dir())
+        self.assertFalse((self.queue / ".published" / self.folder).exists())
+        self.assertFalse((self.queue / ".last-publish-date").exists())
+
+    def test_recovers_after_abrupt_exit_before_push(self):
+        for phase in ("write", "build", "stage", "commit", "before-push"):
+            with self.subTest(phase=phase):
+                self.assert_result(self.publish(interrupt=phase), 86)
+                self.assert_pending(self.base)
+                self.assertEqual(self.git("rev-parse", "HEAD"), self.base)
+                self.assertEqual(self.git("status", "--porcelain"), "")
+        self.assert_result(self.publish())
+        self.assertEqual(self.issue(self.article)["date"], self.day)
+        self.assertTrue((self.queue / ".published" / self.folder).is_dir())
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_rebuilds_interrupted_commit_on_advanced_remote_main(self):
+        self.assert_result(self.publish(interrupt="commit"), 86)
+        self.assert_pending(self.base)
+        other = self.root / "other"
+        self.git("clone", "--branch", "main", str(self.remote), str(other))
+        (other / "team-change.txt").write_text("keep remote change\n")
+        self.git("-C", str(other), "add", "team-change.txt")
+        self.git("-C", str(other), "-c", "user.name=Other Test",
+                 "-c", "user.email=other@example.test", "commit", "-m", "Advance remote")
+        self.git("-C", str(other), "push", "origin", "main")
+        advanced = self.remote_head()
+        self.assert_result(self.publish())
+        self.assertEqual(self.git("--git-dir", str(self.remote), "rev-parse", "main^"), advanced)
+        self.assertEqual(self.git("--git-dir", str(self.remote), "show", "main:team-change.txt"),
+                         "keep remote change")
+        self.assertEqual(self.issue(self.article)["date"], self.day)
+        self.assertTrue((self.queue / ".published" / self.folder).is_dir())
+
+    def test_recovers_after_remote_accepted_push_without_sending_again(self):
+        self.assert_result(self.publish(interrupt="push"), 86)
+        pushed = self.remote_head()
+        self.assertNotEqual(pushed, self.base)
+        self.assert_pending(pushed)
+        self.assert_result(self.publish(interrupt="before-archive"), 86)
+        self.assertEqual(self.remote_head(), pushed)
+        self.assertTrue((self.queue / self.folder).is_dir())
+        self.assert_result(self.publish(interrupt="after-archive"), 86)
+        self.assertTrue((self.queue / ".published" / self.folder).is_dir())
+        self.assert_result(self.publish())
+        self.assertEqual(self.remote_head(), pushed)
+        self.assertTrue((self.queue / "02-room-for-a-corner").is_dir())
+        self.assertEqual(self.git("rev-parse", "HEAD"), self.base)
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_recovers_yesterdays_remote_issue_and_publishes_once_today(self):
+        self.assert_result(self.publish(interrupt="push"), 86)
+        first = self.remote_head()
+        self.assert_result(self.publish(day=self.next_day, time="15:20"))
+        self.assertEqual(self.issue(self.article)["date"], self.day)
+        second = self.issue(self.second)
+        self.assertEqual((second["date"], second["time"]), (self.next_day, "15:20"))
+        self.assertTrue((self.queue / ".published" / self.folder).is_dir())
+        self.assertTrue((self.queue / ".published/02-room-for-a-corner").is_dir())
+        self.assertEqual((self.queue / ".last-publish-date").read_text().strip(), self.next_day)
+        self.assertEqual(self.git("--git-dir", str(self.remote), "rev-parse", "main^"), first)
+        pushed = self.remote_head()
+        self.assert_result(self.publish(day=self.next_day))
+        self.assertEqual(self.remote_head(), pushed)
+
+    def test_push_rejection_keeps_head_pending_and_retry_uses_new_kst_date(self):
+        hook = self.remote / "hooks/pre-receive"
+        hook.write_text("#!/bin/sh\nexit 1\n")
+        hook.chmod(0o755)
+        result = self.publish()
+        self.assert_result(result, 1)
+        self.assertIn("pre-receive hook declined", result.stderr)
+        self.assert_pending(self.base)
+        self.assertEqual(self.git("rev-parse", "HEAD"), self.base)
+        self.assertEqual(self.git("status", "--porcelain"), "")
+        hook.unlink()
+        self.assert_result(self.publish(day=self.next_day, time="15:20"))
+        post = self.issue(self.article)
+        self.assertEqual((post["date"], post["time"]), (self.next_day, "15:20"))
+
+    def test_rejects_dirty_worktree_and_separate_local_commit(self):
+        path = self.repo / "public/index.html"
+        path.write_text("local edit")
+        self.git("add", "public/index.html")
+        new = self.repo / "public/local-note"
+        new.write_text("keep this")
+        before = self.git("status", "--porcelain")
+        self.assert_result(self.publish(), 4)
+        self.assert_pending(self.base)
+        self.assertEqual(self.git("status", "--porcelain"), before)
+        self.assertEqual(path.read_text(), "local edit")
+        self.assertEqual(new.read_text(), "keep this")
+        self.git("add", "public/local-note")
+        self.git("commit", "-m", "Local work")
+        local = self.git("rev-parse", "HEAD")
+        result = self.publish()
+        self.assert_result(result, 1)
+        self.assertIn("별도 로컬 커밋", result.stderr)
+        self.assert_pending(self.base)
+        self.assertEqual(self.git("rev-parse", "HEAD"), local)
+
+    def test_build_gate_failure_keeps_remote_queue_and_local_checkout(self):
+        check = self.repo / "scripts/check.sh"
+        check.write_text(self.base_check + "exit 8\n")
+        self.git("add", "scripts/check.sh")
+        self.git("commit", "-m", "Failing gate")
+        self.git("push", "origin", "main")
+        failing = self.remote_head()
+        self.assert_result(self.publish(), 1)
+        self.assert_pending(failing)
+        self.assertEqual(self.git("rev-parse", "HEAD"), failing)
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_matching_remote_manuscript_requires_generated_pages_to_archive(self):
+        post = json.loads((self.queue / self.folder / "post.json").read_text())
+        post.update(date=self.day, time="13:10")
+        (self.repo / self.article).write_text(json.dumps(post))
+        self.git("add", self.article)
+        self.git("commit", "-m", "Manuscript only")
+        self.git("push", "origin", "main")
+        head = self.remote_head()
+        result = self.publish()
+        self.assert_result(result, 1)
+        self.assertIn("생성물 불일치", result.stderr)
+        self.assert_pending(head)
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_local_simulation_does_not_send_and_keeps_daily_limit(self):
+        self.assert_result(self.publish(push=False))
+        local = self.git("rev-parse", "HEAD")
+        self.assertNotEqual(local, self.base)
+        self.assertEqual(self.remote_head(), self.base)
+        self.assert_result(self.publish(push=False))
+        self.assertEqual(self.git("rev-parse", "HEAD"), local)
+        self.assert_result(self.publish(day=self.next_day, push=False))
+        self.assertTrue((self.repo / self.second).is_file())
+        self.assertEqual(self.remote_head(), self.base)

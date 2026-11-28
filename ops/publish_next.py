@@ -6,10 +6,13 @@ import fcntl
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from datetime import date, datetime
+from functools import partial
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
 sys.dont_write_bytecode = True
@@ -92,120 +95,166 @@ def manuscript(folder, slug, site):
     return post
 
 
-def command(*args, timeout=None):
+def command(*args, cwd=None, env=None, timeout=None):
     result = subprocess.run(
-        args, cwd=REPO, check=True, capture_output=True, text=True, timeout=timeout,
-        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+        args, cwd=cwd or REPO, check=True, capture_output=True, text=True, timeout=timeout,
+        env={**os.environ, "GIT_TERMINAL_PROMPT": "0", **(env or {})},
     )
     return result.stdout.strip()
 
 
-def git(*args):
-    return command("git", *args, timeout=GIT_TIMEOUT)
+def git(*args, **kwargs):
+    return command("git", *args, timeout=GIT_TIMEOUT, **kwargs)
 
 
-def sync_main():
-    git("fetch", "origin", "main")
-    git("merge", "--ff-only", "FETCH_HEAD")
-    return git("rev-parse", "FETCH_HEAD")
+def clean_main():
+    return (git("branch", "--show-current") == "main"
+            and not git("--no-optional-locks", "status", "--porcelain"))
 
 
-def insert_post(destination, post, message):
-    try:
-        destination.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(command(sys.executable, "scripts/build_site.py"))
-        print(command("/bin/bash", "scripts/check.sh"))
-        git("add", "--", str(destination.relative_to(REPO)), "public")
-        git("commit", "-m", message, "--trailer", "Room: 2026-11-27-34e3 g16.트렁크캠핑",
-            "--trailer", "Room-Task: 트렁크 캠핑 저널 하루 한 편 발행")
-    except (subprocess.SubprocessError, OSError):
-        git("restore", "--source=HEAD", "--staged", "--worktree", "--", "public")
-        git("clean", "-fd", "--", "public")
-        if git("ls-files", "--", str(destination.relative_to(REPO))):
-            git("restore", "--source=HEAD", "--staged", "--worktree", "--", str(destination.relative_to(REPO)))
-        destination.unlink(missing_ok=True)
-        raise
+def publication_base(local, push_enabled):
+    git("fetch", "--no-tags", "--refmap=", "origin", "refs/heads/main")
+    remote = git("rev-parse", "FETCH_HEAD")
+    common = git("merge-base", local, remote)
+    if common == local:
+        return remote
+    if not push_enabled and common == remote:
+        return local
+    raise ValueError("발행 전용 main에 별도 로컬 커밋이 있습니다.")
+
+
+def checkout_snapshot(root, base):
+    # Git 객체와 설정만 운영 클론을 공유한다. 작업 파일과 인덱스는 실행마다 따로 둔다.
+    snapshot_git = partial(git, "--git-dir", git("rev-parse", "--absolute-git-dir"),
+                           "--work-tree", str(root), cwd=root,
+                           env={"GIT_INDEX_FILE": str(root.parent / "index")})
+    snapshot_git("read-tree", base)
+    snapshot_git("checkout-index", "--all")
+    shutil.copytree(REPO / "vendor/ipe_web_kit", root / "vendor/ipe_web_kit")
+    return snapshot_git
+
+
+def load_site(root):
+    sys.path.insert(0, str(root))
+    from scripts import build_site
+    return build_site
+
+
+def insert_post(root, snapshot_git, base, destination, post, slug):
+    destination.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(command(sys.executable, "scripts/build_site.py", cwd=root))
+    print(command("/bin/bash", "scripts/check.sh", cwd=root))
+    snapshot_git("add", "--", destination.relative_to(root).as_posix(), "public")
+    message = (f"저널: {slug} ({post['date']} {post['time']} KST)\n\n"
+               "Room: 2026-11-27-34e3 g16.트렁크캠핑\n"
+               "Room-Task: 트렁크 캠핑 저널 하루 한 편 발행")
+    return snapshot_git("commit-tree", snapshot_git("write-tree"), "-p", base, "-m", message)
 
 
 def same_manuscript(existing, post):
-    return ({key: value for key, value in existing.items() if key not in {"date", "time"}} == post
+    return (isinstance(existing, dict)
+            and {key: value for key, value in existing.items() if key not in {"date", "time"}} == post
             and is_iso_date(existing.get("date")) and existing.get("time") in SLOTS)
 
 
-def deliver(base, folder, queue, today, push_enabled):
-    if push_enabled and git("rev-parse", "HEAD") != base:
-        try:
-            git("push", "origin", "main")
-        except (subprocess.SubprocessError, OSError):
-            # 방금 만들었거나 본문을 대조한 발행 커밋만 되돌린다. 다음 틱에 원격을 다시 확인한다.
-            git("reset", "--keep", base)
-            raise
+def deliver(base, local, commit, push_enabled):
+    if not clean_main() or git("rev-parse", "HEAD") != local:
+        raise ValueError("발행 도중 운영 클론이 변경되었습니다.")
+    if push_enabled:
+        # 새 커밋의 부모는 base다. 원격이 그 사이 바뀌었으면 다음 틱에서 다시 판단한다.
+        git("push", "--no-follow-tags", f"--force-with-lease=refs/heads/main:{base}",
+            "origin", f"{commit}:refs/heads/main")
         print("PUSH 완료: origin main")
-    receipt = queue / ".last-publish-date"
-    pending = receipt.with_suffix(".tmp")
-    pending.write_text(today + "\n", encoding="utf-8")
-    pending.replace(receipt)
-    archive = queue / ".published" / folder.name
+    else:
+        git("merge", "--ff-only", commit)
+
+
+def last_publication(receipt):
+    try:
+        day = receipt.read_text(encoding="utf-8").strip()
+    except FileNotFoundError:
+        return ""
+    return day if is_iso_date(day) else ""
+
+
+def archive_post(folder, archive, receipt, post_date):
+    if post_date > last_publication(receipt):
+        pending = receipt.with_suffix(".tmp")
+        pending.write_text(post_date + "\n", encoding="utf-8")
+        pending.replace(receipt)
     archive.parent.mkdir(exist_ok=True)
     folder.rename(archive)
 
 
-def run(args, push_enabled):
-    folder = next_folder(args.queue)
-    if not folder:
-        print("STOCK_ALERT: tentrunk 저널 큐가 비었습니다.", file=sys.stderr)
-        return 3
+def stock_alert():
+    print("STOCK_ALERT: tentrunk 저널 큐가 비었습니다.", file=sys.stderr)
+    return 3
+
+
+def dry_run(args, folder):
     slug = QUEUE_NAME.fullmatch(folder.name)[2]
-    destination = REPO / POSTS / f"{slug}.json"
+    post = manuscript(folder, slug, load_site(REPO))
+    when = args.time or "12:00~17:44 슬롯"
+    print(f"[dry-run] {args.date} {when} KST · {slug}")
+    for lang in ("ko", "en"):
+        print(f"  {lang}: {post['editions'][lang]['title']}")
+    print(f"  {POSTS / (slug + '.json')} 및 저널 12개 언어판")
+    return 0
 
-    if not args.dry_run:
-        if git("branch", "--show-current") != "main" or git("status", "--porcelain"):
-            print("발행 전용 클론에 깨끗한 main이 필요합니다.", file=sys.stderr)
-            return 4
-        base = sync_main()
 
-    # 릴리스 클론에서 실제 웹 빌드와 같은 로컬 킷을 사용한다.
-    sys.path.insert(0, str(REPO))
-    from scripts import build_site as site
-    post = manuscript(folder, slug, site)
-    if args.dry_run:
-        when = args.time or "12:00~17:44 슬롯"
-        print(f"[dry-run] {args.date} {when} KST · {slug}")
-        for lang in ("ko", "en"):
-            print(f"  {lang}: {post['editions'][lang]['title']}")
-        print(f"  {POSTS / destination.name} 및 저널 12개 언어판")
-        return 0
+def publish_snapshot(args, folder, receipt, root, snapshot_git, local, base, push_enabled):
+    site = load_site(root)
+    while folder is not None:
+        slug = QUEUE_NAME.fullmatch(folder.name)[2]
+        destination = root / POSTS / f"{slug}.json"
+        archive = args.queue / ".published" / folder.name
+        if archive.exists():
+            raise ValueError(f"같은 이름의 발행 보관본이 있습니다: {folder.name}")
+        post = manuscript(folder, slug, site)
 
-    existing = read_json(destination) if destination.exists() else None
-    if existing is not None and not same_manuscript(existing, post):
-        raise ValueError(f"기존 저널과 slug가 겹칩니다: {slug}")
+        if destination.exists():
+            existing = read_json(destination)
+            if not same_manuscript(existing, post):
+                raise ValueError(f"기존 저널과 slug가 겹칩니다: {slug}")
+            print(command(sys.executable, "scripts/build_site.py", "--check", cwd=root))
+            archive_post(folder, archive, receipt, existing["date"])
+            print(f"발행 확인 및 보관: {slug} · {existing['date']} KST")
+            if existing["date"] >= args.date:
+                return 0
+            # 이전 날짜의 원격 발행을 정리한 뒤 오늘 발행 여부를 확인한다.
+            folder = next_folder(args.queue)
+            continue
 
-    if push_enabled and git("rev-parse", "HEAD") != base:
-        # push 전 종료된 실행은 동일 원고를 추가한 단일 커밋일 때만 복구한다.
-        relative = destination.relative_to(REPO).as_posix()
-        changes = git("diff", "--name-only", base, "HEAD").splitlines()
-        if (existing is None or git("rev-list", "--count", f"{base}..HEAD") != "1"
-                or not git("log", "-1", "--format=%s").startswith(f"저널: {slug} (")
-                or relative not in changes
-                or any(path != relative and not path.startswith("public/") for path in changes)):
-            raise ValueError("발행 전용 main에 별도 로컬 커밋이 있습니다.")
-
-    archive = args.queue / ".published" / folder.name
-    if archive.exists():
-        raise ValueError(f"같은 이름의 발행 보관본이 있습니다: {folder.name}")
-    if existing is None:
-        receipt = args.queue / ".last-publish-date"
-        published_today = (receipt.is_file() and receipt.read_text(encoding="utf-8").strip() == args.date)
-        if published_today or any(read_json(path).get("date") == args.date
-                                  for path in (REPO / POSTS).glob("*.json")):
+        if (last_publication(receipt) >= args.date
+                or any(read_json(path).get("date") == args.date for path in (root / POSTS).glob("*.json"))):
             print(f"이미 발행했습니다: {args.date} KST")
             return 0
-        insert_post(destination, {**post, "date": args.date, "time": args.time},
-                    f"저널: {slug} ({args.date} {args.time} KST)")
+        commit = insert_post(root, snapshot_git, base, destination,
+                             {**post, "date": args.date, "time": args.time}, slug)
+        deliver(base, local, commit, push_enabled)
+        archive_post(folder, archive, receipt, args.date)
+        print(f"발행 완료: {post['editions']['ko']['title']} · {site.BASE}/journal/{slug}/")
+        return 0
+    return stock_alert()
 
-    deliver(base, folder, args.queue, args.date, push_enabled)
-    print(f"발행 완료: {post['editions']['ko']['title']} · {site.BASE}/journal/{slug}/")
-    return 0
+
+def run(args, push_enabled):
+    folder = next_folder(args.queue)
+    receipt = args.queue / ".last-publish-date"
+    if folder is None:
+        return 0 if not args.dry_run and last_publication(receipt) == args.date else stock_alert()
+    if args.dry_run:
+        return dry_run(args, folder)
+    if not clean_main():
+        print("발행 전용 클론에 깨끗한 main이 필요합니다.", file=sys.stderr)
+        return 4
+    local = git("rev-parse", "HEAD")
+    base = publication_base(local, push_enabled)
+    with TemporaryDirectory(prefix="tentrunk-publish-") as directory:
+        root = Path(directory) / "site"
+        root.mkdir()
+        snapshot_git = checkout_snapshot(root, base)
+        return publish_snapshot(args, folder, receipt, root, snapshot_git, local, base, push_enabled)
 
 
 def main():
