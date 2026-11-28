@@ -5,16 +5,29 @@ import shutil
 import subprocess
 import sys
 import unittest
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from ops import journal_gate as gate, publish_next as publisher
 from scripts import build_site as site
 
 
 class JournalGateTests(unittest.TestCase):
+    def test_uses_the_execution_minute_for_a_slot_between_ticks(self):
+        with TemporaryDirectory() as directory:
+            queue = Path(directory)
+            state = queue / "slot.json"
+            gate.save_slot(state, {"date": "2026-11-28", "time": "13:02", "published": False})
+            publish = Mock(return_value=True)
+            now = datetime(2026, 11, 28, 4, 0, tzinfo=timezone.utc)
+            self.assertEqual(gate.run(now, queue, publish), "wait")
+            publish.assert_not_called()
+            self.assertEqual(gate.run(now.replace(minute=15), queue, publish), "published")
+            publish.assert_called_once_with("2026-11-28", "13:15", queue)
+            self.assertEqual(gate.read_slot(state)["time"], "13:02")
+
     def test_same_slot_retries_and_success_stops_further_publication(self):
         outcomes = iter((False, True))
         calls = []
@@ -35,10 +48,11 @@ class JournalGateTests(unittest.TestCase):
             self.assertEqual(tick(17, 30), "wait")
             self.assertEqual(tick(17, 45), "failed")
             self.assertFalse(gate.read_slot(state)["published"])
-            self.assertEqual(tick(18, 0), "published")
-            self.assertEqual(tick(18, 15), "skip")
-            self.assertEqual(tick(19, 0), "outside-window")
-            self.assertEqual(calls, [("2026-11-28", "17:44", queue)] * 2)
+            self.assertEqual(gate.read_slot(state)["time"], "17:44")
+            self.assertEqual(tick(18, 45), "published")
+            self.assertEqual(tick(18, 45), "skip")
+            self.assertEqual(tick(18, 46), "outside-window")
+            self.assertEqual(calls, [("2026-11-28", "17:45", queue), ("2026-11-28", "18:45", queue)])
 
             slot = gate.read_slot(state)
             self.assertTrue(slot["published"])
@@ -60,6 +74,14 @@ class JournalGateTests(unittest.TestCase):
 
 
 class JournalPublisherTests(unittest.TestCase):
+    def test_publication_time_requires_a_minute_within_the_execution_window(self):
+        for value in ("12:00", "13:00", "17:59", "18:45"):
+            with self.subTest(time=value):
+                self.assertTrue(publisher.is_publication_time(value))
+        for value in ("11:59", "18:46", "12:60", "18:4", "18:45:00", "18:45\n", None, 1845):
+            with self.subTest(time=value):
+                self.assertFalse(publisher.is_publication_time(value))
+
     def test_requires_each_edition_and_a_real_review_date(self):
         post = site.read_json(site.ROOT / "content/journal/the-first-trip.json")
         folder = Path("01-sample")
@@ -280,10 +302,11 @@ sys.exit(publisher.main())
         self.assertTrue((self.queue / ".published" / self.folder).is_dir())
 
     def test_recovers_after_remote_accepted_push_without_sending_again(self):
-        self.assert_result(self.publish(interrupt="push"), 86)
+        self.assert_result(self.publish(time="18:45", interrupt="push"), 86)
         pushed = self.remote_head()
         self.assertNotEqual(pushed, self.base)
         self.assert_pending(pushed)
+        self.assertEqual(self.issue(self.article)["time"], "18:45")
         self.assert_result(self.publish(interrupt="before-archive"), 86)
         self.assertEqual(self.remote_head(), pushed)
         self.assertTrue((self.queue / self.folder).is_dir())
@@ -296,10 +319,12 @@ sys.exit(publisher.main())
         self.assertEqual(self.git("status", "--porcelain"), "")
 
     def test_recovers_yesterdays_remote_issue_and_publishes_once_today(self):
-        self.assert_result(self.publish(interrupt="push"), 86)
+        self.assert_result(self.publish(time="13:00", interrupt="push"), 86)
         first = self.remote_head()
+        original = site.read_json(site.ROOT / self.article)
+        self.assertEqual(self.issue(self.article), original)
         self.assert_result(self.publish(day=self.next_day, time="15:20"))
-        self.assertEqual(self.issue(self.article)["date"], self.day)
+        self.assertEqual(self.issue(self.article), original)
         second = self.issue(self.second)
         self.assertEqual((second["date"], second["time"]), (self.next_day, "15:20"))
         stamp = '<time datetime="2026-11-29T15:20:00+09:00">2026.11.29 15:20 KST</time>'

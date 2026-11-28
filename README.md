@@ -27,7 +27,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 초기 원고는 `ops/queue_seed/`에 있습니다. 다음 원고와 검수 기록을 확인하려면 발행 전용
 클론(`~/.ipe/tentrunk-publish/repo`)에서 `python3 ops/publish_next.py --dry-run`을 실행합니다.
 서울 시간으로 설정된 맥에서 `ops/rest.ipe.tentrunk-publish.plist`가 매일
-12:00~17:44 사이에 고른 슬롯부터 15분 틱마다 발행을 시도합니다.
+12:00~17:44 사이에 고른 슬롯에 도달하면 18:45까지 15분 틱마다 발행을 시도합니다.
+저널에는 발행에 성공한 실행의 KST 날짜와 시각(분 단위)을 표시합니다.
 발행기는 `main`을 fast-forward로 동기화하고 웹 빌드와 검사 후 커밋합니다.
 `TENTRUNK_PUSH=1`에서만 push하며, 로그는 `~/.ipe/logs/tentrunk-publish.log`에 남습니다.
 발행을 마친 글은 큐의 `.published/`로 옮깁니다.

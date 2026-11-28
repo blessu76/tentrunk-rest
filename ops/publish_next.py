@@ -18,9 +18,9 @@ from urllib.parse import urlsplit
 sys.dont_write_bytecode = True
 
 try:
-    from .journal_gate import KST, QUEUE, SLOTS
+    from .journal_gate import FIRST_SLOT, KST, LAST_TICK, QUEUE
 except ImportError:  # launchd가 파일 경로로 실행하는 경우
-    from journal_gate import KST, QUEUE, SLOTS
+    from journal_gate import FIRST_SLOT, KST, LAST_TICK, QUEUE
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -53,6 +53,12 @@ def is_iso_date(value):
         return date.fromisoformat(value).isoformat() == value
     except (ValueError, TypeError):
         return False
+
+
+def is_publication_time(value):
+    return (isinstance(value, str)
+            and re.fullmatch(r"[0-9]{2}:[0-5][0-9]", value) is not None
+            and FIRST_SLOT <= value <= LAST_TICK)
 
 
 def manuscript(folder, slug, site):
@@ -154,7 +160,7 @@ def insert_post(root, snapshot_git, base, destination, post, slug):
 def same_manuscript(existing, post):
     return (isinstance(existing, dict)
             and {key: value for key, value in existing.items() if key not in {"date", "time"}} == post
-            and is_iso_date(existing.get("date")) and existing.get("time") in SLOTS)
+            and is_iso_date(existing.get("date")) and is_publication_time(existing.get("time")))
 
 
 def deliver(local, commit, push_enabled):
@@ -193,7 +199,7 @@ def stock_alert():
 def dry_run(args, folder):
     slug = QUEUE_NAME.fullmatch(folder.name)[2]
     post = manuscript(folder, slug, load_site(REPO))
-    when = args.time or "12:00~17:44 슬롯"
+    when = args.time or f"{FIRST_SLOT}~{LAST_TICK} 실행 시간대"
     print(f"[dry-run] {args.date} {when} KST · {slug}")
     for lang in ("ko", "en"):
         print(f"  {lang}: {post['editions'][lang]['title']}")
@@ -263,8 +269,8 @@ def main():
     parser.add_argument("--time")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
-    if not is_iso_date(args.date) or (args.time is not None and args.time not in SLOTS):
-        parser.error("발행 날짜는 YYYY-MM-DD, 슬롯은 12:00~17:44 HH:MM이어야 합니다.")
+    if not is_iso_date(args.date) or (args.time is not None and not is_publication_time(args.time)):
+        parser.error(f"발행 날짜는 YYYY-MM-DD, 시각은 {FIRST_SLOT}~{LAST_TICK} KST의 HH:MM이어야 합니다.")
     if not args.dry_run and args.time is None:
         parser.error("실제 발행에는 --time이 필요합니다.")
 

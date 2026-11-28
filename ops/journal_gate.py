@@ -73,7 +73,7 @@ def run(now, queue=QUEUE, publisher=publish, rng=random):
             save_slot(path, slot)
         if hhmm < slot["time"]:
             return "wait"
-        if not publisher(today, slot["time"], queue):
+        if not publisher(today, hhmm, queue):
             return "failed"
         slot.update(published=True, next_date=(now.date() + timedelta(days=1)).isoformat(),
                     next_time=pick_time(slot["time"], rng))
