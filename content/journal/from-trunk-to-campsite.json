@@ -1,0 +1,140 @@
+{
+  "image": "journal-packing.webp",
+  "editions": {
+    "ko": {
+      "title": "트렁크를 닫고 캠핑장으로",
+      "summary": "짐칸의 퍼즐이 캠핑장에서 어떻게 이어지는지, 첫 내부 빌드에서 살펴봅니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "트렁크 캠핑의 첫 내부 빌드는 짐을 싣는 화면과 캠핑장을 한 번의 여행으로 이어 붙였습니다. 준비 화면에서 계절과 장소를 고른 다음, 가져갈 장비를 트렁크 격자에 끌어 놓습니다.",
+        "트렁크에 실은 장비는 캠핑장에 도착해서 다시 만납니다. 짐칸에서 자리를 찾던 의자를 이제는 풍경 속에 놓아 볼 차례입니다. 트렁크 캠핑은 출시를 준비 중입니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "Close the trunk, head to camp",
+      "summary": "A look at how the first internal build carries the packing puzzle all the way to camp.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "In the first internal build of Tentrunk, packing the car and setting up camp belong to the same trip. Pick a season and a destination, then drag the gear you want to bring onto the trunk grid.",
+        "When you arrive, the gear you packed comes with you. The chair you found room for in the trunk now needs a spot in the landscape. Tentrunk is coming soon."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "荷室を閉めて、キャンプ場へ",
+      "summary": "最初の社内ビルドで、荷造りパズルがキャンプ場までどうつながるかを紹介します。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "『トランクキャンプ』の最初の社内ビルドでは、車への積み込みとキャンプ場での設営がひとつの旅につながりました。季節と行き先を選んだら、持っていく道具を荷室のマスへドラッグします。",
+        "キャンプ場に着くと、積んだ道具がまた登場します。荷室で収まる場所を探した椅子を、今度は風景の中に置いてみましょう。『トランクキャンプ』はリリースに向けて準備中です。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "關上後車廂，前往營地",
+      "summary": "看看第一個內部測試版本如何把裝箱謎題一路延伸到營地。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "在《Tentrunk》的第一個內部測試版本中，把裝備裝上車和抵達營地後的布置是同一趟旅程。選好季節和目的地，再把要帶的裝備拖到後車廂的格子裡。",
+        "到了營地，剛才裝進車裡的裝備也跟著到了。那張在後車廂裡好不容易找到位置的椅子，現在得在風景裡找個位子。《Tentrunk》即將推出。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Cierra el maletero y rumbo al campamento",
+      "summary": "Así enlaza la primera versión interna el puzle de equipaje con la llegada al campamento.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "En la primera versión interna de Tentrunk, cargar el coche y montar el campamento forman parte del mismo viaje. Elige una estación y un destino, y arrastra a la cuadrícula del maletero el equipo que quieras llevar.",
+        "Al llegar, te espera el equipo que guardaste. La silla a la que le hiciste hueco en el maletero ahora necesita un sitio en el paisaje. Tentrunk llegará próximamente."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Feche o porta-malas e siga para o camping",
+      "summary": "Veja como a primeira versão interna leva o quebra-cabeça das bagagens até o acampamento.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "Na primeira versão interna de Tentrunk, carregar o carro e montar o acampamento fazem parte da mesma viagem. Escolha a estação do ano e o destino e arraste os equipamentos que quer levar para a grade do porta-malas.",
+        "Quando você chega, os equipamentos que guardou vão junto. A cadeira para a qual você abriu espaço no porta-malas agora precisa de um lugar na paisagem. Tentrunk chega em breve."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "On ferme le coffre, direction le camping",
+      "summary": "Dans la première version interne, le casse-tête du chargement se poursuit jusqu’au camping.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Dans la première version interne de Tentrunk, charger la voiture et installer le camp font partie du même voyage. Choisissez une saison et une destination, puis faites glisser votre matériel sur la grille du coffre.",
+        "À l’arrivée, vous retrouvez le matériel que vous avez emporté. La chaise à laquelle vous aviez fait une place dans le coffre doit maintenant trouver son coin dans le paysage. Tentrunk sortira prochainement."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Kofferraum zu, auf zum Campingplatz",
+      "summary": "So führt der erste interne Build das Packrätsel bis zum Campingplatz weiter.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Im ersten internen Build von Tentrunk gehören das Beladen des Autos und das Einrichten des Campingplatzes zur selben Reise. Wähle eine Jahreszeit und ein Ziel und ziehe die Ausrüstung, die du mitnehmen willst, auf das Raster im Kofferraum.",
+        "Am Ziel ist die eingepackte Ausrüstung dabei. Der Stuhl, für den du im Kofferraum Platz gefunden hast, braucht jetzt einen Platz in der Landschaft. Tentrunk erscheint demnächst."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Tutup bagasi, berangkat ke perkemahan",
+      "summary": "Melihat bagaimana versi uji internal pertama membawa teka-teki mengepak hingga ke perkemahan.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Di versi uji internal pertama Tentrunk, mengisi bagasi dan menata perkemahan menjadi bagian dari satu perjalanan. Pilih musim dan tujuan, lalu seret perlengkapan yang ingin dibawa ke petak-petak bagasi.",
+        "Setibanya di perkemahan, perlengkapan yang kamu kemas ikut tiba. Kursi yang tadi mendapat tempat di bagasi kini perlu tempat di tengah pemandangan. Tentrunk akan segera hadir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "ปิดท้ายรถ แล้วไปลานตั้งแคมป์",
+      "summary": "มาดูกันว่าเกมเวอร์ชันทดสอบภายในชุดแรกพาปริศนาจัดสัมภาระไปถึงลานตั้งแคมป์ได้อย่างไร",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ในเกม Tentrunk เวอร์ชันทดสอบภายในชุดแรก การจัดของใส่รถและการจัดลานตั้งแคมป์เป็นส่วนหนึ่งของทริปเดียวกัน เลือกฤดูกาลกับจุดหมาย แล้วลากอุปกรณ์ที่จะพาไปลงในช่องท้ายรถ",
+        "เมื่อถึงลานตั้งแคมป์ อุปกรณ์ที่จัดไว้ก็เดินทางมาด้วย เก้าอี้ที่คุณหาที่ให้ในท้ายรถต้องการมุมใหม่ท่ามกลางวิวรอบตัว Tentrunk เตรียมเปิดตัวเร็ว ๆ นี้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Đóng cốp xe, lên đường đi cắm trại",
+      "summary": "Bản thử nghiệm nội bộ đầu tiên đưa câu đố xếp đồ đi cùng bạn đến tận khu cắm trại.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Trong bản thử nghiệm nội bộ đầu tiên của Tentrunk, xếp đồ lên xe và dựng trại là hai phần của cùng một chuyến đi. Hãy chọn mùa và điểm đến, rồi kéo những món muốn mang theo vào các ô trong cốp xe.",
+        "Đến nơi, bạn gặp lại những món đồ đã xếp. Chiếc ghế từng cần một chỗ trong cốp xe giờ cần một góc giữa khung cảnh. Tentrunk sắp ra mắt."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Bagajı kapat, kamp alanına doğru yola çık",
+      "summary": "İlk dahili sürümde eşya yerleştirme bulmacasının kamp alanına nasıl uzandığına bir bakış.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Tentrunk’ın ilk dahili sürümünde arabayı yüklemek ve kampı kurmak aynı yolculuğun parçaları. Bir mevsim ve gidilecek yer seç, sonra götürmek istediğin eşyaları bagaj ızgarasına sürükle.",
+        "Kampa vardığında bagaja koyduğun eşyalar da seninle gelir. Bagajda yer açtığın sandalyeye şimdi manzaranın içinde bir yer bulman gerek. Tentrunk yakında çıkacak."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "image_height": 979,
+  "date": "2026-11-28",
+  "time": "13:00"
+}
