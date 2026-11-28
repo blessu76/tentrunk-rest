@@ -104,11 +104,19 @@ class JournalPublisherTests(unittest.TestCase):
         index = files["journal/index.html"]
         self.assertLess(index.index(b"/journal/sample/"), index.index(b"/journal/the-first-trip/"))
         self.assertIn(b"<lastmod>2026-11-28</lastmod>", files["sitemap.xml"])
+        stamp = b'<time datetime="2026-11-28T15:20:00+09:00">2026.11.28 15:20 KST</time>'
         for lang in site.languages.SUPPORTED:
-            article = files[site.route(lang, "journal/sample")[1:] + "index.html"]
-            self.assertIn(b"2026-11-28T15:20:00+09:00", article)
-            self.assertIn(b"https://example.com/a?x=1&amp;y=2", article)
-            self.assertIn(b'height="979"', article)
+            with self.subTest(lang=lang):
+                listing = files[site.route(lang, "journal")[1:] + "index.html"]
+                article = files[site.route(lang, "journal/sample")[1:] + "index.html"]
+                undated = files[site.route(lang, "journal/the-first-trip")[1:] + "index.html"]
+                self.assertEqual(listing.count(b"<time "), 1)
+                self.assertIn(stamp, listing)
+                self.assertIn(stamp, article)
+                self.assertNotIn(b"<time ", undated)
+                self.assertRegex(article, rb'"datePublished"\s*:\s*"2026-11-28T15:20:00\+09:00"')
+                self.assertIn(b"https://example.com/a?x=1&amp;y=2", article)
+                self.assertIn(b'height="979"', article)
 
     def test_launch_agent_ticks_cover_the_publication_and_retry_window(self):
         import plistlib
@@ -294,6 +302,9 @@ sys.exit(publisher.main())
         self.assertEqual(self.issue(self.article)["date"], self.day)
         second = self.issue(self.second)
         self.assertEqual((second["date"], second["time"]), (self.next_day, "15:20"))
+        stamp = '<time datetime="2026-11-29T15:20:00+09:00">2026.11.29 15:20 KST</time>'
+        for path in ("ko/journal/index.html", "ko/journal/room-for-a-corner/index.html"):
+            self.assertIn(stamp, self.git("--git-dir", str(self.remote), "show", f"main:public/{path}"))
         self.assertTrue((self.queue / ".published" / self.folder).is_dir())
         self.assertTrue((self.queue / ".published/02-room-for-a-corner").is_dir())
         self.assertEqual((self.queue / ".last-publish-date").read_text().strip(), self.next_day)

@@ -125,11 +125,11 @@ def home(lang, copy, assets):
 </section>"""
 
 
-def detail(title, description, body, kind=""):
+def detail(title, description, body, kind="", *, publication=""):
     return f"""<article class="wrap document {kind}">
   <header class="document-header">
     <h1>{esc(title)}</h1>
-    <p>{esc(description)}</p>
+    <p>{esc(description)}</p>{publication}
   </header>
   {body}
 </article>"""
@@ -176,6 +176,15 @@ def published_at(post):
     return None
 
 
+def publication_time(post):
+    timestamp = published_at(post)
+    if timestamp is None:
+        return ""
+    date = post["date"].replace("-", ".")
+    label = f'{date} {post["time"]} KST'
+    return f'<p><small><time datetime="{esc(timestamp)}">{esc(label)}</time></small></p>'
+
+
 def journal_index(lang, copy, posts, assets):
     cards = []
     for slug, post in posts.items():
@@ -184,7 +193,8 @@ def journal_index(lang, copy, posts, assets):
         cards.append(
             f'<li><a href="{route(lang, "journal/" + slug)}">'
             f'{thumbnail}'
-            f'<div><h2>{esc(edition["title"])}</h2><p>{esc(edition["summary"])}</p></div></a></li>'
+            f'<div><h2>{esc(edition["title"])}</h2><p>{esc(edition["summary"])}</p>'
+            f'{publication_time(post)}</div></a></li>'
         )
     body = '<ul class="post-list">' + "".join(cards) + '</ul>' if cards else (
         f'<div class="journal-empty"><p>{esc(copy["journal"]["empty"])}</p></div>'
@@ -204,6 +214,7 @@ def journal_post(lang, post, assets):
     return detail(
         edition["title"], edition["summary"],
         f'<div class="prose post"><figure>{image}</figure>{prose}{references}</div>',
+        publication=publication_time(post),
     )
 
 
