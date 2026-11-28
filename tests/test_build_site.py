@@ -30,6 +30,21 @@ class BuildSiteTests(unittest.TestCase):
                 version = hashlib.sha256(data).hexdigest()[:12]
                 self.assertIn(f"/{name}?v={version}".encode(), html)
 
+    def test_english_app_screens_only_appear_on_the_english_home(self):
+        english = (b"packing-preview-en.webp", b"camp-preview-en.webp")
+        shared = (b"packing-preview.webp", b"camp-preview.webp")
+        for path, html in self.files.items():
+            if path.endswith(".html"):
+                with self.subTest(path=path):
+                    for name in english:
+                        self.assertEqual(name in html, path == "index.html")
+        for lang in site.languages.SUPPORTED:
+            if lang != "en":
+                with self.subTest(lang=lang):
+                    html = self.files[site.route(lang)[1:] + "index.html"]
+                    for name in shared:
+                        self.assertIn(name, html)
+
     def test_first_post_has_reviewed_editions_and_a_sitemap_entry(self):
         slug = "the-first-trip"
         post = site.read_json(site.ROOT / "content/journal" / f"{slug}.json")

@@ -19,6 +19,11 @@ DOMAIN = (ROOT / "CNAME").read_text(encoding="utf-8").strip()
 BASE = f"https://{DOMAIN}"
 CONTACT = "ipe.haven@gmail.com"
 PAGES = ("", "play", "journal", "privacy", "terms")
+HOME_SCREENS = (("packing-preview.webp", ""), ("camp-preview.webp", ""))
+EN_HOME_SCREENS = (
+    ("packing-preview-en.webp", "Camping gear fitted into every cell of a 4×4 trunk grid"),
+    ("camp-preview-en.webp", "A tent and lit fire pit at an autumn forest campsite"),
+)
 
 
 def route(lang, page=""):
@@ -92,10 +97,11 @@ def home(lang, copy, assets):
         f'<h3>{esc(title)}</h3><p>{esc(body)}</p></li>'
         for kind, (title, body) in zip(("grid", "fire", "coin"), content["features"])
     )
+    images = EN_HOME_SCREENS if lang == "en" else HOME_SCREENS
     screens = "".join(
-        f'<figure class="snapshot">{art(assets, name, "", 450, 975)}'
+        f'<figure class="snapshot">{art(assets, name, alt, 450, 975)}'
         f'<figcaption>{esc(caption)}</figcaption></figure>'
-        for name, caption in zip(("packing-preview.webp", "camp-preview.webp"), content["screens"])
+        for (name, alt), caption in zip(images, content["screens"])
     )
     return f"""<section class="wrap hero">
   <div class="hero-copy">
@@ -283,7 +289,8 @@ def expected_files(preview=False):
     editions = {slug: post_editions(slug, post) for slug, post in posts.items()}
     approved = journal.publishable(editions)
     visible = posts if preview else {slug: posts[slug] for slug in approved}
-    names = {"language.js", "tentrunk.css", "campfire.webp", "icon.webp", "packing-preview.webp", "camp-preview.webp"}
+    names = {"language.js", "tentrunk.css", "campfire.webp", "icon.webp"}
+    names.update(name for name, _ in HOME_SCREENS + EN_HOME_SCREENS)
     names.update(post["image"] for post in visible.values())
     loaded = {name: (ROOT / "assets" / name).read_bytes() for name in names}
     loaded["ipe-lang.js"] = (ASSETS / "ipe-lang.js").read_bytes()
