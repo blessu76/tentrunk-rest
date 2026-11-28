@@ -192,8 +192,11 @@ def write(path, *args, **kwargs):
     return result
 
 def execute(*args, **kwargs):
-    if phase == "before-push" and args[:2] == ("git", "push"):
-        os._exit(86)
+    if args[:2] == ("git", "push"):
+        if phase == "before-push":
+            os._exit(86)
+        if phase == "advance-remote":
+            command("git", "push", "origin", "main", cwd=Path.cwd().parent / "other")
     result = command(*args, **kwargs)
     after = {
         "build": "scripts/build_site.py" in args,
@@ -223,7 +226,7 @@ sys.exit(publisher.main())
             cwd=self.repo, capture_output=True, text=True, timeout=30,
             env={**os.environ, "TENTRUNK_PUSH": "1" if push else "0",
                  "JOURNAL_TEST_INTERRUPT": interrupt, "TMPDIR": str(self.root),
-                 "PYTHONDONTWRITEBYTECODE": "1"},
+                 "PYTHONDONTWRITEBYTECODE": "1", "LC_ALL": "C"},
         )
 
     def assert_result(self, result, expected=0):
@@ -256,8 +259,11 @@ sys.exit(publisher.main())
         self.git("-C", str(other), "add", "team-change.txt")
         self.git("-C", str(other), "-c", "user.name=Other Test",
                  "-c", "user.email=other@example.test", "commit", "-m", "Advance remote")
-        self.git("-C", str(other), "push", "origin", "main")
-        advanced = self.remote_head()
+        advanced = self.git("-C", str(other), "rev-parse", "HEAD")
+        result = self.publish(interrupt="advance-remote")
+        self.assert_result(result, 1)
+        self.assertRegex(result.stderr, r"\((fetch first|non-fast-forward)\)")
+        self.assert_pending(advanced)
         self.assert_result(self.publish())
         self.assertEqual(self.git("--git-dir", str(self.remote), "rev-parse", "main^"), advanced)
         self.assertEqual(self.git("--git-dir", str(self.remote), "show", "main:team-change.txt"),

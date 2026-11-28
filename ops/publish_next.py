@@ -157,13 +157,12 @@ def same_manuscript(existing, post):
             and is_iso_date(existing.get("date")) and existing.get("time") in SLOTS)
 
 
-def deliver(base, local, commit, push_enabled):
+def deliver(local, commit, push_enabled):
     if not clean_main() or git("rev-parse", "HEAD") != local:
         raise ValueError("발행 도중 운영 클론이 변경되었습니다.")
     if push_enabled:
-        # 새 커밋의 부모는 base다. 원격이 그 사이 바뀌었으면 다음 틱에서 다시 판단한다.
-        git("push", "--no-follow-tags", f"--force-with-lease=refs/heads/main:{base}",
-            "origin", f"{commit}:refs/heads/main")
+        # 새 커밋의 부모는 fetch한 main이다. 원격 main이 앞서면 다음 틱에서 다시 시도한다.
+        git("push", "--no-follow-tags", "origin", f"{commit}:refs/heads/main")
         print("PUSH 완료: origin main")
     else:
         git("merge", "--ff-only", commit)
@@ -231,7 +230,7 @@ def publish_snapshot(args, folder, receipt, root, snapshot_git, local, base, pus
             return 0
         commit = insert_post(root, snapshot_git, base, destination,
                              {**post, "date": args.date, "time": args.time}, slug)
-        deliver(base, local, commit, push_enabled)
+        deliver(local, commit, push_enabled)
         archive_post(folder, archive, receipt, args.date)
         print(f"발행 완료: {post['editions']['ko']['title']} · {site.BASE}/journal/{slug}/")
         return 0
