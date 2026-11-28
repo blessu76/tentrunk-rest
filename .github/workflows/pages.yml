@@ -2,6 +2,9 @@ name: Deploy Tentrunk to GitHub Pages
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['public/**']
 
 permissions:
   contents: read

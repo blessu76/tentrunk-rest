@@ -170,13 +170,20 @@ def post_editions(slug, post):
     }
 
 
+def published_at(post):
+    if "date" in post and "time" in post:
+        return f'{post["date"]}T{post["time"]}:00+09:00'
+    return None
+
+
 def journal_index(lang, copy, posts, assets):
     cards = []
     for slug, post in posts.items():
         edition = post["editions"][lang]
+        thumbnail = art(assets, post["image"], "", 450, post.get("image_height", 975))
         cards.append(
             f'<li><a href="{route(lang, "journal/" + slug)}">'
-            f'{art(assets, post["image"], "", 450, 975)}'
+            f'{thumbnail}'
             f'<div><h2>{esc(edition["title"])}</h2><p>{esc(edition["summary"])}</p></div></a></li>'
         )
     body = '<ul class="post-list">' + "".join(cards) + '</ul>' if cards else (
@@ -188,8 +195,16 @@ def journal_index(lang, copy, posts, assets):
 def journal_post(lang, post, assets):
     edition = post["editions"][lang]
     prose = "".join(f'<p>{esc(paragraph)}</p>' for paragraph in edition["body"])
-    image = art(assets, post["image"], edition["alt"], 450, 975, "eager")
-    return detail(edition["title"], edition["summary"], f'<div class="prose post"><figure>{image}</figure>{prose}</div>')
+    image = art(assets, post["image"], edition["alt"], 450, post.get("image_height", 975), "eager")
+    sources = "".join(
+        f'<li><a href="{esc(source["url"])}">{esc(source["label"])}</a></li>'
+        for source in post.get("sources", [])
+    )
+    references = f"<ul>{sources}</ul>" if sources else ""
+    return detail(
+        edition["title"], edition["summary"],
+        f'<div class="prose post"><figure>{image}</figure>{prose}{references}</div>',
+    )
 
 
 def game_data(lang, copy):
@@ -253,6 +268,7 @@ def render(lang, page, copy, title, description, body, assets, structured=None, 
 def expected_files(preview=False):
     copies = {lang: read_json(ROOT / "content" / f"{lang}.json") for lang in languages.SUPPORTED}
     posts = {path.stem: read_json(path) for path in sorted((ROOT / "content/journal").glob("*.json"))}
+    posts = dict(sorted(posts.items(), key=lambda item: published_at(item[1]) or "", reverse=True))
     editions = {slug: post_editions(slug, post) for slug, post in posts.items()}
     approved = journal.publishable(editions)
     visible = posts if preview else {slug: posts[slug] for slug in approved}
@@ -285,7 +301,8 @@ def expected_files(preview=False):
             if slug in approved:
                 structured = journal.blogposting(
                     editions[slug], lang, description=edition["summary"],
-                    publisher=seo.org_ref(), image=BASE + assets[post["image"]],
+                    date_published=published_at(post), publisher=seo.org_ref(),
+                    image=BASE + assets[post["image"]],
                 )
             files[route(lang, page)[1:] + "index.html"] = render(
                 lang, page, copy, edition["title"], edition["summary"],
@@ -295,7 +312,7 @@ def expected_files(preview=False):
     sitemap_entries = [
         journal.sitemap_entry({lang: {"url": url} for lang, url in variants(page).items()})
         for page in PAGES
-    ] + [journal.sitemap_entry(editions[slug]) for slug in approved]
+    ] + [journal.sitemap_entry(editions[slug], lastmod=posts[slug].get("date")) for slug in approved]
     files["sitemap.xml"] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

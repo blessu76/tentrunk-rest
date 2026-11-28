@@ -1,0 +1,138 @@
+{
+  "image": "journal-camp.webp",
+  "editions": {
+    "ko": {
+      "title": "손전등 옆에 미니 화로를 놓을 때",
+      "summary": "가까이 둔 장비를 손가락으로 고르는 방식을 다듬었습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "내부 테스트에서 손전등의 넓은 터치 영역이 옆에 놓인 미니 화로의 그림 영역과 겹쳤습니다. 그래서 화로를 눌러도 손전등이 반응할 수 있었습니다.",
+        "수정한 빌드에서는 겹치는 자리에서 화로의 그림 영역이 우선합니다. 톡 누르면 화로가 반응하고, 길게 누르면 옮길 수 있습니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "A mini fire pit beside a flashlight",
+      "summary": "We refined how a tap picks between two pieces of gear placed close together.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "In internal testing, the flashlight’s extra touch area could overlap the image of a nearby mini fire pit. A tap meant for the fire pit could go to the flashlight.",
+        "The fire pit’s image area now takes priority there. Tap the fire pit and it responds. Press and hold to move it."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "懐中電灯の隣にミニ焚き火台を置いたら",
+      "summary": "近くに置いた道具を指で選ぶときの動きを調整しました。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "社内テストで、懐中電灯の広いタッチ範囲が、隣に置いたミニ焚き火台の画像の範囲と重なることがありました。焚き火台を押しても懐中電灯が反応する場合がありました。",
+        "修正後は、重なる部分で焚き火台の画像の範囲が優先されます。タップすると焚き火台が反応し、長押しすると移動できます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "手電筒旁放著迷你焚火台時",
+      "summary": "我們微調了靠得很近的裝備要怎麼用手指選取。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "內部測試時，我們發現手電筒較大的觸控範圍可能與旁邊迷你焚火台的圖像重疊。點了焚火台，有時卻是手電筒有反應。",
+        "修正後，重疊的地方會優先判定為焚火台的圖像範圍。輕點焚火台，它就會有反應。長按則可以移動它。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Un brasero pequeño junto a una linterna de mano",
+      "summary": "Ajustamos cómo se seleccionan dos objetos colocados muy cerca.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "En las pruebas internas vimos que la zona táctil ampliada de la linterna de mano podía tapar parte de la imagen de un brasero pequeño cercano. A veces, al tocar el brasero, respondía la linterna.",
+        "Ahora, en la zona donde se superponen, tiene prioridad la imagen del brasero. Si tocas el brasero, responde. Si mantienes pulsado, puedes moverlo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Um braseiro pequeno ao lado de uma lanterna de mão",
+      "summary": "Ajustamos como o toque escolhe entre dois equipamentos colocados bem perto.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "Nos testes internos, vimos que a área de toque ampliada da lanterna de mão podia cobrir parte da imagem de um braseiro pequeno próximo. Às vezes você tocava no braseiro e a lanterna reagia.",
+        "Agora, onde as áreas se sobrepõem, a imagem do braseiro tem prioridade. Toque no braseiro para ele reagir ou mantenha o dedo pressionado para movê-lo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Un mini-brasero à côté d’une lampe de poche",
+      "summary": "Nous avons affiné la sélection tactile des objets placés très près les uns des autres.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Dans les tests internes, la zone tactile élargie de la lampe de poche pouvait recouvrir une partie de l’image d’un mini-brasero voisin. Un appui sur le brasero pouvait faire réagir la lampe.",
+        "Là où les zones se chevauchent, l’image du brasero est désormais prioritaire. Touchez le brasero pour le faire réagir ou maintenez le doigt appuyé pour le déplacer."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Eine Mini-Feuerschale neben der Taschenlampe",
+      "summary": "Wir haben die Auswahl von Ausrüstung verbessert, die dicht beieinandersteht.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "In internen Tests fiel auf, dass der größere Tippbereich der Taschenlampe das Bild einer Mini-Feuerschale daneben überdecken konnte. Manchmal tippte man auf die Feuerschale und die Taschenlampe reagierte.",
+        "Wo sich die Bereiche überlappen, hat jetzt das Bild der Feuerschale Vorrang. Tippst du auf sie, reagiert sie. Hältst du sie gedrückt, kannst du sie verschieben."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Perapian mini di samping senter",
+      "summary": "Kami menyempurnakan cara memilih dua perlengkapan yang diletakkan berdekatan.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Dalam pengujian internal, area sentuh tambahan pada senter terkadang menutupi gambar perapian mini di dekatnya. Saat perapian diketuk, kadang justru senter yang merespons.",
+        "Sekarang, pada area yang bertumpuk, gambar perapian diutamakan. Perapian merespons saat diketuk. Tekan dan tahan untuk memindahkannya."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "เมื่อวางเตาไฟจิ๋วข้างไฟฉาย",
+      "summary": "เราปรับวิธีแตะเลือกอุปกรณ์สองชิ้นที่วางอยู่ใกล้กัน",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ระหว่างทดสอบภายใน เราพบว่าพื้นที่สัมผัสที่ขยายไว้รอบไฟฉายอาจซ้อนกับภาพเตาไฟจิ๋วข้าง ๆ บางครั้งแตะเตาไฟแล้วไฟฉายเป็นฝ่ายตอบสนอง",
+        "เมื่อพื้นที่ซ้อนกัน ตอนนี้บริเวณภาพเตาไฟจะรับการแตะก่อน แตะแล้วเตาไฟจะตอบสนอง หรือกดค้างเพื่อย้ายได้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Khi bếp lửa mini ở cạnh đèn pin",
+      "summary": "Chúng tôi đã chỉnh lại cách chạm để chọn hai món đồ đặt sát nhau.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Trong thử nghiệm nội bộ, vùng chạm mở rộng của đèn pin có thể đè lên một phần hình bếp lửa mini bên cạnh. Có lúc chạm vào bếp lửa nhưng đèn pin lại phản ứng.",
+        "Ở phần chồng lên nhau, vùng hình bếp lửa giờ được ưu tiên. Chạm để bếp lửa phản ứng, hoặc nhấn giữ để di chuyển bếp."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "El fenerinin yanında mini ateş çanağı",
+      "summary": "Birbirine yakın duran iki kamp eşyasının dokunarak seçilme biçimini iyileştirdik.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "İç testlerde el fenerinin geniş dokunma alanı, yakındaki mini ateş çanağının görseliyle örtüşebiliyordu. Çanağa dokununca bazen el feneri tepki veriyordu.",
+        "Artık alanlar örtüştüğünde ateş çanağının görseli öncelikli. Çanağa dokununca tepki verir. Basılı tutunca yerini değiştirebilirsin."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "image_height": 979
+}

@@ -1,0 +1,138 @@
+{
+  "image": "journal-camp.webp",
+  "editions": {
+    "ko": {
+      "title": "비가 오면 달라지는 저녁",
+      "summary": "우중 라면과 타프가 같은 캠핑 저녁에 만납니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "트렁크 캠핑의 캠핑장에서는 날씨와 가져온 장비에 따라 할 거리가 달라집니다. 비 오는 날 저녁에 우중 라면을 끓이려면 캠핑장에 버너와 타프를 배치해야 합니다.",
+        "그래서 준비 화면에서 고른 장비가 캠핑장 저녁에 다시 의미를 갖습니다. 짐칸에 타프 자리를 내주고 나면 그 선택이 저녁 메뉴에도 이어집니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "When rain changes the evening",
+      "summary": "Rainy-day ramen and a tarp meet at the same campsite.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "At a Tentrunk campsite, the weather and the gear you packed help determine what you can do. To make ramen on a rainy evening, set up a camp stove and a tarp at the campsite.",
+        "That gives a choice you made while packing a second life at camp. Make room for the tarp early on and that decision can reach all the way to dinner."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "雨が変える夕方の過ごし方",
+      "summary": "雨の日のラーメンとタープが、同じキャンプ場で出会います。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "『トランクキャンプ』では、天気と持ってきた道具によってキャンプ場でできることが変わります。雨の夕方にラーメンを作るには、キャンプ場にバーナーとタープを設置します。",
+        "荷造りで選んだ道具は、キャンプ場でまた意味を持ちます。荷室にタープの場所をつくったことが、その日の夕食にもつながります。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "下雨後，傍晚有了新安排",
+      "summary": "雨天拉麵和天幕在同一座營地碰面。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "在《Tentrunk》的營地，天氣和帶來的裝備會影響可以做的事。想在下雨的傍晚煮拉麵，就得在營地放好露營爐、搭起天幕。",
+        "於是，裝車時的選擇到了營地又有了意義。在後車廂騰出天幕的位置，可能就決定了那天的晚餐。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Cuando la lluvia cambia la tarde",
+      "summary": "Un ramen para la lluvia y un toldo coinciden en el campamento.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "En los campamentos de Tentrunk, el tiempo y el equipo que llevas influyen en lo que puedes hacer. Para preparar ramen al atardecer bajo la lluvia, coloca un hornillo y monta un toldo en el campamento.",
+        "La decisión que tomaste al cargar el coche vuelve a importar al llegar. Si haces sitio para el toldo en el maletero, esa elección puede llegar hasta el menú de la cena."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Quando a chuva muda o entardecer",
+      "summary": "Lámen em dia de chuva e uma lona se encontram no acampamento.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "No acampamento de Tentrunk, o clima e os equipamentos que você levou influenciam o que dá para fazer. Para preparar lámen num entardecer chuvoso, posicione o fogareiro e monte a lona no acampamento.",
+        "Assim, a escolha feita ao arrumar a bagagem ganha outro sentido no acampamento. Abrir espaço para a lona no porta-malas pode acabar definindo o jantar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Quand la pluie change la soirée",
+      "summary": "Des ramen et une bâche se retrouvent au camping un soir de pluie.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Dans Tentrunk, la météo et le matériel emporté influencent les activités possibles au camping. Pour préparer des ramen un soir de pluie, installez un réchaud et une bâche sur le campement.",
+        "Un choix fait au moment de charger la voiture reprend ainsi du sens au camping. Faire une place à la bâche dans le coffre peut finir par décider du menu du soir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Wenn Regen den Abend verändert",
+      "summary": "Auf dem Campingplatz treffen Regen-Ramen und eine Plane aufeinander.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Auf dem Campingplatz in Tentrunk bestimmen das Wetter und die eingepackte Ausrüstung mit, was du tun kannst. Für Ramen an einem Regenabend stellst du auf dem Campingplatz einen Kocher auf und spannst eine Plane.",
+        "Damit bekommt die Entscheidung beim Packen am Ziel eine neue Bedeutung. Wenn du im Kofferraum Platz für die Plane machst, kann das später dein Abendessen bestimmen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Saat hujan mengubah suasana petang",
+      "summary": "Ramen di kala hujan dan terpal bertemu di perkemahan yang sama.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Di perkemahan Tentrunk, cuaca dan perlengkapan yang dibawa ikut menentukan kegiatan yang bisa dilakukan. Untuk memasak ramen saat hujan pada waktu petang, pasang kompor kemah dan terpal di lokasi perkemahan.",
+        "Pilihan saat mengemas barang pun terasa lagi setibanya di perkemahan. Menyisakan tempat untuk terpal di bagasi bisa ikut menentukan menu makan malam."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "เมื่อฝนเปลี่ยนแผนตอนเย็น",
+      "summary": "ราเม็งวันฝนตกกับผ้าใบมาบรรจบกันที่ลานตั้งแคมป์",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ที่ลานตั้งแคมป์ใน Tentrunk สภาพอากาศและอุปกรณ์ที่พกมามีผลต่อสิ่งที่ทำได้ ถ้าอยากต้มราเม็งตอนเย็นที่ฝนตก ต้องตั้งเตาแคมป์และกางผ้าใบกันฝนที่ลานตั้งแคมป์",
+        "สิ่งที่เลือกตอนจัดของจึงกลับมามีความหมายเมื่อถึงลานตั้งแคมป์ การเผื่อที่ให้ผ้าใบในท้ายรถอาจเปลี่ยนไปถึงเมนูมื้อเย็น"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Khi mưa đổi kế hoạch chiều tối",
+      "summary": "Mì ramen ngày mưa và tấm bạt gặp nhau tại khu cắm trại.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Ở khu cắm trại của Tentrunk, thời tiết và đồ mang theo ảnh hưởng đến những việc bạn có thể làm. Muốn nấu ramen vào buổi chiều tối có mưa, hãy đặt bếp dã ngoại và căng tấm bạt ngay tại chỗ cắm trại.",
+        "Lựa chọn khi xếp đồ vì thế lại có ý nghĩa khi đến nơi. Chừa chỗ cho tấm bạt trong cốp xe có thể quyết định cả món ăn tối."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Yağmur akşamı değiştirince",
+      "summary": "Yağmurlu bir günün rameniyle tente aynı kamp alanında buluşuyor.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "Tentrunk’ta kampta neler yapabileceğini hava ve yanında getirdiğin eşyalar belirler. Yağmurlu bir akşam ramen hazırlamak için kamp alanına ocağı yerleştirip tenteyi kurman gerekir.",
+        "Böylece bagajı hazırlarken verdiğin karar kampta yeniden önem kazanır. Tenteye bagajda yer açmak akşam yemeğini bile belirleyebilir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "image_height": 979
+}

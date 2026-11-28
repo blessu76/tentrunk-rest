@@ -1,0 +1,144 @@
+{
+  "image": "journal-packing.webp",
+  "editions": {
+    "ko": {
+      "title": "스팀 퍼즐 축제의 한 주",
+      "summary": "2023년 스팀 퍼즐 축제에서 여러 종류의 퍼즐 게임을 한곳에서 소개했습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "스팀은 2023년 4월 24일 퍼즐 축제를 열었습니다. 공식 공지에 따르면 행사는 5월 1일까지 이어졌고, 이미 나온 게임과 출시를 앞둔 게임을 함께 소개하며 체험판도 선보였습니다.",
+        "공지에서 든 예는 암호 풀기, 빠진 조각 찾기, 요소 정렬하기였습니다. 짐싸기 퍼즐에서는 그중 조각을 살피고 배치를 바꾸는 재미를 떠올릴 수 있습니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "A week of puzzles on Steam",
+      "summary": "Steam Puzzle Fest brought different kinds of puzzle games together in 2023.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "Steam kicked off Puzzle Fest on April 24, 2023. According to its announcement, the event ran through May 1 and featured released and upcoming games, with demos among the offerings.",
+        "The announcement’s examples included cracking codes, finding missing pieces and lining things up. In a packing puzzle, that can mean studying a piece and trying a new arrangement."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "Steamでパズルを楽しむ一週間",
+      "summary": "2023年のSteamパズルフェスでは、さまざまなパズルゲームが一堂に会しました。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "Steamは2023年4月24日にパズルフェスを開きました。公式告知によると、イベントは5月1日まで続き、発売済みの作品と発売予定の作品を紹介し、体験版も用意されました。",
+        "告知では暗号を解く、足りないピースを見つける、要素を並べるといった例が挙がりました。荷造りパズルでいえば、ピースの形を見て、別の並べ方を試す楽しさがそれに通じます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "Steam 的一週謎題盛會",
+      "summary": "2023 年的 Steam Puzzle Fest 把各式各樣的益智遊戲聚集在一起。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "Steam 在 2023 年 4 月 24 日啟動 Puzzle Fest。根據官方公告，活動持續到 5 月 1 日，同時介紹已推出和即將推出的遊戲，也提供試玩版。",
+        "公告舉了破解密碼、找出缺少的拼圖和排列元素等例子。放到裝箱謎題裡，這份樂趣可以是仔細看一塊物件，再試試另一種擺法。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Una semana de puzles en Steam",
+      "summary": "El festival de puzles de Steam reunió juegos muy distintos en 2023.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "Steam inauguró su festival de puzles el 24 de abril de 2023. Según su anuncio, el evento duró hasta el 1 de mayo y presentó juegos ya publicados y próximos lanzamientos, además de ofrecer demos.",
+        "El anuncio ponía como ejemplos descifrar códigos, encontrar piezas que faltan y alinear elementos. En un puzle de equipaje, ese placer se encuentra al examinar una pieza y probar otra disposición."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Uma semana de quebra-cabeças no Steam",
+      "summary": "O Festival de Quebra-Cabeças do Steam reuniu jogos bem variados em 2023.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "O Steam abriu seu festival de quebra-cabeças em 24 de abril de 2023. Segundo o anúncio, o evento foi até 1º de maio, com jogos já lançados e futuros lançamentos, além de demonstrações.",
+        "Entre os exemplos do anúncio estavam decifrar códigos, encontrar peças que faltavam e alinhar elementos. Num quebra-cabeça de bagagem, a graça pode estar em observar uma peça e testar outra posição."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Une semaine de casse-têtes sur Steam",
+      "summary": "Le festival Steam de 2023 a réuni des jeux de réflexion très variés.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Steam a lancé son festival de jeux de réflexion le 24 avril 2023. D’après l’annonce officielle, l’événement s’est poursuivi jusqu’au 1er mai, avec des jeux déjà sortis, des titres à venir et des démos.",
+        "L’annonce citait notamment le déchiffrage de codes, la recherche de pièces manquantes et l’alignement d’éléments. Dans un puzzle de chargement, le même plaisir peut venir de l’observation d’une pièce et d’un nouvel agencement."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Eine Woche voller Rätsel auf Steam",
+      "summary": "Das Steam Puzzle Fest brachte 2023 unterschiedliche Rätselspiele zusammen.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Steam eröffnete sein Puzzle Fest am 24. April 2023. Laut Ankündigung lief das Festival bis zum 1. Mai und zeigte erschienene und kommende Spiele. Dazu gab es Demos.",
+        "In der Ankündigung ging es etwa um Codes, fehlende Teile und das Ausrichten von Elementen. Bei einem Packrätsel kann der Reiz darin liegen, ein Teil genau anzusehen und es anders anzuordnen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Sepekan penuh teka-teki di Steam",
+      "summary": "Steam Puzzle Fest mempertemukan beragam gim teka-teki pada 2023.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Steam membuka Puzzle Fest pada 24 April 2023. Menurut pengumuman resminya, acara berlangsung hingga 1 Mei, menampilkan gim yang sudah maupun akan dirilis, serta menawarkan demo.",
+        "Pengumuman itu mencontohkan memecahkan kode, mencari kepingan yang hilang, dan menyelaraskan elemen. Pada teka-teki mengepak, kesenangan serupa bisa muncul saat mengamati sebuah benda dan mencoba susunan baru."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "หนึ่งสัปดาห์แห่งเกมปริศนาบน Steam",
+      "summary": "Steam Puzzle Fest รวมเกมปริศนาหลากหลายแบบไว้ด้วยกันในปี 2023",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "Steam เปิดงาน Puzzle Fest เมื่อวันที่ 24 เมษายน 2023 ตามประกาศทางการ งานจัดถึงวันที่ 1 พฤษภาคม โดยมีทั้งเกมที่ออกแล้ว เกมที่กำลังจะออก และเดโมให้ทดลอง",
+        "ประกาศยกตัวอย่างตั้งแต่การถอดรหัส หาชิ้นส่วนที่หายไป ไปจนถึงการจัดสิ่งต่าง ๆ ให้เข้าที่ ในเกมปริศนาจัดสัมภาระ ความสนุกแบบเดียวกันอาจอยู่ที่การสังเกตรูปทรงของชิ้นหนึ่งแล้วลองเปลี่ยนวิธีวาง"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Một tuần giải đố trên Steam",
+      "summary": "Steam Puzzle Fest quy tụ nhiều kiểu trò chơi giải đố khác nhau vào năm 2023.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Steam khai mạc Puzzle Fest ngày 24 tháng 4 năm 2023. Theo thông báo chính thức, sự kiện kéo dài đến ngày 1 tháng 5, giới thiệu cả những trò đã phát hành lẫn sắp ra mắt, cùng các bản chơi thử.",
+        "Thông báo đưa ra ví dụ như giải mã, tìm mảnh còn thiếu và sắp các thành phần thẳng hàng. Với câu đố xếp đồ, niềm vui tương tự có thể đến từ việc ngắm kỹ một món đồ rồi thử cách xếp khác."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Steam’de bulmacalarla dolu bir hafta",
+      "summary": "Steam Puzzle Fest 2023’te farklı türden bulmaca oyunlarını bir araya getirdi.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Steam, Puzzle Fest’i 24 Nisan 2023’te başlattı. Resmî duyuruya göre etkinlik 1 Mayıs’a kadar sürdü. Hem çıkmış hem de çıkacak oyunlar tanıtıldı ve demolar da sunuldu.",
+        "Duyurudaki örnekler arasında şifre çözmek, eksik parçayı bulmak ve öğeleri hizalamak vardı. Eşya yerleştirme bulmacasında benzer bir keyif, bir parçayı inceleyip yeni bir dizilim denemekten doğabilir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "sources": [
+    {
+      "label": "Steam News",
+      "url": "https://steamcommunity.com/games/593110/announcements/detail/3719450371590731903"
+    }
+  ],
+  "image_height": 979
+}

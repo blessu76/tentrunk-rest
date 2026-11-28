@@ -1,0 +1,138 @@
+{
+  "image": "journal-packing.webp",
+  "editions": {
+    "ko": {
+      "title": "모서리 한 칸의 쓰임",
+      "summary": "같은 넓이의 빈칸도 모양이 다르면 퍼즐이 달라집니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "트렁크 모서리에 두 칸이 남았다고 해 봅시다. 두 칸이 나란히 붙어 있으면 일자 조각을 놓을 수 있습니다. 서로 떨어져 있다면 같은 크기의 일자 조각도 들어가지 않습니다.",
+        "배치 퍼즐에서 다음 수를 정할 때는 남은 칸의 수와 함께 서로 어디에서 이어지는지도 살펴볼 만합니다. 마지막 조각을 들기 전에 그 조각이 들어갈 자리를 먼저 남겨 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "Making room in the corner",
+      "summary": "Two gaps can have the same area and make for different puzzles.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "Say there are two empty squares by the corner of a trunk. If they share an edge, a straight two-square piece can fit. Separate the squares and that very same piece has nowhere to go.",
+        "When you plan your next move in a packing puzzle, look at where the empty squares connect as well as how many there are. Try leaving a spot for the last piece before you pick it up."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "角の空きマスの使い方",
+      "summary": "空きマスの数が同じでも、つながり方が違えば別のパズルになります。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "荷室の角に二つの空きマスが残ったとします。辺が接していれば二マスの細長いピースが入ります。二つが離れていれば、同じピースを置く場所はありません。",
+        "配置パズルで次の一手を考えるときは、空きマスの数とつながり方を見てみましょう。最後のピースを手に取る前に、そこに入る場所を残しておくのも一手です。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "角落的空格怎麼用",
+      "summary": "空格數量一樣，形狀不同，解法也會跟著改變。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "假設後車廂角落還有兩格空位。如果兩格共用一條邊，就能放進一件占兩格的長形物品。如果兩格分開，同一件物品就無處可放。",
+        "玩擺放謎題時，想下一步可以同時留意空格的數量，以及哪些空格連在一起。不妨在拿起最後一件物品前，先留好它的位置。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Un hueco en la esquina",
+      "summary": "Dos huecos con la misma superficie pueden plantear puzles distintos.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "Imagina que quedan dos casillas vacías junto a una esquina del maletero. Si comparten un lado, cabe una pieza recta de dos casillas. Si están separadas, esa misma pieza ya no tiene dónde ir.",
+        "Al planear tu siguiente movimiento, fíjate en cuántas casillas quedan libres y en cómo se comunican. Prueba a reservar sitio para la última pieza antes de cogerla."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Um espaço no canto",
+      "summary": "Dois espaços com a mesma área podem render quebra-cabeças diferentes.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "Imagine que sobraram duas casas vazias no canto do porta-malas. Se elas tiverem um lado em comum, cabe uma peça reta de duas casas. Se estiverem separadas, essa mesma peça não tem onde encaixar.",
+        "Ao planejar a próxima jogada, observe quantas casas estão livres e como elas se conectam. Experimente reservar o lugar da última peça antes de pegá-la."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Faire de la place dans un coin",
+      "summary": "Deux espaces de même surface peuvent donner des casse-têtes différents.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Imaginez deux cases libres dans un coin du coffre. Si elles partagent un côté, une pièce droite de deux cases y tient. Si elles sont séparées, cette même pièce n’a plus de place.",
+        "Pour préparer votre prochain coup dans un puzzle de placement, comptez les cases libres et regardez comment elles se rejoignent. Essayez de réserver la place de la dernière pièce avant de la prendre."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Platz in der Ecke",
+      "summary": "Zwei Lücken können gleich groß sein und doch unterschiedliche Rätsel ergeben.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Stell dir zwei freie Felder in einer Ecke des Kofferraums vor. Teilen sie eine Kante, passt ein gerades Teil hinein, das zwei Felder belegt. Liegen die Felder getrennt, findet dasselbe Teil keinen Platz.",
+        "Achte beim nächsten Zug darauf, wie viele Felder frei sind und wo sie aneinandergrenzen. Versuch, dem letzten Teil schon einen Platz freizuhalten, bevor du es aufhebst."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Menyisakan tempat di sudut",
+      "summary": "Dua ruang kosong dengan luas sama bisa menghasilkan teka-teki yang berbeda.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Bayangkan ada dua petak kosong di sudut bagasi. Jika berbagi sisi, benda lurus sepanjang dua petak bisa masuk. Jika terpisah, benda yang sama tidak punya tempat.",
+        "Saat merencanakan langkah berikutnya, lihat jumlah petak kosong dan bagian mana yang saling terhubung. Coba sisakan tempat untuk benda terakhir sebelum mengambilnya."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "เผื่อที่ว่างตรงมุม",
+      "summary": "พื้นที่ว่างที่มีขนาดเท่ากันอาจกลายเป็นคนละโจทย์เมื่อรูปทรงต่างกัน",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ลองนึกว่ามีช่องว่างสองช่องตรงมุมท้ายรถ ถ้าช่องทั้งสองมีขอบติดกัน ชิ้นทรงตรงขนาดสองช่องก็วางได้ แต่ถ้าช่องแยกกัน ชิ้นเดิมจะไม่มีที่ลง",
+        "ก่อนเดินหมากครั้งต่อไป ลองดูทั้งจำนวนช่องว่างและช่องที่เชื่อมกัน ลองเผื่อที่สำหรับชิ้นสุดท้ายไว้ก่อนหยิบขึ้นมา"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Chừa chỗ ở góc",
+      "summary": "Cùng một diện tích trống có thể tạo ra những câu đố khác nhau.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Hãy tưởng tượng còn hai ô trống ở góc cốp xe. Nếu chúng chung một cạnh, một miếng thẳng dài hai ô sẽ vừa. Nếu chúng nằm tách nhau, chính miếng đó sẽ không có chỗ đặt.",
+        "Khi tính nước đi tiếp theo, hãy để ý số ô còn trống và cách chúng nối với nhau. Thử chừa chỗ cho miếng cuối trước khi nhấc nó lên."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Köşede yer açmak",
+      "summary": "Aynı büyüklükteki iki boşluk farklı bulmacalar yaratabilir.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Bagajın köşesinde iki kare boş kaldığını düşün. Ortak bir kenarları varsa iki karelik düz bir parça sığar. Kareler birbirinden ayrıysa aynı parça için yer kalmaz.",
+        "Sonraki hamleni planlarken boş karelerin sayısına ve birbirlerine nasıl bağlandığına bak. Son parçayı eline almadan önce ona bir yer ayırmayı dene."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "image_height": 979
+}

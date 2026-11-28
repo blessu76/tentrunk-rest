@@ -22,13 +22,13 @@ class BuildSiteTests(unittest.TestCase):
         self.assertEqual(self.files["CNAME"], b"tentrunk.ipe.rest\n")
 
     def test_static_asset_urls_change_with_their_content(self):
-        html = self.files["index.html"].decode()
+        html = b"".join(data for name, data in self.files.items() if name.endswith(".html"))
         assets = [(name, data) for name, data in self.files.items() if name.startswith("assets/")]
         self.assertTrue(assets)
         for name, data in assets:
             with self.subTest(asset=name):
                 version = hashlib.sha256(data).hexdigest()[:12]
-                self.assertIn(f"/{name}?v={version}", html)
+                self.assertIn(f"/{name}?v={version}".encode(), html)
 
     def test_first_post_has_reviewed_editions_and_a_sitemap_entry(self):
         slug = "the-first-trip"
