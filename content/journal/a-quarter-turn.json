@@ -1,0 +1,140 @@
+{
+  "image": "journal-packing.webp",
+  "editions": {
+    "ko": {
+      "title": "조각을 한 번 돌려 보면",
+      "summary": "90도 회전으로 같은 조각을 다르게 쓸 수 있습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "세로로 두 칸을 차지하는 조각을 90도 돌리면 가로로 두 칸을 차지합니다. 빈칸과 조각의 넓이가 같다면 이런 작은 회전으로 해결되는 자리도 있습니다.",
+        "조각을 옮기기 전에 빈자리의 방향부터 보면 후보가 줄어듭니다. 가로로 긴 자리에 세로 조각을 대 보고, 맞지 않으면 회전한 뒤 다시 살펴보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "Try a quarter turn",
+      "summary": "A 90-degree turn gives the same piece a different job.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "Turn a vertical two-square piece by 90 degrees and it takes up two squares across. When a piece and a gap have the same area, a small turn can be enough to make them fit.",
+        "Look at the direction of the gap before moving the piece to narrow down your options. Try a vertical piece against a wide gap, then turn it and look again."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "ピースを90度回してみる",
+      "summary": "同じピースでも、90度回すと使い道が変わります。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "縦に二マスのピースを90度回すと、横に二マスになります。ピースと空きの面積が同じなら、ひと回しでぴたりと収まることがあります。",
+        "ピースを動かす前に空きの向きを見ると、候補を絞れます。横長の空きに縦のピースを当ててみて、合わなければ回してもう一度見てみましょう。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "試著把物件轉四分之一圈",
+      "summary": "轉 90 度，同一件物品就能換個擺法。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "把直向占兩格的物件轉 90 度，就會變成橫向占兩格。物件和空位的面積一樣時，有些地方只要轉一下就能放進去。",
+        "挪動物件前，先看看空位的方向，就能縮小選擇。不妨把直向的物件對著橫向空位比一比，再轉過來看一次。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Prueba con un cuarto de vuelta",
+      "summary": "Un giro de 90 grados le da otro uso a la misma pieza.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "Gira 90 grados una pieza de dos casillas en vertical y ocupará dos en horizontal. Si la pieza y el hueco tienen la misma superficie, un pequeño giro puede bastar para que encajen.",
+        "Mira la orientación del hueco antes de mover la pieza para reducir las opciones. Acerca una pieza vertical a un hueco alargado en horizontal, gírala y mira de nuevo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "Experimente um quarto de volta",
+      "summary": "Um giro de 90 graus dá outra função à mesma peça.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "Gire em 90 graus uma peça vertical de duas casas e ela vai ocupar duas casas na horizontal. Quando a peça e a lacuna têm a mesma área, um pequeno giro pode bastar para encaixá-la.",
+        "Veja a direção do espaço antes de mexer na peça para reduzir as opções. Aproxime uma peça vertical de um espaço horizontal, gire e veja como fica."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Essayez un quart de tour",
+      "summary": "Une rotation de 90 degrés change la façon de placer une même pièce.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Tournez une pièce verticale de deux cases à 90 degrés et elle occupera deux cases à l’horizontale. Quand la pièce et l’espace libre ont la même surface, un quart de tour peut suffire.",
+        "Pour réduire les possibilités, regardez l’orientation de l’espace avant de déplacer la pièce. Approchez une pièce verticale d’un espace horizontal, tournez-la et regardez à nouveau."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Eine Vierteldrehung ausprobieren",
+      "summary": "Mit einer 90-Grad-Drehung passt dasselbe Teil an eine andere Stelle.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Drehst du ein Teil, das zwei Felder übereinander belegt, um 90 Grad, belegt es zwei Felder nebeneinander. Haben Teil und Lücke dieselbe Fläche, kann eine kleine Drehung schon reichen.",
+        "Schau dir die Richtung der Lücke an, bevor du das Teil bewegst. So grenzt du die Möglichkeiten ein. Halte ein senkrechtes Teil an eine breite Lücke, dreh es und schau noch einmal hin."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Coba putar seperempat putaran",
+      "summary": "Putaran 90 derajat memberi posisi baru pada benda yang sama.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Putar benda yang menempati dua petak vertikal sejauh 90 derajat, lalu benda itu akan menempati dua petak mendatar. Jika luas benda dan ruang kosong sama, putaran kecil bisa membuat keduanya pas.",
+        "Perhatikan arah ruang kosong sebelum menggeser benda agar pilihan lebih sedikit. Dekatkan benda vertikal ke ruang mendatar, putar, lalu lihat lagi."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "ลองหมุนชิ้นส่วนหนึ่งในสี่รอบ",
+      "summary": "หมุน 90 องศา ชิ้นเดิมก็วางได้อีกแบบ",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ชิ้นที่กินพื้นที่สองช่องในแนวตั้งจะกินพื้นที่สองช่องในแนวนอนเมื่อหมุน 90 องศา ถ้าชิ้นกับที่ว่างมีพื้นที่เท่ากัน การหมุนเพียงนิดเดียวก็อาจทำให้วางพอดี",
+        "ดูแนวของที่ว่างก่อนขยับชิ้น จะได้ตัดตัวเลือกบางส่วนออก ลองเอาชิ้นแนวตั้งไปทาบกับช่องแนวนอน แล้วหมุนชิ้นดูอีกครั้ง"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Thử xoay một phần tư vòng",
+      "summary": "Xoay 90 độ cho cùng một miếng thêm một cách đặt.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Xoay miếng dài hai ô theo chiều dọc 90 độ, nó sẽ chiếm hai ô theo chiều ngang. Khi miếng và chỗ trống có cùng diện tích, một lần xoay có thể đủ để chúng vừa nhau.",
+        "Hãy nhìn hướng của chỗ trống trước khi di chuyển miếng để thu hẹp lựa chọn. Thử đưa miếng dọc đến một khoảng trống ngang, xoay miếng rồi xem lại."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Çeyrek tur çevirmeyi dene",
+      "summary": "90 derecelik bir dönüş, aynı parçaya yeni bir yerleşim olanağı verir.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Dikey iki kare kaplayan bir parçayı 90 derece çevirirsen yatay iki kare kaplar. Parçanın alanı boşlukla aynıysa küçük bir dönüş parçanın sığmasına yetebilir.",
+        "Seçenekleri azaltmak için parçayı oynatmadan önce boşluğun yönüne bak. Dikey bir parçayı yatay bir boşluğa yaklaştır, çevir ve bir daha bak."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "image_height": 979,
+  "date": "2026-12-04",
+  "time": "17:50"
+}
