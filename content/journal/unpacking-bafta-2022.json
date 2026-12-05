@@ -1,0 +1,146 @@
+{
+  "image": "journal-camp.webp",
+  "editions": {
+    "ko": {
+      "title": "물건을 놓는 일로 전하는 이야기",
+      "summary": "2022년 BAFTA에서 《Unpacking》이 받은 두 상을 돌아봅니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "BAFTA의 공식 발표에 따르면 《Unpacking》은 2022년 게임 어워즈에서 내러티브 부문과 대중 투표로 정하는 EE 올해의 게임을 받았습니다. 상자에서 물건을 꺼내 새 공간에 두며 한 사람의 삶을 알아가는 게임입니다.",
+        "같은 물건을 다음 공간에서 다시 만나면 전에 어디에 놓았는지 떠올릴 수 있습니다. 물건을 놓는 행동만으로도 이야기를 전할 수 있다는 점이 눈에 들어옵니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "en": {
+      "title": "The stories objects can tell",
+      "summary": "Looking back at the two awards Unpacking received at the 2022 BAFTA Games Awards.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "According to BAFTA’s announcement, Unpacking won Narrative and the public-voted EE Game of the Year in 2022. The game lets you get to know a life by taking possessions out of boxes and finding places for them in new spaces.",
+        "Seeing an object again in another room can bring back where you put it last time. It’s a small example of how placing things can help tell a story."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "ja": {
+      "title": "物を置くことで伝わる物語",
+      "summary": "『Unpacking』が2022年のBAFTAゲーム賞で受賞した二つの賞を振り返ります。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "BAFTAの公式発表によると、『Unpacking』は2022年にナラティブ部門と一般投票で選ぶEEゲーム・オブ・ザ・イヤーを受賞しました。箱から物を出して新しい空間に置きながら、ある人の暮らしを知っていくゲームです。",
+        "別の部屋で同じ物を見かけると、前にどこに置いたかを思い出すことがあります。物を置くしぐさから物語が伝わる小さな例です。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "zh-Hant": {
+      "title": "物件擺放之間的故事",
+      "summary": "回顧《Unpacking》在 2022 年 BAFTA 遊戲獎拿到的兩項獎。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "根據 BAFTA 官方公告，《Unpacking》在 2022 年獲得敘事獎，以及由大眾投票選出的 EE 年度遊戲獎。玩家從箱子裡取出物品，在新空間裡找地方擺放，慢慢認識一個人的生活。",
+        "在另一個房間看見同一件物品時，可能會想起上一次把它放在哪裡。物件的擺放本身也能傳達故事。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "es": {
+      "title": "Las historias que cuentan los objetos",
+      "summary": "Recordamos los dos premios que recibió Unpacking en los BAFTA de videojuegos de 2022.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "Según el anuncio de BAFTA, Unpacking ganó en 2022 los premios a narrativa y a juego del año de EE, este último elegido por el público. El juego permite conocer una vida al sacar pertenencias de sus cajas y colocarlas en espacios nuevos.",
+        "Volver a ver un objeto en otra habitación puede recordarte dónde lo pusiste antes. Es un ejemplo sencillo de cómo colocar cosas puede ayudar a contar una historia."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "pt-BR": {
+      "title": "As histórias que os objetos contam",
+      "summary": "Uma olhada nos dois prêmios que Unpacking recebeu no BAFTA Games Awards de 2022.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "Segundo o anúncio da BAFTA, Unpacking venceu em 2022 nas categorias de narrativa e jogo do ano da EE, esta última decidida por voto popular. A gente conhece uma vida tirando pertences das caixas e encontrando um lugar para eles em novos espaços.",
+        "Rever um objeto em outro cômodo pode trazer à memória onde você o colocou antes. É um pequeno exemplo de como arrumar coisas ajuda a contar uma história."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "fr": {
+      "title": "Les histoires que racontent les objets",
+      "summary": "Retour sur les deux prix remportés par Unpacking aux BAFTA Games Awards 2022.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Selon l’annonce de la BAFTA, Unpacking a remporté en 2022 le prix de la narration et le titre EE de jeu de l’année, décerné par le public. En sortant des affaires de leurs cartons et en les rangeant dans de nouveaux espaces, on découvre la vie d’une personne.",
+        "Retrouver un objet dans une autre pièce peut rappeler où on l’avait rangé. Un geste de rangement peut ainsi participer au récit."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "de": {
+      "title": "Was Gegenstände erzählen können",
+      "summary": "Ein Blick zurück auf die zwei Auszeichnungen für Unpacking bei den BAFTA Games Awards 2022.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Laut Bekanntgabe der BAFTA gewann Unpacking 2022 in der Kategorie Narrative und wurde vom Publikum zum EE Game of the Year gewählt. Im Spiel lernt man ein Leben kennen, indem man Gegenstände aus Kartons nimmt und ihnen in neuen Räumen einen Platz gibt.",
+        "Taucht ein Gegenstand in einem anderen Zimmer wieder auf, erinnert man sich vielleicht daran, wo man ihn vorher abgestellt hat. So kann schon das Platzieren von Dingen dabei helfen, eine Geschichte zu erzählen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "id": {
+      "title": "Cerita yang bisa disampaikan benda",
+      "summary": "Menengok dua penghargaan yang diraih Unpacking di BAFTA Games Awards 2022.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Menurut pengumuman BAFTA, pada 2022 Unpacking memenangi kategori Narasi dan EE Game of the Year yang dipilih lewat suara publik. Gim ini mengajak kita mengenal kehidupan seseorang dengan mengeluarkan barang dari kardus dan menatanya di tempat baru.",
+        "Menemukan benda yang sama di ruangan lain bisa mengingatkan kita pada tempat menaruhnya sebelumnya. Itu contoh kecil bagaimana menata benda dapat membantu menyampaikan cerita."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "th": {
+      "title": "เรื่องราวที่ข้าวของบอกเล่าได้",
+      "summary": "ย้อนดูสองรางวัลที่ Unpacking ได้รับจากเวที BAFTA Games Awards ปี 2022",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ตามประกาศของ BAFTA ในปี 2022 เกม Unpacking คว้ารางวัลการเล่าเรื่องและรางวัล EE Game of the Year จากการโหวตของประชาชน เกมให้เราค่อย ๆ รู้จักชีวิตคนคนหนึ่งผ่านการหยิบของออกจากกล่องแล้วจัดวางในพื้นที่ใหม่",
+        "เมื่อเจอของชิ้นเดิมในอีกห้อง เราอาจนึกออกว่าเคยวางไว้ตรงไหน การจัดของจึงเป็นส่วนหนึ่งของการเล่าเรื่องได้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "vi": {
+      "title": "Những câu chuyện đồ vật có thể kể",
+      "summary": "Nhìn lại hai giải thưởng của Unpacking tại BAFTA Games Awards năm 2022.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Theo thông báo của BAFTA, năm 2022 Unpacking thắng hạng mục Kể chuyện và giải EE Game of the Year do công chúng bình chọn. Bạn dần hiểu về cuộc đời một người bằng cách lấy đồ ra khỏi thùng và tìm chỗ cho chúng trong những không gian mới.",
+        "Gặp lại một món đồ ở căn phòng khác có thể khiến bạn nhớ lần trước đã đặt nó ở đâu. Đó là một ví dụ nhỏ về cách việc sắp đồ góp phần kể chuyện."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    },
+    "tr": {
+      "title": "Eşyaların anlatabildiği hikâyeler",
+      "summary": "Unpacking’in 2022 BAFTA Oyun Ödülleri’nde aldığı iki ödüle bir bakış.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "BAFTA’nın açıklamasına göre Unpacking, 2022’de Anlatı ödülünü ve halkın oylarıyla belirlenen EE Yılın Oyunu ödülünü kazandı. Oyunda eşyaları kutulardan çıkarıp yeni alanlara yerleştirerek bir kişinin hayatını tanıyorsun.",
+        "Aynı eşyayı başka bir odada görünce önceki yerini hatırlayabilirsin. Eşya yerleştirmenin hikâye anlatımına katkısına küçük bir örnek."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-11-28"
+    }
+  },
+  "sources": [
+    {
+      "label": "BAFTA",
+      "url": "https://www.bafta.org/media-centre/press-releases/bafta-games-awards-2022-winners-announced/"
+    }
+  ],
+  "image_height": 979,
+  "date": "2026-12-05",
+  "time": "15:39"
+}
