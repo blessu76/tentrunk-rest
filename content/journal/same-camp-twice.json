@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "같은 장비로 캠핑장 두 번 꾸미기",
+      "summary": "텐트는 그대로 두고, 의자 자리 하나로 캠핑장의 분위기를 바꿔 보세요.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "트렁크에서 겨우 자리를 찾았던 의자도 캠핑장에 도착하면 어디에 둘지 다시 고르게 됩니다. 아래 장비 목록에서 텐트와 의자를 하나씩 길게 눌러 끌어 보세요. 텐트를 먼저 놓고, 의자는 텐트 입구 옆에 놓아 보세요. 신발을 털고 잠깐 쉬어 가기 좋은 자리처럼 보입니다.",
+        "이번에는 텐트를 그대로 두고, 의자를 길게 눌러 조금 더 먼 곳으로 끌어 보세요. 의자 옆의 빈 공간까지 하나의 풍경으로 보일 수 있어요. 어느 쪽에 더 오래 앉아 있고 싶나요? 다음 여행을 준비할 때, 그 자리에 둘 물건 하나를 먼저 떠올려 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "en": {
+      "title": "Set up the same camp twice",
+      "summary": "Keep the tent where it is and see how moving one chair changes the campsite.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "The chair you squeezed into the trunk needs a place again when you reach camp. Press and hold each item in the gear tray, then drag it onto the campsite. Set the tent down first and place the chair beside its entrance. It looks like a good place to sit and shake the dust off your shoes.",
+        "Now leave the tent in place, press and hold the chair, and drag it a little farther away. The empty space beside it might start to look like part of the scene. Which spot would you rather sit in? When you pack for your next trip, picture one thing you’d want to put there."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "ja": {
+      "title": "同じ道具でキャンプの景色を二度つくる",
+      "summary": "テントはそのままに、椅子を一脚動かして景色の変化を見てみましょう。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "トランクに何とか収まった椅子も、キャンプ場に着けば置き場所を選び直します。下の道具一覧でテントと椅子を一つずつ長押しして、キャンプサイトへドラッグしてみましょう。先にテントを設営し、椅子は入口のそばに置きます。座って靴のほこりを払うのにちょうどよさそうです。",
+        "今度はテントをそのままにして、椅子を長押ししたまま少し離れた場所へドラッグしてみましょう。椅子の横の余白まで、風景の一部に見えてくるかもしれません。どちらに長く座っていたいですか。次の旅の荷造りでは、そこに置きたい物を一つ思い浮かべてみましょう。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "zh-Hant": {
+      "title": "用同一套裝備，布置兩次營地",
+      "summary": "帳篷留在原地，挪一挪椅子，看看營地的景色怎麼變。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "好不容易塞進後車廂的椅子，到了營地又得找個位置。在下方的裝備列長按裝備，再拖到營地。先搭好帳篷，再把椅子放到入口旁。那裡看起來很適合坐下來，拍拍鞋上的灰。",
+        "這回讓帳篷留在原地，長按椅子，再把它拖遠一點。椅子旁的空地，也許一下子就成了景色的一部分。你會想在哪裡多坐一會兒？下次收拾行李時，先想一件你想放在那裡的東西。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "es": {
+      "title": "Monta dos veces el mismo campamento",
+      "summary": "Deja la tienda en su sitio y fíjate en cómo cambia el campamento al mover una silla.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "La silla que encajaste a duras penas en el maletero necesita un sitio al llegar al campamento. En la bandeja de equipo, mantén pulsado cada objeto y arrástralo al campamento. Coloca primero la tienda y luego pon la silla junto a la entrada. Parece un buen sitio para sentarse y sacudirse el polvo de los zapatos.",
+        "Ahora deja la tienda donde está, mantén pulsada la silla y arrástrala un poco más lejos. Puede que hasta el espacio vacío a su lado parezca parte del paisaje. ¿En cuál de los dos sitios te quedarías más rato? Al preparar el próximo viaje, imagina una cosa que te gustaría poner ahí."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "pt-BR": {
+      "title": "Monte o mesmo acampamento duas vezes",
+      "summary": "Deixe a barraca no lugar e veja como mudar uma cadeira transforma o camping.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "A cadeira que você encaixou com esforço no porta-malas precisa de um lugar quando chega ao camping. Na bandeja de equipamentos, toque e segure cada item antes de arrastá-lo para o camping. Coloque primeiro a barraca e depois a cadeira perto da entrada. Parece um bom canto para sentar e tirar a poeira dos sapatos.",
+        "Agora deixe a barraca no lugar, toque e segure a cadeira e arraste-a um pouco mais para longe. Até o espaço vazio ao lado dela pode virar parte da paisagem. Em qual dos dois cantos você ficaria mais tempo? Ao arrumar o próximo passeio, pense em uma coisa que você gostaria de colocar ali."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "fr": {
+      "title": "Deux façons d’installer le même campement",
+      "summary": "Gardez la tente en place et voyez ce qu’une chaise déplacée change au décor.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "La chaise que vous avez réussi à faire rentrer dans le coffre doit retrouver une place au campement. Dans la barre d’équipement, appuyez longuement sur chaque objet, puis faites-le glisser jusqu’au campement. Installez d’abord la tente, puis placez la chaise à côté de l’entrée. On s’y verrait bien assis pour secouer la poussière de ses chaussures.",
+        "Cette fois, gardez la tente en place, appuyez longuement sur la chaise et faites-la glisser un peu plus loin. Même le coin vide à côté peut prendre sa place dans le paysage. Où aimeriez-vous rester assis un peu plus longtemps ? En préparant votre prochain départ, imaginez un objet que vous auriez envie d’y poser."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "de": {
+      "title": "Bau dasselbe Lager zweimal auf",
+      "summary": "Lass das Zelt stehen und schau, wie ein verschobener Stuhl den Campingplatz verändert.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Der Stuhl, den du gerade noch in den Kofferraum bekommen hast, braucht am Campingplatz einen neuen Platz. Halte die Ausrüstung unten in der Leiste jeweils gedrückt und zieh sie auf den Campingplatz. Stell zuerst das Zelt auf und platziere den Stuhl neben dem Eingang. Da könnte man sich gut hinsetzen und den Staub von den Schuhen klopfen.",
+        "Lass diesmal das Zelt stehen, halte den Stuhl gedrückt und zieh ihn ein Stück weiter weg. Vielleicht wirkt die freie Stelle daneben plötzlich wie ein Teil der Landschaft. Wo würdest du lieber länger sitzen? Stell dir beim Packen für die nächste Tour eine Sache vor, die du dort abstellen möchtest."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "id": {
+      "title": "Tata perkemahan yang sama dua kali",
+      "summary": "Biarkan tenda di tempatnya dan lihat bagaimana memindahkan satu kursi mengubah suasana.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Kursi yang susah payah kamu masukkan ke bagasi perlu tempat lagi saat tiba di perkemahan. Tekan dan tahan perlengkapan di bilah bawah satu per satu, lalu seret ke area perkemahan. Pasang tenda terlebih dahulu, lalu letakkan kursi di samping pintu masuk tenda. Tempat itu kelihatannya pas untuk duduk dan menepuk debu dari sepatu.",
+        "Sekarang biarkan tenda di tempatnya, lalu tekan dan tahan kursi dan seret sedikit lebih jauh. Ruang kosong di samping kursi mungkin justru terlihat seperti bagian dari pemandangan. Di mana kamu ingin duduk lebih lama? Saat berkemas untuk perjalanan berikutnya, bayangkan satu barang yang ingin kamu taruh di situ."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "th": {
+      "title": "จัดแคมป์เดิมสองแบบ",
+      "summary": "วางเต็นท์ไว้ที่เดิม แล้วดูว่าการย้ายเก้าอี้ตัวเดียวเปลี่ยนบรรยากาศแค่ไหน",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "เก้าอี้ที่เบียดใส่ท้ายรถมาได้ พอถึงลานแคมป์ก็ต้องหาที่วางอีกครั้ง แตะอุปกรณ์แต่ละชิ้นในแถบด้านล่างค้างไว้แล้วลากไปวางในลานแคมป์ ตั้งเต็นท์ก่อน แล้ววางเก้าอี้ไว้ข้างทางเข้าเต็นท์ ตรงนั้นดูเหมาะกับการนั่งปัดฝุ่นออกจากรองเท้า",
+        "คราวนี้ให้เต็นท์อยู่ที่เดิม แล้วแตะเก้าอี้ค้างไว้ก่อนลากออกไปอีกนิด ที่ว่างข้างเก้าอี้อาจกลายเป็นส่วนหนึ่งของวิวขึ้นมา คุณอยากนั่งนานขึ้นตรงไหน ตอนจัดของไปเที่ยวครั้งหน้า ลองนึกถึงของหนึ่งชิ้นที่อยากวางตรงนั้น"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "vi": {
+      "title": "Dựng cùng một trại theo hai cách",
+      "summary": "Giữ nguyên vị trí lều và xem việc dịch một chiếc ghế thay đổi khung cảnh ra sao.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Chiếc ghế bạn chật vật xếp vào cốp xe lại cần một chỗ đặt khi đến trại. Nhấn giữ từng món trong khay đồ bên dưới rồi kéo ra khu cắm trại. Dựng lều trước, sau đó đặt ghế cạnh cửa lều. Chỗ đó trông vừa hợp để ngồi xuống phủi bụi trên giày.",
+        "Lần này hãy giữ nguyên lều, nhấn giữ chiếc ghế rồi kéo ra xa thêm một chút. Khoảng trống bên ghế có khi cũng trở thành một phần khung cảnh. Bạn muốn ngồi lâu hơn ở đâu? Khi xếp đồ cho chuyến tới, hãy nghĩ đến một món bạn muốn đặt ở đó."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    },
+    "tr": {
+      "title": "Aynı kampı iki kez kur",
+      "summary": "Çadırı yerinde bırak ve bir sandalyeyi taşımanın kamp alanını nasıl değiştirdiğine bak.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "Bagaja güç bela sığdırdığın sandalyeye kampa varınca yeniden bir yer bulman gerekiyor. Alttaki ekipman simgelerine tek tek dokunup basılı tut, sonra ekipmanı kamp alanına sürükle. Önce çadırı kur, ardından sandalyeyi çadırın girişinin yanına yerleştir. Oturup ayakkabılarının tozunu silkelemek için güzel bir yere benziyor.",
+        "Bu kez çadırı yerinde bırak, sandalyeye basılı tut ve onu biraz daha uzağa sürükle. Yanındaki boşluk bile manzaranın bir parçası gibi görünmeye başlayabilir. Hangisinde daha uzun oturmak isterdin? Bir sonraki geziye hazırlanırken oraya koymak isteyeceğin bir eşya düşün."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-07"
+    }
+  },
+  "date": "2026-12-08",
+  "time": "16:23"
+}
