@@ -1,0 +1,140 @@
+{
+  "image": "journal-packing.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "눈 오는 날엔 텐트 위의 눈부터",
+      "summary": "계절은 겨울, 날씨는 눈으로 고르면 트렁크도 캠핑장도 달라집니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "여행을 고를 때 계절을 겨울로, 날씨를 눈으로 정해 보세요. 체크리스트에 따뜻한 침낭과 난로가 올라옵니다. 캠핑 난로는 트렁크에서 두 칸을 차지하니, 침낭과 함께 먼저 자리를 정해 두고 나머지 짐을 그 둘레에 끼워 넣어 보세요.",
+        "캠핑장에 도착해 텐트를 세우면 할 거리에 「텐트 눈 털기」가 나타납니다. 세 번 두드려 눈을 털어 내 보세요. 낮이나 아침에는 「눈사람 만들기」와 「눈싸움」을, 저녁에는 「난로 켜기」를 해 볼 수 있습니다. 난로를 캠핑장에 놓아 두었다면 밤에는 「눈 오는 밤 멍」으로 내리는 눈을 가만히 바라볼 수 있습니다. 다음 겨울 여행을 준비할 때, 트렁크의 어느 칸을 난로에 내어 줄지 먼저 떠올려 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "en": {
+      "title": "Brush the snow off the tent first",
+      "summary": "Choose Winter and Snow, and both your trunk and your campsite change.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "When you plan a trip, set the season to Winter and the weather to Snow. A Warm sleeping bag and a Heater appear on your checklist. The Camp heater takes up two trunk cells, so find a spot for it and the sleeping bag first, then fit the rest of your gear around them.",
+        "Once you reach camp and set up the tent, “Brush snow off the tent” shows up as something to do. Tap three times to clear it. During the day or in the morning, try “Build a snowman” or “Have a snowball fight,” and in the evening, “Turn on the heater.” If you’ve set the heater up at camp, “Watch the snowfall” lets you sit quietly with the falling snow at night. Before your next winter trip, think about which part of the trunk you’d give to the heater."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "ja": {
+      "title": "雪の日は、まずテントの雪を払う",
+      "summary": "季節を冬、天気を雪にすると、トランクの中もキャンプ場での過ごし方も変わります。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "旅を選ぶとき、季節を「冬」、天気を「雪」にしてみてください。持ち物リストに「暖かい寝袋」と「ストーブ」が加わります。キャンプ用ストーブはトランクの2マスを使うので、寝袋と一緒に先に置き場所を決めてから、残りの道具をそのまわりに詰めてみましょう。",
+        "キャンプ場に着いてテントを張ると、やることに「テントの雪を払う」が出てきます。3回タップして雪を払ってみてください。昼や朝には「雪だるま作り」や「雪合戦」、夕方には「ストーブをつける」ができます。ストーブをキャンプ場に置いたなら、夜は「降る雪を眺める」で静かに雪を見ていられます。次の冬の旅では、トランクのどのマスをストーブに譲るか、先に考えてみてください。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "zh-Hant": {
+      "title": "下雪天，先拂掉帳篷上的雪",
+      "summary": "把季節選成冬天、天氣選成下雪，行李廂和營地都會不一樣。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "規劃旅程時，試著把季節設為「冬天」、天氣設為「下雪」。裝備清單上會出現「保暖睡袋」和「暖爐」。露營暖爐在行李廂裡占兩格，先替它和睡袋找好位置，再把其他裝備塞進周圍吧。",
+        "抵達營地、搭好帳篷後，可做的事裡會出現「拂掉帳篷上的雪」。點三下把雪拂掉。白天或早上可以「堆雪人」、「打雪仗」，傍晚可以「打開暖爐」。如果在營地擺好了暖爐，夜裡就能用「看下雪」靜靜看著雪落下。下次準備冬天的旅程時，先想想要把行李廂的哪一格讓給暖爐。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "es": {
+      "title": "Primero, quita la nieve de la tienda",
+      "summary": "Elige Invierno y Nieve, y cambian tanto el maletero como el campamento.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "Al planear un viaje, elige la estación Invierno y el tiempo Nieve. En la lista de equipo aparecerán un saco de dormir cálido y un calefactor. El calefactor de camping ocupa dos casillas del maletero, así que busca primero un sitio para él y para el saco, y luego acomoda el resto del equipo a su alrededor.",
+        "Cuando llegues al campamento y montes la tienda, aparecerá «Quitar la nieve de la tienda». Toca tres veces para despejarla. De día o por la mañana, prueba «Hacer un muñeco de nieve» o «Jugar con bolas de nieve», y por la tarde, «Encender el calefactor». Si colocaste el calefactor en el campamento, por la noche «Mirar la nieve caer» te deja contemplar la nieve con calma. Antes de tu próximo viaje de invierno, piensa qué parte del maletero le darías al calefactor."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "pt-BR": {
+      "title": "Primeiro, tire a neve da barraca",
+      "summary": "Escolha Inverno e Neve, e mudam tanto o porta-malas quanto o acampamento.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "Ao planejar uma viagem, escolha a estação Inverno e o tempo Neve. Na lista de equipamentos vão aparecer um saco de dormir quente e um aquecedor. O aquecedor de camping ocupa dois espaços do porta-malas, então encontre primeiro um lugar para ele e para o saco de dormir e depois encaixe o resto do equipamento em volta.",
+        "Quando chegar ao acampamento e montar a barraca, vai aparecer “Tirar a neve da barraca”. Toque três vezes para limpar. De dia ou de manhã, experimente “Fazer um boneco de neve” ou “Brincar de guerra de bolas de neve” e, no fim da tarde, “Ligar o aquecedor”. Se você colocou o aquecedor no acampamento, à noite “Ver a neve cair” deixa você observar a neve com calma. Antes da próxima viagem de inverno, pense em qual parte do porta-malas você daria ao aquecedor."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "fr": {
+      "title": "D’abord, retirer la neige de la tente",
+      "summary": "Choisissez Hiver et Neige : le coffre comme le camping ne sont plus les mêmes.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "En préparant un voyage, choisissez la saison Hiver et la météo Neige. Un sac de couchage chaud et un chauffage s’ajoutent à la liste de matériel. Le chauffage de camping occupe deux cases du coffre : trouvez-lui une place en premier, avec le sac de couchage, puis glissez le reste du matériel autour.",
+        "Une fois au camping, la tente montée, « Retirer la neige de la tente » apparaît parmi les choses à faire. Touchez trois fois pour la dégager. Le jour ou le matin, essayez « Faire un bonhomme de neige » ou « Faire une bataille de boules de neige », et le soir, « Allumer le chauffage ». Si vous avez installé le chauffage au camping, « Regarder la neige tomber » vous laisse contempler la neige en silence la nuit. Avant votre prochain voyage d’hiver, demandez-vous quelle partie du coffre vous laisseriez au chauffage."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "de": {
+      "title": "Zuerst den Schnee vom Zelt fegen",
+      "summary": "Wähl Winter und Schnee – dann ändern sich Kofferraum und Campingplatz.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Stell beim Planen einer Reise die Jahreszeit auf Winter und das Wetter auf Schnee. Auf der Packliste erscheinen ein warmer Schlafsack und ein Heizer. Der Campingheizer belegt zwei Fächer im Kofferraum. Such ihm und dem Schlafsack also zuerst einen Platz und pack den Rest der Ausrüstung drumherum.",
+        "Wenn du auf dem Campingplatz ankommst und das Zelt aufstellst, taucht „Schnee vom Zelt fegen“ auf. Tippe dreimal, um es freizufegen. Tagsüber oder morgens kannst du „Schneemann bauen“ oder eine „Schneeballschlacht“ ausprobieren, am Abend „Heizer einschalten“. Wenn du den Heizer auf dem Platz aufgestellt hast, kannst du nachts mit „Schneefall beobachten“ in Ruhe dem fallenden Schnee zusehen. Überleg vor deiner nächsten Winterreise, welchen Teil des Kofferraums du dem Heizer überlassen würdest."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "id": {
+      "title": "Sapu dulu salju dari tenda",
+      "summary": "Pilih musim Dingin dan cuaca Salju, maka bagasi dan perkemahanmu ikut berubah.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Saat merencanakan perjalanan, pilih musim Dingin dan cuaca Salju. Kantong tidur hangat dan pemanas akan muncul di daftar perlengkapan. Pemanas kemah memakan dua petak bagasi, jadi tentukan dulu tempatnya bersama kantong tidur, lalu selipkan perlengkapan lain di sekitarnya.",
+        "Setelah tiba di perkemahan dan mendirikan tenda, “Sapu salju dari tenda” akan muncul. Ketuk tiga kali untuk membersihkannya. Siang atau pagi hari, coba “Buat manusia salju” atau “Perang bola salju”, dan sore harinya “Nyalakan pemanas”. Kalau kamu sudah memasang pemanas di perkemahan, malam harinya “Pandang salju turun” membiarkanmu menikmati salju yang turun dengan tenang. Sebelum perjalanan musim dingin berikutnya, pikirkan bagian bagasi mana yang akan kamu berikan untuk pemanas."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "th": {
+      "title": "หิมะตกวันไหน ปัดหิมะออกจากเต็นท์ก่อน",
+      "summary": "เลือกฤดูหนาวและอากาศหิมะ แล้วทั้งท้ายรถและลานแคมป์จะเปลี่ยนไป",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ตอนวางแผนทริป ลองตั้งฤดูเป็น “หนาว” และอากาศเป็น “หิมะ” แล้วในรายการอุปกรณ์จะมีถุงนอนกันหนาวกับเครื่องทำความร้อนเพิ่มขึ้นมา เครื่องทำความร้อนสำหรับแคมป์กินพื้นที่ท้ายรถสองช่อง จึงลองหาที่ให้มันกับถุงนอนก่อน แล้วค่อยจัดอุปกรณ์ที่เหลือไว้รอบ ๆ",
+        "เมื่อถึงลานแคมป์และกางเต็นท์แล้ว จะมี “ปัดหิมะออกจากเต็นท์” ขึ้นมา แตะสามครั้งเพื่อปัดหิมะออก ช่วงกลางวันหรือเช้า ลอง “ปั้นตุ๊กตาหิมะ” หรือ “ปาหิมะเล่น” ส่วนตอนเย็นลอง “เปิดเครื่องทำความร้อน” ถ้าวางเครื่องทำความร้อนไว้ในลานแคมป์แล้ว ตอนกลางคืนจะ “ดูหิมะตก” ได้อย่างเงียบ ๆ ก่อนทริปฤดูหนาวครั้งหน้า ลองนึกดูว่าจะยกท้ายรถส่วนไหนให้เครื่องทำความร้อน"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "vi": {
+      "title": "Ngày tuyết rơi, gạt tuyết khỏi lều trước",
+      "summary": "Chọn mùa Đông và thời tiết Tuyết, cả cốp xe lẫn khu cắm trại đều đổi khác.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Khi lên kế hoạch cho chuyến đi, hãy chọn mùa Đông và thời tiết Tuyết. Danh sách đồ sẽ có thêm túi ngủ ấm và máy sưởi. Máy sưởi dã ngoại chiếm hai ô cốp, nên hãy tìm chỗ cho nó và túi ngủ trước, rồi xếp phần đồ còn lại quanh đó.",
+        "Khi đến khu cắm trại và dựng lều, “Gạt tuyết khỏi lều” sẽ hiện ra. Chạm ba lần để gạt sạch tuyết. Ban ngày hoặc buổi sáng, hãy thử “Nặn người tuyết” hay “Ném tuyết”, còn buổi tối thì “Bật máy sưởi”. Nếu bạn đã đặt máy sưởi ở khu cắm trại, ban đêm bạn có thể “Ngắm tuyết rơi” trong yên lặng. Trước chuyến đi mùa đông tới, hãy nghĩ xem bạn sẽ nhường phần nào của cốp cho máy sưởi."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    },
+    "tr": {
+      "title": "Önce çadırdaki karı temizle",
+      "summary": "Kış ve Kar’ı seç; hem bagaj hem kamp alanı değişir.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Bir yolculuk planlarken mevsimi Kış, havayı Kar olarak seç. Kontrol listesine sıcak uyku tulumu ve ısıtıcı eklenir. Kamp ısıtıcısı bagajda iki göz kaplar; önce ona ve uyku tulumuna bir yer bul, sonra kalan malzemeyi çevrelerine yerleştir.",
+        "Kamp alanına varıp çadırı kurduğunda “Çadırdaki karı temizle” belirir. Temizlemek için üç kez dokun. Gündüz ya da sabah “Kardan adam yap” veya “Kartopu oyna”yı, akşam da “Isıtıcıyı aç”ı dene. Isıtıcıyı kamp alanına yerleştirdiysen gece “Kar yağışını seyret” ile yağan karı sakince izleyebilirsin. Bir sonraki kış yolculuğundan önce, bagajın hangi kısmını ısıtıcıya ayıracağını düşün."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-08"
+    }
+  },
+  "date": "2026-12-09",
+  "time": "14:53"
+}
