@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "태풍이 오기 전에 팩부터",
+      "summary": "날씨를 태풍으로 고르면, 텐트가 밤을 버틸지는 텐트와 단조팩·스트링에 달려 있습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "태풍은 계절을 여름이나 가을로 정했을 때 고를 수 있는 날씨입니다. 날씨를 태풍으로 정하면 체크리스트에 방풍 텐트와 단조팩·스트링이 올라옵니다. 단조팩·스트링은 트렁크에서 한 칸만 차지하니, 큰 텐트를 먼저 싣고 남은 틈에 끼워 넣어 보세요.",
+        "캠핑장에 텐트와 단조팩·스트링을 놓으면 할 거리에 「팩 박기(단조팩 쾅쾅)」가 나타납니다. 세 번 눌러 팩을 박아 두세요. 텐트가 버틸지는 밤이 되는 순간 정해집니다. 방풍 텐트와 단조팩·스트링을 캠핑장에 놓고 팩까지 박았다면 「텐트 버팀」, 하나라도 빠졌다면 「텐트 날아감」이 됩니다. 텐트가 버텼다면 밤에 「돌풍 버티기」를 해 볼 수 있고, 날아갔다면 「텐트 찾아오기」로 텐트를 되찾아 올 수 있습니다. 아침에는 「태풍 뒷정리」와 「무지개 찾기」가 기다립니다. 다음 태풍 여행에서는 텐트를 세우자마자 팩부터 박아 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "en": {
+      "title": "Hammer in the pegs before the typhoon",
+      "summary": "Choose Typhoon, and whether your tent lasts the night comes down to the tent and your Forged pegs and guy lines.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "Typhoon is a weather option when you set the season to Summer or Fall. Choose Typhoon, and a Windproof tent and Pegs and guy lines appear on your checklist. Forged pegs and guy lines take up just one trunk cell, so load your big tent first and slip them into a gap.",
+        "Once the tent and the pegs and guy lines are set up at camp, “Hammer the tent pegs” shows up as something to do. Tap three times to drive them in. Whether the tent holds is decided the moment night falls. With a windproof tent and the pegs and guy lines set up at camp, and the pegs hammered in, you get “Tent held”; miss any one of them and you get “Tent blown away.” If the tent held, try “Ride out the gust” at night. If it blew away, “Retrieve the tent” brings it back. In the morning, “Tidy up after the storm” and “Find a rainbow” are waiting. On your next typhoon trip, hammer in the pegs as soon as the tent is up."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "ja": {
+      "title": "台風が来る前に、まずペグを",
+      "summary": "天気を台風にすると、テントが夜を越せるかはテントと鍛造ペグと張り綱しだいです。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "台風は、季節を夏か秋にしたときに選べる天気です。天気を台風にすると、持ち物リストに耐風テントとペグと張り綱が加わります。鍛造ペグと張り綱はトランクの1マスしか使わないので、大きなテントを先に積んで、残ったすき間に差し込んでみてください。",
+        "キャンプ場にテントと鍛造ペグと張り綱を置くと、やることに「ペグを打つ」が現れます。3回タップしてペグを打っておきましょう。テントが持ちこたえるかは、夜になった瞬間に決まります。耐風テントと鍛造ペグと張り綱をキャンプ場に置き、ペグまで打っていれば「テントは無事」、ひとつでも欠けていれば「テントが飛ばされた」になります。テントが無事なら夜に「突風に耐える」に挑戦でき、飛ばされたなら「テントを取り戻す」でテントを取り戻せます。朝には「台風の後片づけ」と「虹を探す」が待っています。次の台風の旅では、テントを張ったらすぐにペグを打ってみてください。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "zh-Hant": {
+      "title": "颱風來之前，先敲營釘",
+      "summary": "天氣選颱風時，帳篷能不能撐過夜晚，取決於帳篷和鍛造營釘與營繩。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "颱風是季節選夏天或秋天時才能選的天氣。天氣選颱風後，裝備清單會多出抗風帳篷和營釘與營繩。鍛造營釘與營繩在行李廂裡只占一格，先放好大帳篷，再把它塞進剩下的空隙吧。",
+        "在營地放好帳篷和鍛造營釘與營繩後，可做的事裡會出現「敲營釘」。點三下把營釘敲好。帳篷撐不撐得住，會在入夜的那一刻決定。在營地放好抗風帳篷和鍛造營釘與營繩，也敲好了營釘，就會是「帳篷撐住了」；少了任何一項，就會是「帳篷被吹走了」。帳篷撐住的話，夜裡可以「挺過強風」；被吹走的話，可以用「找回帳篷」把帳篷找回來。早上還有「整理颱風後的營地」和「找彩虹」在等著。下次颱風天出發時，搭好帳篷就先敲營釘吧。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "es": {
+      "title": "Antes del tifón, las piquetas",
+      "summary": "Si eliges Tifón, que la tienda aguante la noche depende de la tienda y de tus Piquetas forjadas y vientos.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "Tifón es un tiempo que puedes elegir cuando la estación es Verano u Otoño. Si eliges Tifón, en tu lista de equipo aparecen Tienda resistente al viento y Piquetas y vientos. Las Piquetas forjadas y vientos ocupan una sola casilla del maletero, así que carga primero la tienda grande y mételas en un hueco.",
+        "Cuando coloques la tienda y las piquetas y vientos en el campamento, aparecerá “Clavar las piquetas” entre las cosas por hacer. Toca tres veces para clavarlas. Si la tienda aguanta o no se decide en el momento en que cae la noche. Con una tienda resistente al viento y las piquetas y vientos colocados en el campamento, y las piquetas clavadas, verás “La tienda resistió”; si falta cualquiera de las tres, verás “La tienda salió volando”. Si resistió, prueba “Aguantar la ráfaga” por la noche. Si salió volando, “Recuperar la tienda” te la devuelve. Por la mañana te esperan “Recoger después de la tormenta” y “Buscar un arcoíris”. En tu próximo viaje con tifón, clava las piquetas en cuanto montes la tienda."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "pt-BR": {
+      "title": "Antes do tufão, as estacas",
+      "summary": "Se você escolher Tufão, a barraca aguentar a noite depende da barraca e das suas Estacas forjadas e cordas.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "Tufão é um clima que você pode escolher quando a estação é Verão ou Outono. Ao escolher Tufão, Barraca resistente ao vento e Estacas e cordas aparecem na sua lista de equipamentos. As Estacas forjadas e cordas ocupam só um espaço do porta-malas, então coloque a barraca grande primeiro e encaixe-as em uma brecha.",
+        "Quando a barraca e as estacas e cordas estiverem no acampamento, “Martelar as estacas” aparece entre as coisas para fazer. Toque três vezes para fincá-las. Se a barraca vai aguentar ou não é decidido no momento em que a noite chega. Com uma barraca resistente ao vento montada, as estacas e cordas no acampamento e as estacas marteladas, você vê “A barraca resistiu”; se faltar qualquer um dos três, vê “O vento levou a barraca”. Se ela resistiu, experimente “Resistir à rajada” à noite. Se o vento a levou, “Recuperar a barraca” a traz de volta. De manhã, “Arrumar depois da tempestade” e “Procurar um arco-íris” estão esperando. Na próxima viagem com tufão, martele as estacas assim que a barraca estiver montada."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "fr": {
+      "title": "Avant le typhon, les piquets",
+      "summary": "Si vous choisissez Typhon, que la tente tienne la nuit dépend de la tente et de vos Piquets forgés et haubans.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Le typhon est une météo que vous pouvez choisir quand la saison est Été ou Automne. Choisissez Typhon, et Tente coupe-vent ainsi que Piquets et haubans apparaissent dans votre liste de matériel. Les Piquets forgés et haubans n’occupent qu’une case du coffre : chargez d’abord la grande tente, puis glissez-les dans un espace libre.",
+        "Une fois la tente et les piquets et haubans installés au camping, « Planter les piquets » apparaît parmi les choses à faire. Touchez trois fois pour les enfoncer. Que la tente tienne ou non se décide au moment où la nuit tombe. Avec une tente coupe-vent montée, les piquets et haubans installés au camping et les piquets plantés, vous obtenez « La tente a tenu » ; s’il manque un seul des trois, c’est « La tente s’est envolée ». Si elle a tenu, essayez « Résister à la rafale » la nuit. Si elle s’est envolée, « Récupérer la tente » la ramène. Le matin, « Ranger après la tempête » et « Chercher un arc-en-ciel » vous attendent. Lors de votre prochain voyage par typhon, plantez les piquets dès que la tente est montée."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "de": {
+      "title": "Vor dem Taifun zuerst die Heringe",
+      "summary": "Wählst du Taifun, hängt es vom Zelt und von „Geschmiedete Heringe und Abspannleinen“ ab, ob es die Nacht übersteht.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Taifun ist ein Wetter, das du wählen kannst, wenn die Jahreszeit Sommer oder Herbst ist. Wählst du Taifun, erscheinen Windfestes Zelt sowie Heringe und Abspannleinen auf deiner Packliste. Geschmiedete Heringe und Abspannleinen belegen nur ein Fach im Kofferraum. Lade also zuerst das große Zelt und schieb sie dann in eine Lücke.",
+        "Stehen das Zelt sowie Heringe und Abspannleinen auf dem Campingplatz, taucht „Heringe einschlagen“ auf. Tippe dreimal, um sie einzuschlagen. Ob das Zelt hält, entscheidet sich in dem Moment, in dem es Nacht wird. Steht ein windfestes Zelt, liegen die Heringe und Abspannleinen auf dem Campingplatz und die Heringe eingeschlagen, heißt es „Zelt hält“; fehlt auch nur eins davon, heißt es „Zelt weggeweht“. Hat das Zelt gehalten, probier nachts „Die Böe überstehen“. Wurde es weggeweht, holst du es mit „Zelt zurückholen“ wieder. Am Morgen warten „Nach dem Sturm aufräumen“ und „Regenbogen suchen“. Schlag auf deiner nächsten Taifunreise die Heringe ein, sobald das Zelt steht."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "id": {
+      "title": "Sebelum topan datang, pasak dulu",
+      "summary": "Kalau memilih Topan, tenda bertahan semalaman atau tidak bergantung pada tendanya dan Pasak tempa dan tali tenda.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Topan adalah cuaca yang bisa dipilih saat musimnya Panas atau Gugur. Kalau memilih Topan, Tenda tahan angin serta Pasak dan tali tenda muncul di daftar perlengkapan. Pasak tempa dan tali tenda hanya memakai satu petak bagasi, jadi muat tenda besar lebih dulu lalu selipkan ke celah yang tersisa.",
+        "Setelah tenda serta pasak dan tali tenda dipasang di perkemahan, “Pukul pasak tenda” muncul sebagai hal yang bisa dilakukan. Ketuk tiga kali untuk menancapkannya. Tenda bertahan atau tidak ditentukan saat malam tiba. Kalau tenda tahan angin sudah berdiri, pasak dan tali tenda sudah dipasang di perkemahan, dan pasaknya sudah dipukul, hasilnya “Tenda bertahan”; kalau satu saja terlewat, hasilnya “Tenda tertiup angin”. Kalau tenda bertahan, coba “Bertahan dari embusan angin” di malam hari. Kalau tertiup, “Ambil kembali tenda” akan membawanya kembali. Paginya, “Bereskan kemah setelah badai” dan “Cari pelangi” sudah menunggu. Di perjalanan bertopan berikutnya, pukul pasak begitu tenda berdiri."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "th": {
+      "title": "ก่อนไต้ฝุ่นมา ตอกสมอบกไว้ก่อน",
+      "summary": "ถ้าเลือกไต้ฝุ่น เต็นท์จะผ่านคืนไปได้หรือไม่ขึ้นอยู่กับเต็นท์และสมอบกเหล็กตีและเชือก",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ไต้ฝุ่นเป็นสภาพอากาศที่เลือกได้เมื่อตั้งฤดูเป็นร้อนหรือใบไม้ร่วง เมื่อเลือกไต้ฝุ่น รายการอุปกรณ์จะมีเต็นท์กันลมกับสมอบกและเชือกเพิ่มขึ้นมา สมอบกเหล็กตีและเชือกใช้ที่ท้ายรถแค่ช่องเดียว ลองใส่เต็นท์หลังใหญ่ก่อน แล้วค่อยแทรกมันลงในช่องว่างที่เหลือ",
+        "เมื่อวางเต็นท์กับสมอบกและเชือกไว้ที่ลานแคมป์แล้ว จะมี “ตอกสมอบก” ขึ้นมา แตะสามครั้งเพื่อตอกให้แน่น เต็นท์จะรอดหรือไม่ตัดสินกันตอนที่เข้าสู่กลางคืน ถ้ากางเต็นท์กันลม วางสมอบกและเชือกไว้ที่ลานแคมป์ และตอกสมอบกแล้ว จะได้ “เต็นท์ยังอยู่” แต่ถ้าขาดไปแม้แค่อย่างเดียว จะกลายเป็น “เต็นท์ปลิว” ถ้าเต็นท์ยังอยู่ ตอนกลางคืนลอง “รับมือลมกระโชก” ถ้าเต็นท์ปลิวไป ใช้ “ไปเก็บเต็นท์กลับมา” เพื่อเอากลับมาได้ ตอนเช้ายังมี “เก็บกวาดหลังพายุ” และ “ตามหาสายรุ้ง” รออยู่ ทริปไต้ฝุ่นครั้งหน้า กางเต็นท์เสร็จแล้วตอกสมอบกก่อนเลย"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "vi": {
+      "title": "Trước khi bão đến, đóng cọc trước đã",
+      "summary": "Khi chọn Bão, lều có trụ qua đêm hay không tùy vào chiếc lều và Cọc rèn và dây căng.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Bão là kiểu thời tiết bạn chọn được khi đặt mùa là Hạ hoặc Thu. Khi chọn Bão, Lều chống gió và Cọc và dây căng sẽ xuất hiện trong danh sách đồ. Cọc rèn và dây căng chỉ chiếm một ô trong cốp, nên hãy xếp chiếc lều lớn trước rồi nhét chúng vào khe còn trống.",
+        "Khi đã đặt lều cùng cọc và dây căng ở khu cắm trại, “Đóng cọc lều” sẽ hiện ra trong những việc có thể làm. Chạm ba lần để đóng cọc. Lều có trụ được hay không được quyết định ngay lúc trời chuyển sang đêm. Nếu đã dựng lều chống gió, đặt cọc và dây căng ở khu cắm trại, và đóng cọc xong, bạn sẽ thấy “Lều đứng vững”; thiếu dù chỉ một trong ba, bạn sẽ thấy “Lều bị thổi bay”. Nếu lều đứng vững, hãy thử “Chống chọi gió giật” vào ban đêm. Nếu lều bị thổi bay, “Tìm lại lều” sẽ mang nó về. Buổi sáng, “Dọn dẹp sau bão” và “Tìm cầu vồng” đang chờ bạn. Chuyến đi gặp bão lần sau, hãy đóng cọc ngay khi dựng lều xong."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "tr": {
+      "title": "Tayfundan önce kazıklar",
+      "summary": "Tayfun’u seçersen çadırın geceyi atlatıp atlatmayacağını çadır ile Dövme kazıklar ve gergi ipleri belirler.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "Tayfun, mevsimi Yaz ya da Sonbahar seçtiğinde seçilebilen bir hava durumudur. Tayfun’u seçince kontrol listene Rüzgâra dayanıklı çadır ile Kazık ve gergi ipi eklenir. Dövme kazıklar ve gergi ipleri bagajda yalnızca bir göz kaplar; önce büyük çadırı yükle, sonra onları kalan bir boşluğa sıkıştır.",
+        "Çadırı, kazıkları ve gergi iplerini kamp alanına yerleştirdiğinde “Çadır kazıklarını çak” belirir. Kazıkları çakmak için üç kez dokun. Çadırın dayanıp dayanmayacağı gece çöktüğü anda belli olur. Rüzgâra dayanıklı bir çadır kurduysan, kazıkları ve gergi iplerini kamp alanına yerleştirdiysen ve kazıkları çaktıysan “Çadır dayandı” görürsün; bunlardan biri bile eksikse “Çadır uçtu” olur. Çadır dayandıysa gece “Sert rüzgâra dayan”ı dene. Uçtuysa “Çadırı geri getir” ile onu geri alabilirsin. Sabah ise “Fırtınadan sonra toparla” ve “Gökkuşağı ara” seni bekliyor. Bir sonraki tayfunlu yolculuğunda çadırı kurar kurmaz kazıkları çak."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    }
+  },
+  "date": "2026-12-21",
+  "time": "14:51"
+}
