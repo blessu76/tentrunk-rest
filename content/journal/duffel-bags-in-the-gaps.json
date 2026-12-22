@@ -1,0 +1,140 @@
+{
+  "image": "packing-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "남은 칸은 더플백과 물통으로",
+      "summary": "장비 구성에서 고른 짐이 트렁크에 들어가는지, 그리고 남은 칸이 어떻게 채워지는지 알아봅니다.",
+      "alt": "트렁크 격자에 캠핑 장비를 배치하는 짐 싸기 시안",
+      "body": [
+        "짐을 싸기 전에 「장비 구성」에서 차량과 가져갈 장비를 고를 수 있습니다. 장비를 고를 때마다 트렁크를 몇 칸 쓰는지도 함께 보여 줍니다. 텐트처럼 한 자리에 하나만 실을 수 있는 장비는 새로 고르면 원래 것과 바뀌고, 타프 같은 그 밖의 장비는 여러 개를 함께 고를 수 있습니다. 고른 장비가 트렁크에 다 들어갈 수 없으면 「트렁크에 들어가지 않아요. 장비를 빼거나 큰 차를 골라 주세요.」라는 안내가 뜨고, 그 구성으로는 짐을 싸러 갈 수 없습니다.",
+        "「짐싸기」 화면에서는 고른 장비를 싣고 남는 칸 수만큼 한 칸짜리 더플백과 물통이 번갈아 함께 나옵니다. 이 짐까지 모두 실어 트렁크를 빈틈없이 채우면 「딱 맞아요!」가 뜹니다. 빈칸을 남긴 채 출발하려 하면 「트렁크에 빈칸이 있어요. 출발할까요?」라고 한 번 더 묻습니다. 더플백과 물통은 빈칸을 메우는 짐이라 캠핑장에는 놓이지 않습니다. 다음 여행에서는 큰 장비부터 자리를 잡고, 마지막 틈을 더플백과 물통으로 메워 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "en": {
+      "title": "Duffel bags for the gaps",
+      "summary": "How the gear you choose in your loadout fits the trunk, and what fills the cells that are left over.",
+      "alt": "Packing concept with camping gear on a trunk grid",
+      "body": [
+        "Before you pack, you can choose a vehicle and the gear to bring in Loadout. Each time you choose a piece, it also shows how many trunk cells you’re using. Gear you can carry only one of, like a tent, swaps out the old one when you choose a new one, while other gear, like a Tarp, can be chosen alongside each other. If what you’ve chosen can’t all fit in the trunk, you’ll see “This loadout won't fit. Choose fewer pieces or a bigger trunk.” and you can’t go packing with that loadout.",
+        "On the “Pack the trunk” screen, one-cell Duffel bag and Water jug pieces come along, taking turns, for every cell your chosen gear leaves empty. Load them too and fill the trunk with no gaps, and you’ll see “Perfect fit!” If you try to set off with empty cells, it asks once more: “There is still room in the trunk. Depart anyway?” The duffel bags and water jugs are only there to fill gaps, so they don’t show up at camp. On your next trip, place your big gear first and close the last gaps with duffel bags and water jugs."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "ja": {
+      "title": "残ったマスはダッフルバッグとウォータータンクで",
+      "summary": "持ち物で選んだ道具がトランクに入るのか、残ったマスがどう埋まるのかを紹介します。",
+      "alt": "トランクのマスにキャンプ道具を並べた荷造りの画面案",
+      "body": [
+        "荷づくりの前に、「持ち物」で車と持っていく道具を選べます。道具を選ぶたびに、トランクを何マス使っているかもあわせて表示されます。テントのようにひとつしか積めない道具は、新しく選ぶと元のものと入れ替わり、タープのようなそのほかの道具はいくつでも一緒に選べます。選んだ道具がトランクに入りきらないときは「トランクに入りません。道具を減らすか、大きな車を選んでください。」と表示され、その持ち物のままでは荷づくりに進めません。",
+        "「荷づくり」の画面では、選んだ道具を積んで余るマスの数だけ、1マスのダッフルバッグとウォータータンクが交互に一緒に出てきます。これも全部積んでトランクをすき間なく埋めると「ぴったり！」が表示されます。空きマスを残したまま出発しようとすると「まだトランクに空きがあります。出発しますか？」ともう一度たずねられます。ダッフルバッグとウォータータンクはすき間を埋めるための荷物なので、キャンプ場には置かれません。次の旅では大きな道具から場所を決めて、最後のすき間をダッフルバッグとウォータータンクで埋めてみてください。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "zh-Hant": {
+      "title": "剩下的格子，交給旅行袋和水桶",
+      "summary": "在裝備配置選好的東西放不放得進行李廂，剩下的格子又會怎麼填滿。",
+      "alt": "將露營裝備放進後車廂格子的收納畫面設計稿",
+      "body": [
+        "開始整理行李前，可以在「裝備配置」選擇車輛和要帶的裝備。每選一樣，畫面也會一起顯示用了行李廂幾格。像帳篷這樣只能帶一個的裝備，選了新的就會換掉原本的；天幕這類其他裝備則可以一起選好幾樣。選好的裝備放不進行李廂時，會出現「裝備放不下。少帶一些，或換用更大的車廂。」，這樣的配置也無法去整理行李。",
+        "在「整理行李廂」畫面中，選好的裝備放進去後還剩幾格，就會輪流多出幾個只占一格的旅行袋和水桶。把它們也全部放進去、讓行李廂沒有空隙，就會出現「剛剛好！」。如果留著空格就想出發，會再問一次：「行李廂還有空位。還要出發嗎？」旅行袋和水桶只是用來填空格的行李，不會出現在營地裡。下次出發時，先替大件裝備找好位置，最後的空隙就用旅行袋和水桶補滿吧。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "es": {
+      "title": "Bolsas de viaje para los huecos",
+      "summary": "Si lo que eliges en tu equipo cabe en el maletero y con qué se llenan las casillas que sobran.",
+      "alt": "Boceto de la cuadrícula del maletero con equipo de acampada",
+      "body": [
+        "Antes de cargar, en Equipo puedes elegir el vehículo y el material que vas a llevar. Cada vez que eliges algo, también se muestra cuántas casillas del maletero estás usando. Lo que solo puedes llevar de uno en uno, como una tienda, sustituye al anterior cuando eliges otro, mientras que el resto del material, como un Toldo, se puede elegir junto. Si lo que elegiste no cabe entero en el maletero, verás “El equipo no cabe. Lleva menos piezas o elige un maletero más grande.” y con ese equipo no podrás ir a cargar.",
+        "En la pantalla “Preparar el maletero”, por cada casilla que deja libre tu material aparece una pieza de una casilla, alternando Bolsa de viaje y Bidón de agua. Cárgalas también hasta llenar el maletero sin huecos y verás “¡Encaja perfecto!”. Si intentas salir con casillas vacías, te pregunta una vez más: “Todavía queda sitio en el maletero. ¿Salir de todos modos?”. Las bolsas de viaje y los bidones de agua solo sirven para llenar huecos, así que no aparecen en el campamento. En tu próximo viaje, coloca primero el material grande y cierra los últimos huecos con bolsas de viaje y bidones de agua."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "pt-BR": {
+      "title": "Bolsas de viagem para as brechas",
+      "summary": "Se o que você escolhe no equipamento cabe no porta-malas e com o que se preenchem os espaços que sobram.",
+      "alt": "Esboço da grade do porta-malas com equipamentos de acampamento",
+      "body": [
+        "Antes de arrumar, você pode escolher o veículo e o que vai levar em Equipamento. Cada vez que escolhe um item, também aparece quantos espaços do porta-malas você está usando. Itens que só dá para levar um, como a barraca, substituem o anterior quando você escolhe outro, enquanto os demais, como a Lona, podem ser escolhidos juntos. Se o que você escolheu não couber inteiro no porta-malas, aparece “O equipamento não cabe. Leve menos itens ou escolha um porta-malas maior.” e não dá para ir arrumar com esse equipamento.",
+        "Na tela “Arrumar o porta-malas”, para cada espaço que o seu equipamento deixa livre surge uma peça de um espaço, alternando Bolsa de viagem e Galão de água. Coloque essas também até encher o porta-malas sem brechas e você verá “Encaixe perfeito!”. Se tentar partir com espaços vazios, a pergunta vem mais uma vez: “Ainda há espaço no porta-malas. Partir assim mesmo?”. As bolsas de viagem e os galões de água servem só para preencher brechas, então não aparecem no acampamento. Na próxima viagem, posicione primeiro o equipamento grande e feche as últimas brechas com bolsas de viagem e galões de água."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "fr": {
+      "title": "Des sacs de voyage pour combler les trous",
+      "summary": "Si le matériel choisi rentre dans le coffre, et ce qui vient remplir les cases restantes.",
+      "alt": "Maquette de la grille du coffre avec du matériel de camping",
+      "body": [
+        "Avant de charger, vous pouvez choisir le véhicule et ce que vous emportez dans Matériel. À chaque choix, le nombre de cases du coffre utilisées s’affiche aussi. Ce que l’on ne peut prendre qu’en un seul exemplaire, comme une tente, remplace l’ancien quand vous en choisissez un autre, tandis que le reste, comme une Bâche, peut être choisi en même temps. Si tout ce que vous avez choisi ne rentre pas dans le coffre, vous verrez « Le matériel ne rentre pas. Prenez-en moins ou choisissez un coffre plus grand. » et vous ne pourrez pas aller charger avec ce matériel.",
+        "Sur l’écran « Remplir le coffre », pour chaque case que votre matériel laisse libre, une pièce d’une case s’ajoute, en alternant Sac de voyage et Bidon d’eau. Chargez-les aussi jusqu’à remplir le coffre sans trou, et vous verrez « Ça rentre pile ! ». Si vous essayez de partir avec des cases vides, la question revient une fois : « Il reste de la place dans le coffre. Partir quand même ? ». Les sacs de voyage et les bidons d’eau ne servent qu’à combler les trous : ils n’apparaissent pas au camping. Lors de votre prochain voyage, placez d’abord le gros matériel, puis comblez les derniers trous avec les sacs de voyage et les bidons d’eau."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "de": {
+      "title": "Reisetaschen für die Lücken",
+      "summary": "Ob deine gewählte Ausrüstung in den Kofferraum passt und womit die übrigen Fächer gefüllt werden.",
+      "alt": "Entwurf des Kofferraumrasters mit Campingausrüstung",
+      "body": [
+        "Bevor du packst, wählst du unter „Ausrüstung“ das Fahrzeug und alles, was mitkommt. Bei jeder Auswahl siehst du auch, wie viele Fächer im Kofferraum belegt sind. Was du nur einmal mitnehmen kannst, etwa ein Zelt, ersetzt das bisherige, sobald du ein anderes wählst; anderes, etwa eine Plane, kannst du zusätzlich wählen. Passt deine Auswahl nicht vollständig in den Kofferraum, erscheint „Das passt nicht. Nimm weniger mit oder wähle einen größeren Kofferraum.“, und mit dieser Auswahl kannst du nicht ans Packen gehen.",
+        "Auf dem Bildschirm „Kofferraum packen“ kommt für jedes Fach, das deine Ausrüstung frei lässt, ein Teil mit einem Fach dazu, abwechselnd Reisetasche und Wasserkanister. Pack auch diese ein, bis der Kofferraum lückenlos voll ist, und du siehst „Passt perfekt!“. Willst du mit leeren Fächern losfahren, wird noch einmal gefragt: „Im Kofferraum ist noch Platz. Trotzdem losfahren?“ Reisetaschen und Wasserkanister füllen nur Lücken und tauchen deshalb auf dem Campingplatz nicht auf. Gib auf deiner nächsten Reise zuerst der großen Ausrüstung ihren Platz und schließ die letzten Lücken mit Reisetaschen und Wasserkanistern."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "id": {
+      "title": "Tas jinjing untuk celah yang tersisa",
+      "summary": "Apakah perlengkapan yang kamu pilih muat di bagasi, dan apa yang mengisi petak yang tersisa.",
+      "alt": "Rancangan kisi bagasi dengan perlengkapan berkemah",
+      "body": [
+        "Sebelum mengepak, kamu bisa memilih kendaraan dan barang bawaan di Perlengkapan. Setiap kali memilih, jumlah petak bagasi yang terpakai juga ditampilkan. Barang yang hanya bisa dibawa satu, seperti tenda, akan menggantikan yang lama saat kamu memilih yang baru, sedangkan barang lain, seperti Terpal, bisa dipilih bersamaan. Kalau pilihanmu tidak muat semuanya di bagasi, muncul “Perlengkapan tidak muat. Pilih lebih sedikit barang atau bagasi yang lebih besar.” dan kamu tidak bisa lanjut mengepak dengan pilihan itu.",
+        "Di layar “Isi bagasi”, untuk setiap petak yang dibiarkan kosong oleh perlengkapanmu, muncul satu barang berukuran satu petak, bergantian antara Tas jinjing dan Jeriken air. Muat juga barang-barang ini sampai bagasi penuh tanpa celah, dan kamu akan melihat “Pas sekali!”. Kalau mencoba berangkat dengan petak kosong, kamu akan ditanya sekali lagi: “Masih ada ruang di bagasi. Tetap berangkat?” Tas jinjing dan jeriken air hanya untuk mengisi celah, jadi tidak muncul di perkemahan. Di perjalanan berikutnya, tempatkan perlengkapan besar lebih dulu, lalu tutup celah terakhir dengan tas jinjing dan jeriken air."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "th": {
+      "title": "ช่องที่เหลือ ให้กระเป๋าดัฟเฟิลกับถังน้ำจัดการ",
+      "summary": "อุปกรณ์ที่เลือกจะใส่ท้ายรถได้หรือไม่ และช่องที่เหลือจะถูกเติมด้วยอะไร",
+      "alt": "ภาพร่างช่องท้ายรถพร้อมอุปกรณ์ตั้งแคมป์",
+      "body": [
+        "ก่อนจัดของ คุณเลือกรถและของที่จะเอาไปได้ใน “อุปกรณ์” ทุกครั้งที่เลือก จะเห็นด้วยว่าใช้ท้ายรถไปกี่ช่องแล้ว ของที่เอาไปได้แค่ชิ้นเดียวอย่างเต็นท์ เมื่อเลือกชิ้นใหม่จะเปลี่ยนแทนชิ้นเดิม ส่วนของอื่นอย่างผ้าใบเลือกไปพร้อมกันได้หลายชิ้น ถ้าของที่เลือกใส่ท้ายรถไม่หมด จะขึ้นข้อความ “ของใส่ไม่พอ เลือกของให้น้อยลงหรือใช้รถที่มีท้ายใหญ่ขึ้น” และจะไปจัดของด้วยชุดนั้นไม่ได้",
+        "ในหน้า “จัดของท้ายรถ” จะมีของขนาดหนึ่งช่องเพิ่มมาเท่ากับจำนวนช่องที่อุปกรณ์ที่เลือกยังเหลือว่างไว้ สลับกันระหว่างกระเป๋าดัฟเฟิลกับถังน้ำ ใส่ของพวกนี้ด้วยจนท้ายรถเต็มไม่มีช่องว่าง แล้วจะขึ้น “พอดีเป๊ะ!” ถ้าจะออกเดินทางทั้งที่ยังมีช่องว่าง จะมีคำถามขึ้นมาอีกครั้งว่า “ท้ายรถยังมีที่ว่าง จะออกเดินทางเลยไหม” กระเป๋าดัฟเฟิลกับถังน้ำมีไว้เติมช่องว่างเท่านั้น จึงไม่ไปโผล่ที่ลานแคมป์ ทริปหน้า ลองวางอุปกรณ์ชิ้นใหญ่ก่อน แล้วปิดช่องว่างสุดท้ายด้วยกระเป๋าดัฟเฟิลกับถังน้ำ"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "vi": {
+      "title": "Ô còn trống, để túi du lịch và can nước lo",
+      "summary": "Đồ bạn chọn có vừa cốp không, và những ô còn lại được lấp bằng gì.",
+      "alt": "Bản phác thảo màn hình xếp đồ cắm trại vào các ô trong cốp xe",
+      "body": [
+        "Trước khi xếp đồ, bạn có thể chọn xe và những thứ mang theo trong Đồ mang theo. Mỗi lần chọn, màn hình cũng cho biết bạn đang dùng bao nhiêu ô cốp. Những món chỉ mang được một cái, như lều, sẽ thay cho cái cũ khi bạn chọn cái mới, còn các món khác, như Tấm bạt, có thể chọn cùng lúc. Nếu đồ đã chọn không vừa hết vào cốp, bạn sẽ thấy “Đồ không vừa. Hãy mang ít đồ hơn hoặc chọn cốp lớn hơn.” và không thể đi xếp đồ với lựa chọn đó.",
+        "Ở màn hình “Xếp đồ vào cốp”, cứ mỗi ô mà đồ bạn chọn để trống sẽ có thêm một món chiếm một ô, lần lượt xen kẽ Túi du lịch và Can nước. Xếp cả chúng vào cho tới khi cốp kín không còn khe hở, bạn sẽ thấy “Vừa khít!”. Nếu định khởi hành khi còn ô trống, trò chơi sẽ hỏi thêm một lần: “Cốp vẫn còn chỗ. Vẫn khởi hành?”. Túi du lịch và can nước chỉ để lấp chỗ trống nên sẽ không xuất hiện ở khu cắm trại. Chuyến đi tới, hãy xếp đồ lớn trước rồi lấp những khe cuối cùng bằng túi du lịch và can nước."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "tr": {
+      "title": "Boşluklar için seyahat çantaları",
+      "summary": "Seçtiğin malzemelerin bagaja sığıp sığmadığı ve kalan gözlerin neyle dolduğu.",
+      "alt": "Bagaj ızgarasına kamp malzemelerinin yerleştirildiği ekran taslağı",
+      "body": [
+        "Yüklemeye başlamadan önce Malzemeler’de aracı ve yanına alacaklarını seçebilirsin. Her seçimde bagajın kaç gözünü kullandığın da gösterilir. Çadır gibi yalnızca bir tane alınabilen eşyalarda yenisini seçince eskisinin yerine geçer; Tente gibi diğer eşyalar ise birlikte seçilebilir. Seçtiklerinin hepsi bagaja sığmıyorsa “Malzemeler sığmıyor. Daha az eşya al veya daha büyük bir bagaj seç.” uyarısı çıkar ve bu seçimle yüklemeye geçemezsin.",
+        "“Bagajı yerleştir” ekranında, seçtiğin malzemelerin boş bıraktığı her göz için tek göz kaplayan bir parça eklenir; sırayla Seyahat çantası ve Su bidonu. Bunları da yükleyip bagajı boşluksuz doldurursan “Tam oturdu!” görürsün. Boş gözlerle yola çıkmaya çalışırsan bir kez daha sorulur: “Bagajda hâlâ yer var. Yola çıkılsın mı?” Seyahat çantaları ve su bidonları yalnızca boşlukları doldurmak içindir, bu yüzden kamp alanında görünmezler. Bir sonraki yolculuğunda önce büyük malzemelere yer aç, son boşlukları da seyahat çantaları ve su bidonlarıyla kapat."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    }
+  },
+  "date": "2026-12-22",
+  "time": "15:37"
+}
