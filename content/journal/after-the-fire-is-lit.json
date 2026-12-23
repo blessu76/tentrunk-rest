@@ -1,0 +1,140 @@
+{
+  "image": "camp-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "불을 피운 뒤에 할 수 있는 것들",
+      "summary": "화로에 불을 붙이면 저녁과 밤의 할 거리가 열립니다. 언제 무엇을 할 수 있는지 정리했습니다.",
+      "alt": "단풍 든 숲 캠핑장의 저녁, 흰 벨텐트 옆 화로에 불이 피어 있고 두 사람이 앉아 있는 캠핑장 화면 시안",
+      "body": [
+        "「가을」 여행을 고르면 체크리스트에 「화로」가 들어갑니다. 캠핑장에 화로를 놓았다면 「저녁」이나 「밤」에 「불 피우기」를 할 수 있습니다. 「길게 누르세요.」라는 안내대로 꾹 누르고 있으면 불이 붙고, 화로에 불꽃이 피어오릅니다. 다만 날씨가 「비」나 「태풍」이면 「타프」도 캠핑장에 함께 놓아야 불을 피울 수 있습니다.",
+        "화로에 쓰는 할 거리는 모두 불을 피운 뒤에 열립니다. 「고기 굽기(타이밍 뒤집기)」는 「저녁」에만 할 수 있으니, 불은 저녁에 일찍 피워 두는 편이 좋습니다. 고기를 구울 때는 「막대가 초록이면 누르세요.」라는 안내에 맞춰 누르면 됩니다. 「밤」이 되면 「마시멜로 굽기(꾹 눌렀다 떼기)」, 음표를 순서대로 누르는 「캠프파이어 노래(박자)」, 막대가 찰 때까지 기다리는 「불멍」이 기다립니다. 다음 여행에는 화로를 싣고, 저녁에 불부터 피워 보세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "en": {
+      "title": "What you can do once the fire is lit",
+      "summary": "Lighting the fire pit opens up things to do in the evening and at night. Here’s what you can do, and when.",
+      "alt": "Campsite screen concept: an autumn forest campsite in the evening, with a fire lit beside a bell tent",
+      "body": [
+        "Choose a Fall trip and a Fire pit goes on your Checklist. With the fire pit set up at camp, you can “Light a fire” in the Evening or at Night. Follow the prompt “Press and hold.” and keep pressing until the fire catches and flames rise from the pit. If the weather is Rain or Typhoon, though, you’ll also need a Tarp set up at camp to light the fire.",
+        "Everything you do at the fire pit opens up only after the fire is lit. You can “Grill some meat” only in the Evening, so it’s best to light the fire early. While grilling, follow the hint “Tap while the bar is green.” Once Night falls, “Toast marshmallows,” “Sing by the fire” by tapping the notes in order, and “Watch the fire” while you wait for the bar to fill. On your next trip, pack the fire pit and light the fire first thing in the evening."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "ja": {
+      "title": "火をおこしたら、できること",
+      "summary": "焚き火台に火をつけると、夕方と夜のアクティビティが開きます。いつ何ができるのかをまとめました。",
+      "alt": "紅葉した森のキャンプ場の夕方、白いベルテントのそばの焚き火台に火がともり、二人が座っているキャンプ場の画面案",
+      "body": [
+        "「秋」の旅を選ぶと、持ち物リストに「焚き火台」が入ります。キャンプ場に焚き火台を置いたら、「夕方」か「夜」に「火をおこす」ができます。「長押し。」の案内どおりに押し続けると火がつき、焚き火台に炎が上がります。ただし天気が「雨」や「台風」のときは、「タープ」もキャンプ場に置いておかないと火をおこせません。",
+        "焚き火台を使うアクティビティは、どれも火をおこしたあとに開きます。「肉を焼く」は「夕方」にしかできないので、火は夕方のうちに早めにおこしておくのがおすすめです。肉を焼くときは「バーが緑のときにタップ。」の案内に合わせてタップします。「夜」になると、「マシュマロを焼く」、音符を順番にタップする「焚き火で歌う」、バーがいっぱいになるまで待つ「焚き火を眺める」が待っています。次の旅では焚き火台を積んで、夕方にまず火をおこしてみてください。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "zh-Hant": {
+      "title": "生火之後，可以做的事",
+      "summary": "焚火台點起火後，傍晚和夜晚的活動就會開放。整理了什麼時候能做什麼。",
+      "alt": "楓紅森林營地的傍晚，白色鐘形帳旁的焚火台燃著火，兩個人坐在一旁的營地畫面設計稿",
+      "body": [
+        "選擇「秋天」的旅程，裝備清單裡就會多出「焚火台」。在營地放好焚火台後，就能在「傍晚」或「夜晚」「生火」。照著「按住不放。」的提示一直按著，火就會點著，焚火台冒出火焰。不過天氣是「下雨」或「颱風」時，還要在營地放好「天幕」才能生火。",
+        "用到焚火台的活動，都要等生火之後才會開放。「烤肉」只能在「傍晚」做，所以最好在傍晚就早點把火生好。烤肉時，照著「進度條變綠時點一下。」的提示點擊就行。到了「夜晚」，還有「烤棉花糖」、依序點選音符的「在營火旁唱歌」，以及等進度條填滿的「看著營火發呆」。下次出發時，記得帶上焚火台，傍晚先把火生起來吧。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "es": {
+      "title": "Lo que puedes hacer cuando el fuego ya está encendido",
+      "summary": "Al encender el brasero se abren cosas que hacer por la tarde y por la noche. Aquí tienes qué puedes hacer y cuándo.",
+      "alt": "Boceto de pantalla del campamento: un bosque otoñal al atardecer, con fuego encendido junto a una tienda campana",
+      "body": [
+        "Si eliges un viaje en Otoño, el Brasero entra en tu Lista de equipo. Con el brasero colocado en el campamento, puedes “Encender el fuego” por la Tarde o por la Noche. Sigue la indicación “Mantén pulsado.” hasta que prenda y salgan las llamas del brasero. Eso sí, si el tiempo es Lluvia o Tifón, también tendrás que colocar el Toldo en el campamento para poder encender el fuego.",
+        "Todo lo que se hace en el brasero se abre solo después de encender el fuego. “Asar carne” solo se puede por la Tarde, así que conviene encender el fuego temprano. Al asar, sigue la indicación “Toca cuando la barra esté verde.” Al llegar la Noche te esperan “Tostar malvaviscos”, “Cantar junto al fuego” tocando las notas en orden y “Contemplar el fuego” mientras esperas a que se llene la barra. En tu próximo viaje, carga el brasero y enciende el fuego nada más empezar la tarde."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "pt-BR": {
+      "title": "O que dá para fazer depois de acender a fogueira",
+      "summary": "Acender o braseiro libera coisas para fazer no entardecer e à noite. Veja o que dá para fazer e quando.",
+      "alt": "Esboço da tela do acampamento: uma floresta de outono ao entardecer, com fogo aceso ao lado de uma barraca sino",
+      "body": [
+        "Escolha uma viagem no Outono e o Braseiro entra na sua Lista de equipamentos. Com o braseiro montado no acampamento, você pode “Acender a fogueira” no Entardecer ou à Noite. Siga a dica “Toque e segure.” até o fogo pegar e as chamas subirem do braseiro. Mas, se o tempo for Chuva ou Tufão, você também precisa montar a Lona no acampamento para acender a fogueira.",
+        "Tudo o que se faz no braseiro só é liberado depois que a fogueira está acesa. “Grelhar carne” só dá para fazer no Entardecer, então vale acender a fogueira cedo. Na hora de grelhar, siga a dica “Toque quando a barra estiver verde.” Quando chega a Noite, esperam por você “Tostar marshmallows”, “Cantar junto à fogueira” tocando nas notas em ordem e “Contemplar a fogueira” enquanto espera a barra encher. Na próxima viagem, leve o braseiro e acenda a fogueira logo no começo do entardecer."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "fr": {
+      "title": "Ce qu’on peut faire une fois le feu allumé",
+      "summary": "Allumer le brasero ouvre des activités pour la soirée et la nuit. Voici ce que vous pouvez faire, et quand.",
+      "alt": "Maquette de l’écran du camping : une forêt d’automne en soirée, avec un feu allumé près d’une tente cloche",
+      "body": [
+        "Choisissez un voyage en Automne et le Brasero s’ajoute à votre Liste de matériel. Une fois le brasero installé au camping, vous pouvez « Allumer le feu » en Soirée ou la Nuit. Suivez l’indication « Maintenez appuyé. » jusqu’à ce que le feu prenne et que les flammes montent du brasero. Mais si la météo est Pluie ou Typhon, il faut aussi installer une Bâche au camping pour pouvoir allumer le feu.",
+        "Tout ce qui se fait au brasero ne s’ouvre qu’une fois le feu allumé. « Griller de la viande » n’est possible qu’en Soirée : mieux vaut donc allumer le feu tôt. Pour griller, suivez l’indication « Touchez quand la barre est verte. » Quand vient la Nuit, vous attendent « Griller des guimauves », « Chanter près du feu » en touchant les notes dans l’ordre, et « Regarder le feu » en attendant que la barre se remplisse. Lors de votre prochain voyage, emportez le brasero et allumez le feu dès le début de la soirée."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "de": {
+      "title": "Was du tun kannst, wenn das Feuer brennt",
+      "summary": "Sobald die Feuerschale brennt, gibt es am Abend und in der Nacht mehr zu tun. Hier steht, was wann geht.",
+      "alt": "Entwurf des Campingplatz-Bildschirms: ein herbstlicher Wald am Abend, mit brennendem Feuer neben einem Glockenzelt",
+      "body": [
+        "Wählst du eine Reise im Herbst, kommt die Feuerschale auf deine Packliste. Steht die Feuerschale auf dem Campingplatz, kannst du am Abend oder in der Nacht „Feuer anzünden“. Folge dem Hinweis „Halte die Taste gedrückt.“, bis das Feuer brennt und Flammen aus der Schale steigen. Ist das Wetter aber Regen oder Taifun, muss außerdem eine Plane auf dem Campingplatz stehen, damit du das Feuer anzünden kannst.",
+        "Alles, was du an der Feuerschale machst, wird erst freigeschaltet, wenn das Feuer brennt. „Fleisch grillen“ geht nur am Abend, also zünde das Feuer besser früh an. Beim Grillen folgst du dem Hinweis „Tippe, wenn der Balken grün ist.“ Wird es Nacht, warten „Marshmallows rösten“, „Am Feuer singen“, bei dem du die Noten der Reihe nach antippst, und „Ins Feuer schauen“, während der Balken sich füllt. Nimm auf deiner nächsten Reise die Feuerschale mit und zünde das Feuer gleich am Abend an."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "id": {
+      "title": "Yang bisa dilakukan setelah api menyala",
+      "summary": "Menyalakan perapian membuka kegiatan untuk petang dan malam. Berikut apa yang bisa dilakukan, dan kapan.",
+      "alt": "Rancangan layar perkemahan: hutan musim gugur saat petang, dengan api menyala di samping tenda lonceng",
+      "body": [
+        "Pilih perjalanan di musim Gugur, maka Perapian masuk ke Daftar perlengkapan. Setelah perapian dipasang di perkemahan, kamu bisa “Nyalakan api” saat Petang atau Malam. Ikuti petunjuk “Tekan dan tahan.” sampai api menyala dan kobaran api muncul dari perapian. Namun, kalau cuacanya Hujan atau Topan, kamu juga perlu memasang Terpal di perkemahan agar bisa menyalakan api.",
+        "Semua kegiatan di perapian baru terbuka setelah api menyala. “Panggang daging” hanya bisa dilakukan saat Petang, jadi sebaiknya nyalakan api lebih awal. Saat memanggang, ikuti petunjuk “Ketuk saat bilah berwarna hijau.” Begitu Malam tiba, sudah menunggu “Panggang marshmallow”, “Bernyanyi di dekat api” dengan mengetuk nada secara berurutan, dan “Tatap api” sambil menunggu bilah penuh. Di perjalanan berikutnya, bawa perapian dan nyalakan api begitu petang tiba."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "th": {
+      "title": "จุดไฟแล้ว ทำอะไรได้บ้าง",
+      "summary": "พอจุดไฟในเตาไฟ ก็จะมีกิจกรรมตอนเย็นและกลางคืนเปิดขึ้นมา สรุปไว้ว่าทำอะไรได้ตอนไหน",
+      "alt": "ภาพร่างหน้าลานแคมป์: ป่าใบไม้เปลี่ยนสีตอนเย็น มีไฟลุกในเตาไฟข้างเต็นท์ทรงกระดิ่งสีขาว และมีสองคนนั่งอยู่",
+      "body": [
+        "ถ้าเลือกทริปฤดูใบไม้ร่วง จะมีเตาไฟเพิ่มเข้ามาในรายการอุปกรณ์ เมื่อวางเตาไฟไว้ที่ลานแคมป์แล้ว ช่วงเย็นหรือกลางคืนจะ “จุดไฟ” ได้ ทำตามคำแนะนำ “แตะค้างไว้” กดค้างไว้จนไฟติดและเปลวไฟลุกขึ้นจากเตา แต่ถ้าอากาศเป็นฝนหรือไต้ฝุ่น ต้องวางผ้าใบไว้ที่ลานแคมป์ด้วยจึงจะจุดไฟได้",
+        "กิจกรรมที่ใช้เตาไฟทั้งหมดจะเปิดหลังจุดไฟแล้วเท่านั้น “ย่างเนื้อ” ทำได้เฉพาะช่วงเย็น จึงควรจุดไฟไว้แต่หัวค่ำ ตอนย่างเนื้อ ให้แตะตามคำแนะนำ “แตะเมื่อแถบเป็นสีเขียว” พอถึงกลางคืน ก็มี “ปิ้งมาร์ชแมลโลว์” “ร้องเพลงรอบกองไฟ” ที่ต้องแตะโน้ตตามลำดับ และ “นั่งมองกองไฟ” ที่ต้องรอจนแถบเต็ม ทริปหน้า อย่าลืมเอาเตาไฟไปด้วย แล้วจุดไฟตั้งแต่ตอนเย็นก่อนอย่างอื่น"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "vi": {
+      "title": "Nhóm lửa xong, làm được những gì",
+      "summary": "Nhóm lửa ở bếp lửa sẽ mở ra những việc để làm vào chiều tối và ban đêm. Đây là những gì bạn có thể làm, và khi nào.",
+      "alt": "Bản phác thảo màn hình khu cắm trại: rừng thu lúc chiều tối, lửa cháy trong bếp lửa cạnh chiếc lều chuông màu trắng, có hai người ngồi bên cạnh",
+      "body": [
+        "Chọn chuyến đi mùa Thu, Bếp lửa sẽ được thêm vào Danh sách đồ. Khi đã đặt bếp lửa ở khu cắm trại, bạn có thể “Nhóm lửa” vào Chiều tối hoặc Ban đêm. Làm theo hướng dẫn “Nhấn và giữ.” cho tới khi lửa bén và ngọn lửa bốc lên từ bếp. Nhưng nếu thời tiết là Mưa hoặc Bão, bạn cần đặt cả Tấm bạt ở khu cắm trại mới nhóm được lửa.",
+        "Mọi việc làm bên bếp lửa chỉ mở ra sau khi đã nhóm lửa. “Nướng thịt” chỉ làm được vào Chiều tối, nên tốt nhất là nhóm lửa sớm. Khi nướng, hãy làm theo gợi ý “Chạm khi thanh có màu xanh.” Khi Ban đêm tới, đang chờ bạn là “Nướng kẹo dẻo”, “Hát bên lửa trại” bằng cách chạm các nốt theo thứ tự, và “Ngắm lửa” trong lúc đợi thanh đầy. Chuyến đi tới, hãy mang theo bếp lửa và nhóm lửa ngay khi chiều tối buông xuống."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    },
+    "tr": {
+      "title": "Ateş yandıktan sonra neler yapılır",
+      "summary": "Ateş çanağını yakınca akşam ve gece için yeni etkinlikler açılır. Neyin ne zaman yapılabildiğini derledik.",
+      "alt": "Kamp alanı ekran taslağı: akşamüstü sonbahar ormanı, beyaz çan çadırın yanında yanan bir ateş",
+      "body": [
+        "Sonbahar yolculuğu seçersen Kontrol listesine Ateş çanağı eklenir. Ateş çanağını kamp alanına kurduktan sonra Akşam ya da Gece “Ateş yak” yapabilirsin. “Basılı tut.” yönergesine uyup ateş tutuşana ve çanaktan alevler yükselene kadar basılı tut. Ama hava Yağmur ya da Tayfun ise ateşi yakabilmek için Tente’yi de kamp alanına kurman gerekir.",
+        "Ateş çanağında yapılan her şey ancak ateş yandıktan sonra açılır. “Et ızgara yap” yalnızca Akşam yapılabildiği için ateşi erken yakmak iyi olur. Izgara yaparken “Çubuk yeşilken dokun.” ipucunu izle. Gece olunca “Marşmelov kızart”, notalara sırayla dokunarak “Ateş başında şarkı söyle” ve çubuk dolana kadar beklerken “Ateşi seyret” seni bekliyor. Bir sonraki yolculuğunda ateş çanağını yanına al ve akşam olur olmaz önce ateşi yak."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-19"
+    }
+  },
+  "date": "2026-12-23",
+  "time": "13:52"
+}
