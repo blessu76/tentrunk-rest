@@ -1,0 +1,140 @@
+{
+  "image": "journal-packing.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "계곡에 가는 날엔 튜브 자리부터",
+      "summary": "장소를 계곡으로 고르면 체크리스트에 튜브가 올라옵니다. 튜브는 트렁크에서 2×2, 네 칸을 차지합니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "장소를 계곡으로 고르면 체크리스트에 튜브가 올라옵니다. 튜브는 가로 두 칸, 세로 두 칸으로 트렁크에서 네 칸을 차지합니다. 작은 짐을 먼저 여기저기 흩어 실으면 2×2로 빈 자리가 남지 않기 쉬우니, 텐트를 실은 다음 바로 튜브 자리부터 잡아 보세요.",
+        "캠핑장에 도착하면 낮에 「계곡 물놀이/튜브 둥둥」을 할 수 있습니다. 세 번 누르면 됩니다. 튜브를 캠핑장에 놓아 두었다면 이름이 「튜브 둥둥」으로 바뀝니다. 다만 겨울이거나 날씨가 태풍인 날에는 나타나지 않습니다. 날씨가 맑음이면 밤에 「별 보기」를, 아침에는 날씨와 상관없이 「물안개 보기」를 할 수 있습니다. 둘 다 막대가 찰 때까지 기다리면 됩니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "en": {
+      "title": "Save a spot for the tube before the valley",
+      "summary": "Choose Valley, and a Tube appears on your checklist. In the trunk, the tube is 2×2 and takes up four cells.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "Choose Valley as your campsite, and a Tube appears on your checklist. The tube is two cells wide and two cells tall, so it takes up four trunk cells. If you scatter small items around first, it’s easy to end up without a free 2×2 space, so claim the tube’s spot right after you load the tent.",
+        "At camp, “Play in the creek” is available during the day. Just tap three times. If the tube is set up at camp, it becomes “Float in a tube.” It doesn’t appear in Winter or on Typhoon days, though. If the weather is Clear, you can “Watch the stars” at night, and in the morning you can “Watch the morning mist” in any weather. For both, wait for the bar to fill."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "ja": {
+      "title": "渓谷へ行く日は浮き輪の場所から",
+      "summary": "行き先を渓谷にすると、持ち物リストに浮き輪が加わります。浮き輪はトランクで2×2、4マスを使います。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "行き先を渓谷にすると、持ち物リストに浮き輪が加わります。浮き輪は横2マス、縦2マスで、トランクの4マスを使います。小さな荷物を先にあちこちへ積むと2×2の空きが残りにくいので、テントを積んだらすぐに浮き輪の場所を確保しましょう。",
+        "キャンプ場に着いたら、昼に「川遊び」ができます。3回タップするだけです。浮き輪をキャンプ場に置いておくと、名前が「浮き輪でぷかぷか」に変わります。ただし冬や、天気が台風の日には出てきません。天気が晴れなら夜に「星を眺める」、朝は天気に関係なく「朝もやを見る」ができます。どちらもバーがたまるまで待ちましょう。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "zh-Hant": {
+      "title": "去溪谷的日子，先留好泳圈的位置",
+      "summary": "把地點選為溪谷，裝備清單上就會出現泳圈。泳圈在後車廂裡是 2×2，佔四格。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "把地點選為溪谷，裝備清單上就會出現泳圈。泳圈橫兩格、直兩格，在後車廂裡佔四格。如果先把小東西四處擺放，很容易找不到 2×2 的空位，所以裝好帳篷後，馬上替泳圈留好位置吧。",
+        "到了營地，白天可以「在溪裡玩水」，只要點三下。如果把泳圈擺在營地，名稱會變成「坐泳圈漂浮」。不過冬天或颱風天不會出現。天氣是晴天的話，夜晚可以「看星星」；早晨不論天氣，都可以「看晨霧」。兩者都只要等進度條填滿。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "es": {
+      "title": "Para ir al valle, primero haz sitio al flotador",
+      "summary": "Si eliges Valle, aparece Flotador en tu lista de equipo. En el maletero, el flotador mide 2×2 y ocupa cuatro casillas.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "Si eliges Valle como campamento, aparece Flotador en tu lista de equipo. El flotador mide dos casillas de ancho y dos de alto, así que ocupa cuatro casillas del maletero. Si repartes primero los objetos pequeños, es fácil quedarse sin un hueco libre de 2×2, así que reserva el sitio del flotador justo después de cargar la tienda.",
+        "En el campamento, durante el día puedes “Jugar en el arroyo”. Solo toca tres veces. Si el flotador está en el campamento, pasa a llamarse “Flotar en el flotador”. Eso sí, no aparece en invierno ni los días de tifón. Si el tiempo está despejado, por la noche puedes “Mirar las estrellas”, y por la mañana, haga el tiempo que haga, “Contemplar la niebla matinal”. En ambos casos, espera a que se llene la barra."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "pt-BR": {
+      "title": "Indo ao vale, guarde primeiro o lugar da boia",
+      "summary": "Se você escolher Vale, a Boia aparece na sua lista de equipamentos. No porta-malas, a boia é 2×2 e ocupa quatro espaços.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "Se você escolher Vale como acampamento, a Boia aparece na sua lista de equipamentos. A boia tem dois espaços de largura e dois de altura, então ocupa quatro espaços do porta-malas. Se você espalhar os itens pequenos primeiro, é fácil ficar sem um espaço livre de 2×2. Por isso, guarde o lugar da boia logo depois de colocar a barraca.",
+        "No acampamento, durante o dia dá para “Brincar no riacho”. É só tocar três vezes. Se a boia estiver no acampamento, o nome muda para “Boie com a boia”. Mas a atividade não aparece no inverno nem em dias de tufão. Se o tempo estiver com céu limpo, à noite você pode “Observar as estrelas” e, de manhã, faça o tempo que fizer, pode “Ver a névoa da manhã”. Nos dois casos, espere a barra encher."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "fr": {
+      "title": "Pour la vallée, gardez d’abord la place de la bouée",
+      "summary": "Choisissez Vallée, et une Bouée apparaît dans votre liste de matériel. Dans le coffre, la bouée fait 2×2 et occupe quatre cases.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Choisissez Vallée comme camping, et une Bouée apparaît dans votre liste de matériel. La bouée fait deux cases de large sur deux de haut : elle occupe donc quatre cases du coffre. Si vous dispersez d’abord les petits objets, il est facile de ne plus avoir d’espace libre de 2×2. Réservez donc la place de la bouée juste après avoir chargé la tente.",
+        "Au camping, vous pouvez « Jouer dans le ruisseau » pendant la journée. Il suffit de toucher trois fois. Si la bouée est installée au camping, l’activité devient « Flotter sur une bouée ». Elle n’apparaît toutefois pas en hiver ni les jours de typhon. Par temps dégagé, vous pouvez « Observer les étoiles » la nuit, et le matin, quel que soit le temps, « Observer la brume matinale ». Dans les deux cas, attendez que la barre se remplisse."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "de": {
+      "title": "Fürs Tal zuerst Platz für den Schwimmreifen",
+      "summary": "Wählst du Tal, erscheint Schwimmreifen auf deiner Packliste. Im Kofferraum ist der Schwimmreifen 2×2 groß und belegt vier Fächer.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Wählst du Tal als Campingplatz, erscheint Schwimmreifen auf deiner Packliste. Der Schwimmreifen ist zwei Fächer breit und zwei Fächer hoch und belegt damit vier Fächer im Kofferraum. Wenn du zuerst kleine Sachen verteilst, bleibt leicht keine freie 2×2-Fläche mehr übrig. Sichere dir deshalb gleich nach dem Zelt den Platz für den Schwimmreifen.",
+        "Auf dem Campingplatz kannst du tagsüber „Im Bach planschen“. Tippe einfach dreimal. Steht der Schwimmreifen auf dem Campingplatz, heißt die Aktivität „Im Schwimmreifen treiben“. Im Winter und an Taifuntagen taucht sie allerdings nicht auf. Ist das Wetter klar, kannst du nachts „Sterne beobachten“, und am Morgen bei jedem Wetter „Morgennebel beobachten“. Warte in beiden Fällen, bis sich der Balken füllt."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "id": {
+      "title": "Ke lembah, siapkan tempat ban pelampung dulu",
+      "summary": "Pilih Lembah, dan Ban pelampung muncul di daftar perlengkapan. Di bagasi, ban pelampung berukuran 2×2 dan memakai empat petak.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "Pilih Lembah sebagai tempat kemah, dan Ban pelampung muncul di daftar perlengkapanmu. Ban pelampung selebar dua petak dan setinggi dua petak, jadi memakai empat petak bagasi. Kalau barang kecil disebar lebih dulu, ruang kosong 2×2 mudah hilang. Jadi, amankan tempat ban pelampung tepat setelah memuat tenda.",
+        "Di perkemahan, saat siang kamu bisa “Bermain di sungai”. Cukup ketuk tiga kali. Kalau ban pelampung dipasang di perkemahan, namanya berubah menjadi “Mengapung dengan ban”. Namun, aktivitas ini tidak muncul saat musim dingin atau saat cuaca topan. Kalau cuaca cerah, pada malam hari kamu bisa “Amati bintang”, dan pada pagi hari, apa pun cuacanya, kamu bisa “Lihat kabut pagi”. Untuk keduanya, tunggu sampai bilahnya penuh."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "th": {
+      "title": "ไปหุบเขา จองที่ให้ห่วงยางก่อน",
+      "summary": "ถ้าเลือกหุบเขา ห่วงยางจะขึ้นในรายการอุปกรณ์ ในท้ายรถ ห่วงยางมีขนาด 2×2 และใช้สี่ช่อง",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ถ้าเลือกหุบเขาเป็นที่ตั้งแคมป์ ห่วงยางจะขึ้นในรายการอุปกรณ์ ห่วงยางกว้างสองช่องและสูงสองช่อง จึงใช้ช่องท้ายรถไปสี่ช่อง ถ้าวางของชิ้นเล็กกระจายไว้ก่อน จะหาที่ว่าง 2×2 ได้ยาก จึงควรจองที่ให้ห่วงยางทันทีหลังจากใส่เต็นท์",
+        "เมื่อถึงแคมป์ ช่วงกลางวันจะ “เล่นน้ำในลำธาร” ได้ แค่แตะสามครั้ง ถ้าวางห่วงยางไว้ที่แคมป์ ชื่อจะเปลี่ยนเป็น “ลอยบนห่วงยาง” แต่จะไม่ขึ้นในฤดูหนาวหรือวันที่มีไต้ฝุ่น ถ้าอากาศฟ้าใส ตอนกลางคืนจะ “ดูดาว” ได้ และตอนเช้าไม่ว่าอากาศจะเป็นแบบไหนก็ “ชมหมอกยามเช้า” ได้ ทั้งสองอย่างแค่รอจนแถบเต็ม"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "vi": {
+      "title": "Đi thung lũng, giữ chỗ cho phao trước",
+      "summary": "Chọn Thung lũng, Phao sẽ xuất hiện trong danh sách đồ. Trong cốp xe, phao có kích thước 2×2 và chiếm bốn ô.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Chọn Thung lũng làm nơi cắm trại, Phao sẽ xuất hiện trong danh sách đồ của bạn. Phao rộng hai ô và cao hai ô, nên chiếm bốn ô trong cốp xe. Nếu xếp rải rác đồ nhỏ trước, rất dễ không còn chỗ trống 2×2. Vì vậy, hãy giữ chỗ cho phao ngay sau khi chất lều.",
+        "Ở khu cắm trại, ban ngày bạn có thể “Chơi dưới suối”. Chỉ cần chạm ba lần. Nếu đã đặt phao ở khu cắm trại, tên sẽ đổi thành “Thả mình trên phao”. Tuy vậy, hoạt động này không xuất hiện vào mùa đông hay những ngày có bão. Nếu trời quang, ban đêm bạn có thể “Ngắm sao”, còn buổi sáng, dù thời tiết thế nào, bạn có thể “Ngắm sương sớm”. Cả hai đều chỉ cần chờ thanh đầy."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "tr": {
+      "title": "Vadiye giderken önce simide yer aç",
+      "summary": "Kamp yeri olarak Vadi’yi seçersen kontrol listene Yüzme simidi eklenir. Yüzme simidi bagajda 2×2 boyutundadır ve dört göz kaplar.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "Kamp yeri olarak Vadi’yi seçersen kontrol listene Yüzme simidi eklenir. Yüzme simidi iki göz genişliğinde ve iki göz yüksekliğindedir; yani bagajda dört göz kaplar. Önce küçük eşyaları dağınık yerleştirirsen boş bir 2×2 alan bulmak zorlaşır. Bu yüzden çadırı yükler yüklemez Yüzme simidi için yer ayır.",
+        "Kamp alanında gündüz “Derede oyna” etkinliğini yapabilirsin. Üç kez dokunman yeterli. Yüzme simidi kamp alanına kurulmuşsa adı “Simitle suda yüz” olur. Ancak kışın ve tayfun günlerinde görünmez. Hava açıksa gece “Yıldızları seyret”, sabah ise hava nasıl olursa olsun “Sabah sisini izle” yapabilirsin. İkisinde de çubuğun dolmasını bekle."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    }
+  },
+  "date": "2026-12-24",
+  "time": "17:07"
+}
