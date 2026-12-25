@@ -1,0 +1,140 @@
+{
+  "image": "packing-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "도심 캠핑엔 피크닉 매트와 작은 텐트",
+      "summary": "장소를 도심으로 고르면 체크리스트에 피크닉 매트와 작은 텐트가 올라옵니다. 피크닉 매트는 트렁크에서 두 칸만 차지합니다.",
+      "alt": "트렁크 격자에 캠핑 장비를 배치하는 짐 싸기 시안",
+      "body": [
+        "장소를 도심으로 고르면 체크리스트에 피크닉 매트와 작은 텐트가 올라옵니다. 피크닉 매트는 1×2, 트렁크에서 두 칸만 차지해 큰 짐 사이에 남은 틈에 넣기 좋습니다. 작은 텐트는 큰 텐트가 아닌 텐트를 실어야 채워집니다. 큰 텐트를 실으면 텐트 항목은 채워져도 작은 텐트 항목은 비어 있으니, 도심에 갈 때는 어떤 텐트를 실을지 먼저 정해 두세요.",
+        "캠핑장에 피크닉 매트를 놓으면 낮에 「매트 펴기」가 나타납니다. 누르면 매트가 펼쳐집니다. 매트가 캠핑장에 있으면 낮에 「잔디밭 피크닉」도 할 수 있습니다. 날씨가 맑음이면 밤에 「야경 보기」가 기다립니다. 막대가 찰 때까지 기다리면 됩니다. 아침에는 「아침 조깅」이 있습니다. 음표를 순서대로 누르면 됩니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "en": {
+      "title": "A picnic mat and a small tent for the city",
+      "summary": "Choose City, and a Picnic mat and a Small tent appear on your checklist. The picnic mat takes up just two trunk cells.",
+      "alt": "Packing concept with camping gear on a trunk grid",
+      "body": [
+        "Choose City as your campsite, and a Picnic mat and a Small tent appear on your checklist. The picnic mat is 1×2, taking up just two trunk cells, so it slips easily into a gap between bigger items. Small tent is only checked off by a tent that isn’t a large one. Load a large tent and the Tent item is checked, but Small tent stays empty, so decide which tent to bring before you head to the city.",
+        "Set the picnic mat up at camp, and “Unroll the mat” appears during the day. Tap it and the mat unrolls. With the mat at camp, you can also “Picnic on the lawn” during the day. If the weather is Clear, “See the city lights” is waiting at night. Just wait for the bar to fill. In the morning there’s “Go for a jog”: tap the notes in order."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "ja": {
+      "title": "街キャンプにはレジャーシートと小型テント",
+      "summary": "行き先を街にすると、持ち物リストにレジャーシートと小型テントが加わります。レジャーシートはトランクで2マスしか使いません。",
+      "alt": "トランクのマスにキャンプ道具を並べた荷造りの画面案",
+      "body": [
+        "行き先を街にすると、持ち物リストにレジャーシートと小型テントが加わります。レジャーシートは1×2で、トランクの2マスしか使わないので、大きな荷物のすき間に入れやすい道具です。小型テントは、大型ではないテントを積んだときにだけ満たされます。大型テントを積むと「テント」の項目は満たされても「小型テント」は空いたままなので、街へ行くときはどのテントを積むか先に決めておきましょう。",
+        "キャンプ場にレジャーシートを置くと、昼に「シートを広げる」が出てきます。タップするとシートが広がります。シートがキャンプ場にあれば、昼に「芝生でピクニック」もできます。天気が晴れなら、夜は「夜景を見る」が待っています。バーがたまるまで待つだけです。朝には「朝のジョギング」があり、音符を順番にタップします。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "zh-Hant": {
+      "title": "市區露營，帶野餐墊和小帳篷",
+      "summary": "把地點選為市區，裝備清單上就會出現野餐墊和小帳篷。野餐墊在後車廂只佔兩格。",
+      "alt": "將露營裝備放進後車廂格子的收納畫面設計稿",
+      "body": [
+        "把地點選為市區，裝備清單上就會出現野餐墊和小帳篷。野餐墊是 1×2，在後車廂只佔兩格，很適合塞進大件行李之間的空隙。小帳篷這一項，只有裝上不是大型的帳篷才會打勾。裝了大型帳篷，「帳篷」這一項會打勾，「小帳篷」卻還是空著，所以去市區前，先決定要帶哪一頂帳篷吧。",
+        "把野餐墊擺在營地，白天就會出現「鋪野餐墊」。點一下，野餐墊就會鋪開。野餐墊在營地時，白天也可以「在草地上野餐」。天氣是晴天的話，夜晚有「看城市夜景」等著你，只要等進度條填滿。早晨則有「晨跑」，依序點音符就行。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "es": {
+      "title": "Manta de pícnic y tienda pequeña para la ciudad",
+      "summary": "Si eliges Ciudad, aparecen Manta de pícnic y Tienda pequeña en tu lista de equipo. La manta de pícnic ocupa solo dos casillas del maletero.",
+      "alt": "Boceto de la cuadrícula del maletero con equipo de acampada",
+      "body": [
+        "Si eliges Ciudad como campamento, aparecen Manta de pícnic y Tienda pequeña en tu lista de equipo. La manta de pícnic mide 1×2 y ocupa solo dos casillas del maletero, así que cabe bien en un hueco entre objetos grandes. Tienda pequeña solo se marca con una tienda que no sea grande. Si cargas una tienda grande, se marca Tienda, pero Tienda pequeña queda vacía, así que decide qué tienda llevar antes de ir a la ciudad.",
+        "Coloca la manta de pícnic en el campamento y durante el día aparecerá “Extender la manta”. Al tocar la actividad, la manta se extiende. Con la manta en el campamento, durante el día también puedes “Hacer un pícnic en el césped”. Si el tiempo está despejado, por la noche te espera “Ver las luces de la ciudad”: solo espera a que se llene la barra. Por la mañana tienes “Salir a correr”: toca las notas en orden."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "pt-BR": {
+      "title": "Toalha de piquenique e barraca pequena para a cidade",
+      "summary": "Se você escolher Cidade, a Toalha de piquenique e a Barraca pequena aparecem na sua lista de equipamentos. A toalha de piquenique ocupa só dois espaços do porta-malas.",
+      "alt": "Esboço da grade do porta-malas com equipamentos de acampamento",
+      "body": [
+        "Se você escolher Cidade como acampamento, a Toalha de piquenique e a Barraca pequena aparecem na sua lista de equipamentos. A toalha de piquenique é 1×2 e ocupa só dois espaços do porta-malas, então cabe bem numa brecha entre itens maiores. Barraca pequena só é marcada com uma barraca que não seja grande. Se você levar uma barraca grande, o item Barraca é marcado, mas Barraca pequena continua vazio. Por isso, decida qual barraca levar antes de ir para a cidade.",
+        "Coloque a toalha de piquenique no acampamento, e “Estender a toalha” aparece durante o dia. Toque e a toalha se estende. Com a toalha no acampamento, durante o dia você também pode “Fazer piquenique na grama”. Se o tempo estiver com céu limpo, à noite “Ver as luzes da cidade” está esperando: é só esperar a barra encher. De manhã tem “Sair para correr”, tocando as notas em ordem."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "fr": {
+      "title": "Une couverture de pique-nique et une petite tente pour la ville",
+      "summary": "Choisissez Ville, et une Couverture de pique-nique et une Petite tente apparaissent dans votre liste de matériel. La couverture n’occupe que deux cases du coffre.",
+      "alt": "Maquette de la grille du coffre avec du matériel de camping",
+      "body": [
+        "Choisissez Ville comme camping, et une Couverture de pique-nique et une Petite tente apparaissent dans votre liste de matériel. La couverture de pique-nique fait 1×2 et n’occupe que deux cases du coffre : elle se glisse facilement entre de plus gros objets. La ligne Petite tente n’est cochée que par une tente qui n’est pas grande. Avec une grande tente, la ligne Tente est cochée, mais Petite tente reste vide. Choisissez donc votre tente avant de partir en ville.",
+        "Installez la couverture de pique-nique au camping, et « Dérouler le tapis » apparaît pendant la journée. Touchez l’activité et la couverture se déroule. Avec la couverture au camping, vous pouvez aussi « Pique-niquer sur la pelouse » pendant la journée. Par temps dégagé, « Voir les lumières de la ville » vous attend la nuit : attendez simplement que la barre se remplisse. Le matin, place à « Faire un jogging » : touchez les notes dans l’ordre."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "de": {
+      "title": "Picknickdecke und Kleines Zelt für die Stadt",
+      "summary": "Wählst du Stadt, erscheinen Picknickdecke und Kleines Zelt auf deiner Packliste. Die Picknickdecke belegt nur zwei Fächer im Kofferraum.",
+      "alt": "Entwurf des Kofferraumrasters mit Campingausrüstung",
+      "body": [
+        "Wählst du Stadt als Campingplatz, erscheinen Picknickdecke und Kleines Zelt auf deiner Packliste. Die Picknickdecke ist 1×2 groß und belegt nur zwei Fächer im Kofferraum. So passt sie gut in eine Lücke zwischen größeren Sachen. Kleines Zelt wird nur von einem Zelt abgehakt, das nicht groß ist. Lädst du ein großes Zelt, ist zwar Zelt abgehakt, aber Kleines Zelt bleibt leer. Entscheide also vor der Fahrt in die Stadt, welches Zelt mitkommt.",
+        "Liegt die Picknickdecke auf dem Campingplatz, taucht tagsüber „Decke ausrollen“ auf. Tippe darauf, und die Decke wird ausgerollt. Solange die Decke dort liegt, kannst du tagsüber auch „Auf der Wiese picknicken“. Ist das Wetter klar, wartet nachts „Stadtlichter ansehen“ auf dich. Warte einfach, bis sich der Balken füllt. Am Morgen gibt es „Joggen gehen“: Tippe die Noten der Reihe nach an."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "id": {
+      "title": "Tikar piknik dan tenda kecil untuk kota",
+      "summary": "Pilih Kota, dan Tikar piknik serta Tenda kecil muncul di daftar perlengkapan. Tikar piknik hanya memakai dua petak bagasi.",
+      "alt": "Rancangan kisi bagasi dengan perlengkapan berkemah",
+      "body": [
+        "Pilih Kota sebagai tempat kemah, dan Tikar piknik serta Tenda kecil muncul di daftar perlengkapanmu. Tikar piknik berukuran 1×2 dan hanya memakai dua petak bagasi, jadi mudah diselipkan ke celah di antara barang besar. Tenda kecil hanya tercentang oleh tenda yang bukan tenda besar. Kalau kamu memuat tenda besar, Tenda memang tercentang, tetapi Tenda kecil tetap kosong. Jadi, tentukan tenda mana yang dibawa sebelum berangkat ke kota.",
+        "Pasang tikar piknik di perkemahan, dan “Gelar tikar” muncul saat siang. Ketuk, lalu tikar pun tergelar. Selama tikar ada di perkemahan, saat siang kamu juga bisa “Piknik di rumput”. Kalau cuaca cerah, “Lihat lampu kota” menunggu pada malam hari. Cukup tunggu sampai bilahnya penuh. Pada pagi hari ada “Joging”: ketuk not musik secara berurutan."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "th": {
+      "title": "แคมป์ในเมือง พกเสื่อปิกนิกกับเต็นท์เล็ก",
+      "summary": "ถ้าเลือกเมือง เสื่อปิกนิกและเต็นท์เล็กจะขึ้นในรายการอุปกรณ์ เสื่อปิกนิกใช้ช่องท้ายรถแค่สองช่อง",
+      "alt": "ภาพร่างช่องท้ายรถพร้อมอุปกรณ์ตั้งแคมป์",
+      "body": [
+        "ถ้าเลือกเมืองเป็นที่ตั้งแคมป์ เสื่อปิกนิกและเต็นท์เล็กจะขึ้นในรายการอุปกรณ์ เสื่อปิกนิกมีขนาด 1×2 ใช้ช่องท้ายรถแค่สองช่อง จึงสอดเข้าช่องว่างระหว่างของชิ้นใหญ่ได้ง่าย ส่วนเต็นท์เล็กจะติ๊กได้ก็ต่อเมื่อใส่เต็นท์ที่ไม่ใช่เต็นท์ขนาดใหญ่ ถ้าใส่เต็นท์ขนาดใหญ่ ช่องเต็นท์จะติ๊ก แต่ช่องเต็นท์เล็กยังว่างอยู่ ก่อนไปเมืองจึงควรเลือกเต็นท์ให้ดีก่อน",
+        "วางเสื่อปิกนิกไว้ที่แคมป์ แล้ว “ปูเสื่อ” จะขึ้นมาในช่วงกลางวัน แตะแล้วเสื่อจะถูกปูออก ระหว่างที่เสื่ออยู่ที่แคมป์ ช่วงกลางวันยัง “ปิกนิกบนสนามหญ้า” ได้ด้วย ถ้าอากาศฟ้าใส ตอนกลางคืนจะมี “ดูไฟในเมือง” รออยู่ แค่รอจนแถบเต็ม ส่วนตอนเช้ามี “วิ่งเหยาะ ๆ” ให้แตะโน้ตตามลำดับ"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "vi": {
+      "title": "Cắm trại thành phố: thảm dã ngoại và lều nhỏ",
+      "summary": "Chọn Thành phố, Thảm dã ngoại và Lều nhỏ sẽ xuất hiện trong danh sách đồ. Thảm dã ngoại chỉ chiếm hai ô trong cốp xe.",
+      "alt": "Bản phác thảo màn hình xếp đồ cắm trại vào các ô trong cốp xe",
+      "body": [
+        "Chọn Thành phố làm nơi cắm trại, Thảm dã ngoại và Lều nhỏ sẽ xuất hiện trong danh sách đồ của bạn. Thảm dã ngoại có kích thước 1×2 và chỉ chiếm hai ô trong cốp xe, nên dễ nhét vào khe giữa các món đồ lớn. Mục Lều nhỏ chỉ được đánh dấu khi bạn chất một chiếc lều không phải loại lớn. Nếu chất lều lớn, mục Lều được đánh dấu nhưng mục Lều nhỏ vẫn trống. Vì vậy, hãy quyết định mang lều nào trước khi vào thành phố.",
+        "Đặt thảm dã ngoại ở khu cắm trại, “Trải thảm” sẽ xuất hiện vào ban ngày. Chạm vào là thảm được trải ra. Khi thảm ở khu cắm trại, ban ngày bạn còn có thể “Dã ngoại trên bãi cỏ”. Nếu trời quang, ban đêm sẽ có “Ngắm đèn thành phố” chờ bạn. Chỉ cần chờ thanh đầy. Buổi sáng có “Chạy bộ”: chạm vào các nốt nhạc theo thứ tự."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "tr": {
+      "title": "Şehir kampına Piknik örtüsü ve Küçük çadır",
+      "summary": "Kamp yeri olarak Şehir’i seçersen kontrol listene Piknik örtüsü ve Küçük çadır eklenir. Piknik örtüsü bagajda yalnızca iki göz kaplar.",
+      "alt": "Bagaj ızgarasına kamp malzemelerinin yerleştirildiği ekran taslağı",
+      "body": [
+        "Kamp yeri olarak Şehir’i seçersen kontrol listene Piknik örtüsü ve Küçük çadır eklenir. Piknik örtüsü 1×2 boyutundadır ve bagajda yalnızca iki göz kaplar; bu yüzden büyük eşyaların arasındaki boşluklara kolayca sığar. Küçük çadır maddesi yalnızca büyük olmayan bir çadırla işaretlenir. Büyük bir çadır yüklersen Çadır maddesi işaretlenir ama Küçük çadır boş kalır. Bu yüzden şehre gitmeden önce hangi çadırı götüreceğine karar ver.",
+        "Piknik örtüsü kamp alanına kurulduysa gündüz “Örtüyü ser” görünür. Dokununca örtü serilir. Örtü kamp alanındayken gündüz “Çimde piknik yap” etkinliği de açılır. Hava açıksa gece “Şehir ışıklarını izle” seni bekler. Çubuğun dolmasını beklemen yeterli. Sabah ise “Koşuya çık” var: notalara sırayla dokun."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    }
+  },
+  "date": "2026-12-25",
+  "time": "12:23"
+}
