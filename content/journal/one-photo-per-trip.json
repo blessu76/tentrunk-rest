@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "여행마다 한 장, 캠핑장 사진",
+      "summary": "「사진 찍기」는 낮·저녁·밤·아침 언제든 한 번 할 수 있습니다. 필터를 골라 찍은 한 장이 여행 정산에 실립니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "캠핑장에서 「사진 찍기」는 낮·저녁·밤·아침 어느 때든 여행마다 한 번 할 수 있습니다. 누르면 미리 보기가 열리고, 원본·필름·흑백·따뜻하게 네 가지 필터 중 하나를 고른 뒤 「사진 찍기」를 누르면 됩니다. 찍고 나면 필터는 바꿀 수 없습니다. 사진에는 그 장소의 지금 시간대 배경과, 캠핑장에 놓아 둔 장비가 지금 모습 그대로 담깁니다. 불을 붙였다면 타오르는 불이, 매트를 폈다면 펼친 매트가 찍힙니다. 사진 아래에는 계절·장소·날씨가 적힙니다.",
+        "아침에 「여행 정산」을 눌렀을 때 아직 사진이 없으면 사진 화면이 먼저 열립니다. 찍은 사진은 「여행 정산」 화면에 함께 나오고, 정산이 끝나면 그 여행의 사진으로 저장됩니다. 밤에 찍으면 밤 배경이 담기니, 언제 찍을지 골라 보세요. 태풍에 날아간 텐트를 아직 찾아오지 않았다면 사진 속 텐트는 오른쪽 위에 떠 있습니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "en": {
+      "title": "One photo per trip at camp",
+      "summary": "You can “Take a photo” once, whether it’s Day, Evening, Night, or Morning. The shot you take with your chosen filter appears in your trip results.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "At camp, you can “Take a photo” once per trip, whether it’s Day, Evening, Night, or Morning. Tap it to open a preview, choose one of four filters (Original, Film, Mono, or Warm), then tap “Take photo.” Once you take it, the filter can’t be changed. The photo shows the place’s backdrop for the current time of day and the gear you set up at camp, just as it looks now: if you lit the fire, it’s burning in the photo, and if you unrolled the mat, it’s unrolled. The season, place, and weather appear under the photo.",
+        "If you still don’t have a photo when you tap “See results” in the Morning, the photo screen opens first. Your photo appears on the “Trip results” screen, and once the trip is settled, it’s saved as that trip’s photo. Take it at Night and you get the night backdrop, so pick your moment. If a typhoon blew your tent away and you haven’t retrieved it yet, the tent floats in the upper right of the photo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "ja": {
+      "title": "旅ごとに1枚、キャンプ場の写真",
+      "summary": "「写真を撮る」は昼・夕方・夜・朝のいつでも1回できます。フィルターを選んで撮った1枚が旅の結果に載ります。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "キャンプ場では「写真を撮る」を、昼・夕方・夜・朝のどの時間帯でも旅ごとに1回できます。タップするとプレビューが開くので、オリジナル・フィルム・モノクロ・暖色の4つのフィルターから1つを選び、「写真を撮る」をタップします。撮ったあとはフィルターを変えられません。写真には、その場所の今の時間帯の背景と、キャンプ場に置いた道具が今の姿のまま写ります。火をつけたなら燃えている火が、シートを広げたなら広げたシートが写ります。写真の下には季節・場所・天気が書かれます。",
+        "朝に「結果を見る」をタップしたとき、まだ写真がなければ、先に写真の画面が開きます。撮った写真は「旅の結果」の画面に一緒に表示され、結果が確定するとその旅の写真として保存されます。夜に撮れば夜の背景が写るので、いつ撮るか選んでみましょう。台風で飛ばされたテントをまだ取りに行っていなければ、写真の中のテントは右上に浮かんでいます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "zh-Hant": {
+      "title": "每趟旅程一張營地照片",
+      "summary": "「拍照」在白天、傍晚、夜晚、早晨隨時都能拍一次。選好濾鏡拍下的那一張，會出現在旅程結算裡。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "在營地，「拍照」不論白天、傍晚、夜晚或早晨，每趟旅程都能拍一次。點下去會打開預覽，從原圖、底片、黑白、暖色四種濾鏡中選一種，再點「拍照」就行。拍完之後就不能再換濾鏡。照片會拍進這個地點此刻時段的背景，以及擺在營地的裝備現在的模樣：點了火，火就是燃著的；鋪了野餐墊，墊子就是鋪開的。照片下方會寫上季節、地點和天氣。",
+        "早晨點「查看結果」時，如果還沒有照片，會先打開拍照畫面。拍好的照片會出現在「旅程結算」畫面上，結算完成後就會存成這趟旅程的照片。在夜晚拍就會拍到夜晚的背景，所以挑個時機吧。如果帳篷被颱風吹走、還沒找回來，照片裡的帳篷會飄在右上角。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "es": {
+      "title": "Una foto por viaje en el campamento",
+      "summary": "Puedes “Hacer una foto” una vez, ya sea de Día, por la Tarde, de Noche o por la Mañana. La foto que hagas con el filtro elegido aparece en los resultados del viaje.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "En el campamento puedes “Hacer una foto” una vez por viaje, en cualquier momento: Día, Tarde, Noche o Mañana. Al tocarla se abre una vista previa; elige uno de los cuatro filtros (Original, Película, Blanco y negro o Cálido) y toca “Hacer una foto”. Una vez hecha, ya no puedes cambiar el filtro. La foto muestra el fondo del lugar en ese momento del día y el equipo que colocaste en el campamento, tal como está ahora: si encendiste el fuego, sale encendido, y si extendiste la manta, sale extendida. Debajo de la foto aparecen la estación, el lugar y el tiempo.",
+        "Si aún no tienes foto cuando tocas “Ver resultados” por la mañana, primero se abre la pantalla de la foto. Tu foto aparece en la pantalla “Resultados del viaje” y, cuando se cierra el viaje, se guarda como la foto de ese viaje. Si la haces de noche, saldrá el fondo nocturno, así que elige bien el momento. Si el tifón se llevó tu tienda y aún no la has recuperado, en la foto la tienda aparece flotando arriba a la derecha."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "pt-BR": {
+      "title": "Uma foto por viagem no acampamento",
+      "summary": "Dá para “Tirar foto” uma vez, seja de Dia, ao Entardecer, à Noite ou de Manhã. A foto tirada com o filtro escolhido aparece nos resultados da viagem.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "No acampamento, você pode “Tirar foto” uma vez por viagem, em qualquer período: Dia, Entardecer, Noite ou Manhã. Ao tocar, abre-se uma prévia; escolha um dos quatro filtros (Original, Filme, Preto e branco ou Quente) e toque em “Tirar foto”. Depois de tirar, não dá mais para trocar o filtro. A foto mostra o cenário do lugar no período atual e os equipamentos que você colocou no acampamento, do jeito que estão agora: se você acendeu o fogo, ele aparece aceso; se estendeu a toalha, ela aparece estendida. Embaixo da foto ficam escritos a estação, o lugar e o tempo.",
+        "Se você ainda não tiver foto ao tocar em “Ver resultados” de manhã, a tela da foto abre primeiro. A foto aparece na tela “Resultados da viagem” e, quando a viagem é concluída, fica salva como a foto daquela viagem. Se tirar à noite, sai o cenário noturno, então escolha bem o momento. Se o tufão levou sua barraca e você ainda não a recuperou, a barraca aparece flutuando no canto superior direito da foto."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "fr": {
+      "title": "Une photo par voyage au camping",
+      "summary": "Vous pouvez « Prendre une photo » une fois, en Journée, en Soirée, la Nuit ou le Matin. Le cliché pris avec le filtre choisi apparaît dans les résultats du voyage.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Au camping, vous pouvez « Prendre une photo » une fois par voyage, à n’importe quel moment : Journée, Soirée, Nuit ou Matin. Touchez-la pour ouvrir un aperçu, choisissez l’un des quatre filtres (Original, Pellicule, Noir et blanc ou Chaud), puis touchez « Prendre une photo ». Une fois la photo prise, le filtre ne peut plus être changé. La photo montre le décor du lieu au moment présent et le matériel installé au camping, tel qu’il est maintenant : si vous avez allumé le feu, il brûle sur la photo ; si vous avez déroulé la couverture, elle y apparaît déroulée. Sous la photo sont inscrits la saison, le lieu et la météo.",
+        "Si vous n’avez pas encore de photo quand vous touchez « Voir les résultats » le matin, l’écran de la photo s’ouvre d’abord. Votre photo apparaît sur l’écran « Résultats du voyage » et, une fois le voyage clôturé, elle est enregistrée comme la photo de ce voyage. Prise la nuit, elle montre le décor nocturne : choisissez bien votre moment. Si le typhon a emporté votre tente et que vous ne l’avez pas encore récupérée, la tente flotte en haut à droite de la photo."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "de": {
+      "title": "Ein Foto pro Reise auf dem Campingplatz",
+      "summary": "„Foto machen“ geht einmal, ob Tag, Abend, Nacht oder Morgen. Das Bild mit dem gewählten Filter erscheint im Reiseergebnis.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Auf dem Campingplatz kannst du einmal pro Reise „Foto machen“, egal ob Tag, Abend, Nacht oder Morgen. Tippst du darauf, öffnet sich eine Vorschau. Wähle einen der vier Filter (Original, Film, Schwarzweiß oder Warm) und tippe auf „Foto machen“. Danach lässt sich der Filter nicht mehr ändern. Das Foto zeigt den Hintergrund des Ortes zur aktuellen Tageszeit und die Ausrüstung, die du auf dem Campingplatz aufgestellt hast, genau so, wie sie gerade aussieht: Ein entzündetes Feuer brennt, eine ausgerollte Decke liegt ausgerollt da. Unter dem Foto stehen Jahreszeit, Ort und Wetter.",
+        "Hast du noch kein Foto, wenn du am Morgen auf „Reise auswerten“ tippst, öffnet sich zuerst die Fotoansicht. Dein Foto erscheint im „Reiseergebnis“, und sobald die Reise abgerechnet ist, wird es als Foto dieser Reise gespeichert. Fotografierst du nachts, bekommst du den nächtlichen Hintergrund. Wähle den Moment also mit Bedacht. Hat der Taifun dein Zelt weggeweht und hast du es noch nicht zurückgeholt, schwebt das Zelt auf dem Foto oben rechts."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "id": {
+      "title": "Satu foto setiap perjalanan di perkemahan",
+      "summary": "“Ambil foto” bisa dilakukan sekali, entah Siang, Petang, Malam, atau Pagi. Foto yang diambil dengan filter pilihanmu muncul di hasil perjalanan.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Di perkemahan, kamu bisa “Ambil foto” sekali setiap perjalanan, kapan pun: Siang, Petang, Malam, atau Pagi. Ketuk untuk membuka pratinjau, pilih salah satu dari empat filter (Asli, Film, Hitam putih, atau Hangat), lalu ketuk “Ambil foto”. Setelah foto diambil, filternya tidak bisa diganti. Foto menampilkan latar tempat itu pada waktu sekarang dan perlengkapan yang kamu pasang di perkemahan, persis seperti keadaannya saat itu: api yang sudah dinyalakan tetap menyala, dan tikar yang sudah digelar tetap tergelar. Di bawah foto tertulis musim, tempat, dan cuaca.",
+        "Kalau belum ada foto saat kamu mengetuk “Lihat hasil” pada Pagi hari, layar foto akan terbuka lebih dulu. Fotomu muncul di layar “Hasil perjalanan”, dan setelah perjalanan selesai dihitung, foto itu disimpan sebagai foto perjalanan tersebut. Kalau memotret pada Malam hari, latar malamlah yang tertangkap, jadi pilih waktunya baik-baik. Kalau tenda tertiup topan dan belum kamu ambil kembali, tenda di foto akan melayang di kanan atas."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "th": {
+      "title": "ทริปละหนึ่งรูป ภาพจากแคมป์",
+      "summary": "“ถ่ายรูป” ทำได้หนึ่งครั้ง จะเป็นกลางวัน เย็น กลางคืน หรือเช้าก็ได้ รูปที่ถ่ายด้วยฟิลเตอร์ที่เลือกจะขึ้นในผลทริป",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ที่แคมป์ “ถ่ายรูป” ทำได้หนึ่งครั้งต่อทริป จะเป็นกลางวัน เย็น กลางคืน หรือเช้าก็ได้ แตะแล้วจะเปิดหน้าตัวอย่าง เลือกฟิลเตอร์หนึ่งในสี่แบบ คือ ต้นฉบับ ฟิล์ม ขาวดำ หรือโทนอุ่น แล้วแตะ “ถ่ายรูป” เมื่อถ่ายแล้วจะเปลี่ยนฟิลเตอร์ไม่ได้ ในรูปจะมีฉากหลังของสถานที่นั้นในช่วงเวลาปัจจุบัน และอุปกรณ์ที่วางไว้ที่แคมป์ตามสภาพตอนนั้น ถ้าจุดไฟแล้ว ไฟก็จะลุกอยู่ในรูป ถ้าปูเสื่อแล้ว เสื่อก็จะปูอยู่ ใต้รูปจะมีฤดู สถานที่ และสภาพอากาศเขียนไว้",
+        "ถ้ายังไม่มีรูปตอนแตะ “ดูผล” ในช่วงเช้า หน้าถ่ายรูปจะเปิดขึ้นก่อน รูปที่ถ่ายจะขึ้นในหน้า “ผลทริป” และเมื่อสรุปทริปเสร็จ รูปจะถูกบันทึกเป็นรูปของทริปนั้น ถ้าถ่ายตอนกลางคืน ก็จะได้ฉากหลังกลางคืน จึงลองเลือกจังหวะดู ถ้าไต้ฝุ่นพัดเต็นท์ปลิวไปแล้วและยังไม่ได้ไปเอากลับมา เต็นท์ในรูปจะลอยอยู่มุมขวาบน"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "vi": {
+      "title": "Mỗi chuyến đi một tấm ảnh ở khu cắm trại",
+      "summary": "Bạn có thể “Chụp ảnh” một lần, dù là Ban ngày, Chiều tối, Ban đêm hay Buổi sáng. Tấm ảnh chụp với bộ lọc bạn chọn sẽ xuất hiện trong kết quả chuyến đi.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "Ở khu cắm trại, bạn có thể “Chụp ảnh” một lần mỗi chuyến đi, vào bất kỳ lúc nào: Ban ngày, Chiều tối, Ban đêm hay Buổi sáng. Chạm vào để mở bản xem trước, chọn một trong bốn bộ lọc (Gốc, Phim, Đen trắng hoặc Tông ấm), rồi chạm “Chụp ảnh”. Chụp xong thì không đổi được bộ lọc nữa. Ảnh có phông nền của nơi đó vào thời điểm hiện tại và đồ bạn đã đặt ở khu cắm trại, đúng như dáng vẻ lúc ấy: lửa đã nhóm thì vẫn cháy, thảm đã trải thì vẫn trải. Bên dưới ảnh có ghi mùa, địa điểm và thời tiết.",
+        "Nếu vẫn chưa có ảnh khi bạn chạm “Xem kết quả” vào Buổi sáng, màn hình chụp ảnh sẽ mở trước. Ảnh của bạn xuất hiện trên màn hình “Kết quả chuyến đi”, và khi chuyến đi được tổng kết, ảnh sẽ được lưu làm ảnh của chuyến đi đó. Chụp vào Ban đêm thì ảnh có phông nền ban đêm, nên hãy chọn thời điểm. Nếu bão đã thổi bay lều mà bạn chưa lấy lại, chiếc lều trong ảnh sẽ lơ lửng ở góc trên bên phải."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    },
+    "tr": {
+      "title": "Her geziye bir fotoğraf, kamp alanından",
+      "summary": "“Fotoğraf çek” bir kez kullanılabilir; Gündüz, Akşam, Gece ya da Sabah fark etmez. Seçtiğin filtreyle çektiğin kare gezi sonuçlarında görünür.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "Kamp alanında “Fotoğraf çek” etkinliğini her gezide bir kez kullanabilirsin; Gündüz, Akşam, Gece ya da Sabah fark etmez. Dokununca bir önizleme açılır; dört filtreden birini (Orijinal, Film, Siyah beyaz ya da Sıcak) seç ve “Fotoğraf çek” düğmesine dokun. Çektikten sonra filtre değiştirilemez. Fotoğrafta o yerin şu anki zaman dilimindeki arka planı ve kamp alanına kurduğun eşyalar, o anki halleriyle yer alır: yaktığın ateş yanar, serdiğin örtü serili durur. Fotoğrafın altında mevsim, yer ve hava yazar.",
+        "Sabah “Sonuçları gör” düğmesine dokunduğunda henüz fotoğrafın yoksa önce fotoğraf ekranı açılır. Fotoğrafın “Gezi sonuçları” ekranında görünür ve gezi sonuçlandığında o gezinin fotoğrafı olarak kaydedilir. Gece çekersen gece arka planı çıkar; o yüzden anı iyi seç. Tayfun çadırını uçurduysa ve henüz geri getirmediysen fotoğraftaki çadır sağ üstte havada süzülür."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-20"
+    }
+  },
+  "date": "2026-12-26",
+  "time": "16:08"
+}
