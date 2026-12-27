@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "여름 체크리스트엔 선풍기와 하드 쿨러",
+      "summary": "여름 여행에는 체크리스트에 두 줄이 더 붙습니다. 무엇으로 채우는지와 캠핑장에서 여는 할 거리를 정리했습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "「체크리스트」에는 언제나 텐트, 침낭, 조명이 들어 있고, 계절이 여름이면 「선풍기·모기향」과 「하드 쿨러」 두 줄이 더 붙습니다. 여름 날씨는 맑음, 비, 태풍 가운데 하나입니다. 「하드 쿨러」 줄은 하드 쿨러나 45L 스틸 아이스박스를 실으면 채워지고, 소프트 쿨러로는 채워지지 않습니다. 체크리스트는 메인 화면과 「짐싸기」 화면에서 열 수 있고, 실은 장비로 채운 줄에는 체크 표시가 붙습니다.",
+        "캠핑장에 쿨러를 놓아 두면 여름 낮에 「수박 쪼개기」를 할 수 있습니다. 이때는 소프트 쿨러도 괜찮고, 「막대가 초록이면 누르세요.」라는 안내에 맞춰 누르면 됩니다. 선풍기+모기향을 놓으면 저녁에 「선풍기·모기향」이 열리고, 「눌러서 시작하세요.」를 따라 시작합니다. 여행이 끝나면 「여행 정산」의 「체크리스트」 줄에 실어 간 장비로 채운 줄이 함께 셈해집니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "en": {
+      "title": "Summer checklists add a fan and a hard cooler",
+      "summary": "A summer trip puts two more lines on the Checklist. Here is what fills them and what they open at camp.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "The “Checklist” always holds a Tent, a Sleeping bag and a Light, and when the Season is Summer it gains two more lines: “Fan and repellent” and “Hard cooler”. Summer weather is Clear, Rain or Typhoon. The “Hard cooler” line is filled by packing the Hard cooler or the 45 L steel icebox; the Soft cooler does not count. You can open the Checklist from the main screen and from the “Pack the trunk” screen, and every line your packed gear fills gets a check mark.",
+        "Place a cooler at camp and, on a summer Day, you can “Split a watermelon”. Here the Soft cooler is fine, and you tap along with the hint “Tap while the bar is green.” Place the Fan and repellent and the Evening opens “Set up the fan and repellent”, which begins with “Tap to start.” When the trip ends, the “Checklist” row in “Trip results” counts the lines your packed gear filled."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "夏の持ち物リストには扇風機とハードクーラー",
+      "summary": "夏の旅では持ち物リストに二つの項目が加わります。何で埋まるのか、キャンプ場で何が開くのかをまとめました。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "「持ち物リスト」にはいつもテント、寝袋、照明が入っていて、季節が夏なら「扇風機と虫よけ」と「ハードクーラー」の二つが加わります。夏の天気は晴れ、雨、台風のどれかです。「ハードクーラー」の項目はハードクーラーか45Lスチールクーラーを積むと埋まり、ソフトクーラーでは埋まりません。持ち物リストはメイン画面と「荷づくり」画面から開けて、積んだ道具で埋まった項目にはチェックが付きます。",
+        "キャンプ場にクーラーを置いておくと、夏の昼に「スイカを割る」ができます。このときはソフトクーラーでもよく、「バーが緑のときにタップ。」に合わせてタップします。扇風機と虫よけを置くと夕方に「扇風機と虫よけを置く」が開き、「タップして開始。」で始まります。旅が終わると、「旅の結果」の「持ち物リスト」の行で、積んでいった道具で埋めた項目が数えられます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "夏天的裝備清單多了風扇與硬殼冰箱",
+      "summary": "夏天出遊時，裝備清單會多出兩項。這篇整理它們靠什麼補齊，以及在營地能開啟什麼。",
+      "alt": "《Tentrunk》內部版本中，颱風天白天的森林營地帳篷",
+      "body": [
+        "「裝備清單」裡一定有帳篷、睡袋和照明燈，季節是夏天時，還會多出「風扇與防蚊用品」和「硬殼冰箱」兩項。夏天的天氣是晴天、下雨或颱風其中之一。「硬殼冰箱」這一項要裝上硬殼冰箱或 45 公升鋼製保冷箱才算補齊，軟式保冷袋不算。裝備清單可以從主畫面和「整理行李廂」畫面打開，裝上的裝備補齊的項目會打勾。",
+        "把冰箱擺在營地，夏天白天就能「切西瓜」，這時軟式保冷袋也可以，跟著「進度條變綠時點一下。」點擊即可。擺上風扇與防蚊用品，傍晚會開啟「擺好風扇與防蚊用品」，照著「點一下開始。」開始。旅程結束時，「旅程結算」的「裝備清單」一列會算進裝上的裝備補齊的項目。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "En verano, la lista suma ventilador y nevera rígida",
+      "summary": "Un viaje de verano añade dos líneas a la lista de equipo. Aquí va qué las completa y qué abren en el campamento.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "La “Lista de equipo” siempre incluye Tienda, Saco de dormir y Luz, y cuando la Estación es Verano suma dos líneas más: “Ventilador y repelente” y “Nevera rígida”. El tiempo de verano es Despejado, Lluvia o Tifón. La línea “Nevera rígida” se completa al cargar la Nevera rígida o la Nevera de acero de 45 L; la Nevera blanda no cuenta. Puedes abrir la lista desde la pantalla principal y desde la pantalla “Preparar el maletero”, y cada línea que cubre el equipo cargado recibe una marca.",
+        "Si dejas una nevera en el campamento, en un Día de verano puedes “Partir una sandía”. Aquí sirve también la Nevera blanda, y tocas siguiendo la indicación “Toca cuando la barra esté verde.” Si colocas el Ventilador y repelente, por la Tarde se abre “Poner el ventilador y el repelente”, que empieza con “Toca para empezar.” Al terminar el viaje, la fila “Lista de equipo” de “Resultados del viaje” cuenta las líneas que cubrió el equipo cargado."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "No verão, a lista ganha ventilador e caixa térmica rígida",
+      "summary": "Uma viagem de verão acrescenta duas linhas à lista de equipamentos. Veja o que as cumpre e o que elas abrem no camping.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "A “Lista de equipamentos” sempre traz Barraca, Saco de dormir e Luz, e quando a Estação é Verão ganha mais duas linhas: “Ventilador e repelente” e “Caixa térmica rígida”. O tempo no verão é Céu limpo, Chuva ou Tufão. A linha “Caixa térmica rígida” é cumprida ao levar a Caixa térmica rígida ou a Caixa térmica de aço de 45 L; a Bolsa térmica não conta. Dá para abrir a lista na tela principal e na tela “Arrumar o porta-malas”, e cada linha cumprida pelo equipamento levado recebe uma marca.",
+        "Deixe uma caixa térmica no camping e, num Dia de verão, você pode “Cortar uma melancia”. Aqui a Bolsa térmica também serve, e você toca seguindo a dica “Toque quando a barra estiver verde.” Coloque o Ventilador e repelente e o Entardecer abre “Preparar o ventilador e o repelente”, que começa com “Toque para começar.” No fim da viagem, a linha “Lista de equipamentos” em “Resultados da viagem” conta as linhas cumpridas pelo equipamento levado."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "En été, la liste ajoute ventilateur et glacière rigide",
+      "summary": "Un séjour d’été ajoute deux lignes à la liste de matériel. Voici ce qui les remplit et ce qu’elles ouvrent au camping.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "La « Liste de matériel » contient toujours Tente, Sac de couchage et Lumière, et quand la Saison est Été, elle gagne deux lignes : « Ventilateur et répulsif » et « Glacière rigide ». En été, la météo est Dégagé, Pluie ou Typhon. La ligne « Glacière rigide » se remplit en chargeant la Glacière rigide ou la Glacière en acier de 45 L ; la Glacière souple ne compte pas. La liste s’ouvre depuis l’écran principal et depuis l’écran « Remplir le coffre », et chaque ligne remplie par le matériel chargé reçoit une coche.",
+        "Posez une glacière au camping et, en Journée d’été, vous pouvez « Couper une pastèque ». La Glacière souple suffit ici : touchez en suivant l’indication « Touchez quand la barre est verte. » Posez le Ventilateur et répulsif, et la Soirée ouvre « Installer le ventilateur et le répulsif », qui commence par « Touchez pour démarrer. » À la fin du voyage, la ligne « Liste de matériel » des « Résultats du voyage » compte les lignes remplies par le matériel chargé."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Im Sommer kommen Ventilator und harte Kühlbox auf die Liste",
+      "summary": "Eine Sommerreise ergänzt die Packliste um zwei Zeilen. Hier steht, was sie füllt und was sie am Campingplatz öffnen.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Die „Packliste“ enthält immer Zelt, Schlafsack und Licht, und wenn die Jahreszeit Sommer ist, kommen zwei Zeilen dazu: „Ventilator und Mückenschutz“ und „Harte Kühlbox“. Das Sommerwetter ist Klar, Regen oder Taifun. Die Zeile „Harte Kühlbox“ füllt sich, wenn du die Harte Kühlbox oder die 45-l-Stahlkühlbox einlädst; die Weiche Kühltasche zählt nicht. Die Packliste öffnest du über den Hauptbildschirm und über den Bildschirm „Kofferraum packen“, und jede Zeile, die deine eingeladene Ausrüstung erfüllt, bekommt ein Häkchen.",
+        "Stellst du eine Kühlbox auf den Campingplatz, kannst du am Tag im Sommer „Wassermelone teilen“. Dafür reicht auch die Weiche Kühltasche, und du tippst nach dem Hinweis „Tippe, wenn der Balken grün ist.“ Stellst du Ventilator und Mückenschutz auf, öffnet sich am Abend „Ventilator und Mückenschutz aufstellen“, das mit „Tippe zum Starten.“ beginnt. Am Ende der Reise zählt die Zeile „Packliste“ im „Reiseergebnis“ die Zeilen, die deine eingeladene Ausrüstung erfüllt hat."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Musim panas menambah kipas dan kotak pendingin keras",
+      "summary": "Perjalanan musim panas menambah dua baris di daftar perlengkapan. Ini yang mengisinya dan yang dibukanya di perkemahan.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "“Daftar perlengkapan” selalu berisi Tenda, Kantong tidur, dan Lampu, dan saat musimnya Panas, ada dua baris tambahan: “Kipas dan antinyamuk” dan “Kotak pendingin keras”. Cuaca di musim panas adalah Cerah, Hujan, atau Topan. Baris “Kotak pendingin keras” terisi bila kamu membawa Kotak pendingin keras atau Kotak es baja 45 L; Tas pendingin tidak dihitung. Daftar ini bisa dibuka dari layar utama dan dari layar “Isi bagasi”, dan setiap baris yang terisi oleh perlengkapan yang dibawa mendapat tanda centang.",
+        "Letakkan kotak pendingin di perkemahan, dan pada Siang di musim panas kamu bisa “Belah semangka”. Di sini Tas pendingin pun cukup, dan kamu mengetuk mengikuti petunjuk “Ketuk saat bilah berwarna hijau.” Letakkan Kipas dan antinyamuk, maka pada Petang terbuka “Pasang kipas dan antinyamuk”, yang dimulai dengan “Ketuk untuk mulai.” Saat perjalanan selesai, baris “Daftar perlengkapan” di “Hasil perjalanan” menghitung baris yang terisi oleh perlengkapan yang dibawa."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "รายการอุปกรณ์หน้าร้อนมีพัดลมกับกล่องเก็บความเย็นแบบแข็ง",
+      "summary": "ทริปหน้าร้อนจะมีรายการเพิ่มสองข้อ นี่คือสิ่งที่ทำให้ข้อเหล่านั้นครบ และสิ่งที่เปิดได้ที่แคมป์",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "“รายการอุปกรณ์” มีเต็นท์ ถุงนอน และไฟอยู่เสมอ และเมื่อฤดูเป็นหน้าร้อน จะมีเพิ่มอีกสองข้อคือ “พัดลมและยากันยุง” กับ “กล่องเก็บความเย็นแบบแข็ง” อากาศหน้าร้อนจะเป็นฟ้าใส ฝน หรือไต้ฝุ่น ข้อ “กล่องเก็บความเย็นแบบแข็ง” จะครบเมื่อขนกล่องเก็บความเย็นแบบแข็งหรือกล่องเก็บความเย็นเหล็ก 45 ลิตรไปด้วย ส่วนกระเป๋าเก็บความเย็นไม่นับ รายการนี้เปิดได้จากหน้าหลักและจากหน้า “จัดของท้ายรถ” และข้อที่อุปกรณ์ที่ขนไปทำให้ครบจะมีเครื่องหมายถูก",
+        "ถ้าวางกล่องเก็บความเย็นไว้ที่แคมป์ ช่วงกลางวันของหน้าร้อนจะเล่น “ผ่าแตงโม” ได้ ตอนนี้กระเป๋าเก็บความเย็นก็พอ แค่แตะตามคำแนะนำ “แตะเมื่อแถบเป็นสีเขียว” ถ้าวางพัดลมและยากันยุง ช่วงเย็นจะเปิด “ตั้งพัดลมและยากันยุง” ซึ่งเริ่มด้วย “แตะเพื่อเริ่ม” เมื่อจบทริป แถว “รายการอุปกรณ์” ใน “ผลทริป” จะนับข้อที่อุปกรณ์ที่ขนไปทำให้ครบ"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Mùa hạ, danh sách đồ thêm quạt và thùng giữ lạnh cứng",
+      "summary": "Chuyến đi mùa hạ thêm hai dòng vào danh sách đồ. Đây là thứ đáp ứng chúng và những gì chúng mở ra ở khu cắm trại.",
+      "alt": "Một chiếc lều tại khu cắm trại trong rừng giữa ban ngày có bão, ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "“Danh sách đồ” lúc nào cũng có Lều, Túi ngủ và Đèn, và khi Mùa là Hạ thì có thêm hai dòng: “Quạt và thuốc đuổi muỗi” và “Thùng giữ lạnh cứng”. Thời tiết mùa hạ là Trời quang, Mưa hoặc Bão. Dòng “Thùng giữ lạnh cứng” được đáp ứng khi bạn chất Thùng giữ lạnh cứng hoặc Thùng giữ lạnh thép 45 L; Túi giữ lạnh không được tính. Bạn mở danh sách từ màn hình chính và từ màn hình “Xếp đồ vào cốp”, và mỗi dòng mà đồ đã chất lên đáp ứng sẽ có dấu tích.",
+        "Đặt một thùng giữ lạnh ở khu cắm trại thì vào Ban ngày mùa hạ bạn có thể “Bổ dưa hấu”. Lúc này Túi giữ lạnh cũng được, và bạn chạm theo gợi ý “Chạm khi thanh có màu xanh.” Đặt Quạt và thuốc đuổi muỗi thì vào Chiều tối sẽ mở “Chuẩn bị quạt và thuốc đuổi muỗi”, bắt đầu bằng “Chạm để bắt đầu.” Khi chuyến đi kết thúc, dòng “Danh sách đồ” trong “Kết quả chuyến đi” sẽ đếm những dòng mà đồ đã chất lên đáp ứng."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Yazın kontrol listesine vantilatör ve sert soğutucu eklenir",
+      "summary": "Yaz gezisi kontrol listesine iki satır ekler. Bu satırları neyin doldurduğunu ve kampta neyi açtıklarını anlattık.",
+      "alt": "Tentrunk’ın bir dahili sürümünde tayfunlu bir gündüz vakti orman kampındaki çadır",
+      "body": [
+        "“Kontrol listesi”nde her zaman Çadır, Uyku tulumu ve Işık bulunur; Mevsim Yaz olduğunda iki satır daha eklenir: “Vantilatör ve sinek kovucu” ve “Sert soğutucu”. Yaz havası Açık, Yağmur ya da Tayfun olur. “Sert soğutucu” satırı, Sert soğutucu ya da 45 L çelik buz kutusu yüklendiğinde dolar; Yumuşak soğutucu çanta sayılmaz. Listeyi ana ekrandan ve “Bagajı yerleştir” ekranından açabilirsin; yüklediğin malzemenin karşıladığı her satıra onay işareti konur.",
+        "Kamp alanına bir soğutucu koyarsan yazın Gündüz “Karpuz kes” etkinliğini yapabilirsin. Burada Yumuşak soğutucu çanta da yeter ve “Çubuk yeşilken dokun.” ipucuna göre dokunursun. Vantilatör ve sinek kovucuyu koyarsan Akşam “Vantilatörü ve sinek kovucuyu hazırla” açılır ve “Başlamak için dokun.” ile başlar. Gezi bitince “Gezi sonuçları” ekranındaki “Kontrol listesi” satırı, yüklediğin malzemenin karşıladığı satırları sayar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  },
+  "date": "2026-12-27",
+  "time": "17:39"
+}
