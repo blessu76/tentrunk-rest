@@ -1,0 +1,140 @@
+{
+  "image": "journal-packing.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "트렁크는 네 가지, 경차부터 캠핑 밴까지",
+      "summary": "차가 바뀌면 트렁크 격자도 바뀝니다. 네 대의 차와 고르는 자리를 정리했습니다.",
+      "alt": "트렁크 캠핑 내부 빌드에서 캠핑 장비가 4×4 트렁크 격자를 모두 채운 화면",
+      "body": [
+        "「장비점」에는 경차 4×4, 해치백 5×4, SUV 6×4, 캠핑 밴 7×5 네 대의 차가 올라 있습니다. 칸 수로는 16칸, 20칸, 24칸, 35칸입니다. 경차는 처음부터 갖고 있고, 나머지는 코인으로 사며 코인이 모자라면 구매 버튼이 눌리지 않습니다. 산 차는 「장비 구성」의 「차량」 목록에 들어가고, 메인 화면의 버튼에는 「장비 구성 · 경차」처럼 지금 고른 차 이름이 붙습니다. 「장비 구성」에서는 고른 장비가 트렁크 몇 칸을 차지하는지도 함께 보입니다.",
+        "「짐싸기」 화면에서는 트렁크가 차 색으로 물들고, 「SUV · 6×4」처럼 차 이름과 크기가 붙습니다. 장비를 놓고 남는 칸은 한 칸짜리 더플백과 물통으로 메우니, 트렁크가 클수록 그 수도 늘어납니다. 고른 차는 「짐 싸러 가기」를 누를 때 저장됩니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "en": {
+      "title": "Four trunks, from the Compact to the Camper van",
+      "summary": "Change the car and the trunk grid changes too. Here are the four cars and where you pick one.",
+      "alt": "Camping gear filling a 4×4 trunk grid in an internal build of Tentrunk",
+      "body": [
+        "The “Gear shop” lists four cars: the Compact at 4×4, the Hatchback at 5×4, the SUV at 6×4 and the Camper van at 7×5. That is 16, 20, 24 and 35 cells. You own the Compact from the start; the others are bought with coins, and the buy button stays disabled when you are short. A car you buy joins the “Vehicle” list in “Loadout”, and the button on the main screen carries the name of the car you picked, as in “Loadout · Compact”. “Loadout” also shows how many trunk cells your chosen gear takes up.",
+        "On the “Pack the trunk” screen, the trunk is tinted in the car’s color and labeled with its name and size, as in “SUV · 6×4”. The cells left after your gear are filled with one-cell pieces, a Duffel bag or a Water jug, so a bigger trunk means more of them. Your chosen car is saved when you tap “Start packing”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "トランクは4種類、軽自動車からキャンピングカーまで",
+      "summary": "車が変わるとトランクの格子も変わります。4台の車と選ぶ場所をまとめました。",
+      "alt": "『トランクキャンプ』の社内ビルドで、荷室の4×4マスを埋めたキャンプ道具",
+      "body": [
+        "「道具屋」には軽自動車 4×4、ハッチバック 5×4、SUV 6×4、キャンピングカー 7×5 の4台が並んでいます。マス数でいえば16、20、24、35マスです。軽自動車は最初から持っていて、ほかはコインで買います。コインが足りないと購入ボタンは押せません。買った車は「持ち物」の「車」の一覧に入り、メイン画面のボタンには「持ち物 · 軽自動車」のように今選んでいる車の名前が付きます。「持ち物」では、選んだ道具がトランクの何マスを使うかも表示されます。",
+        "「荷づくり」画面ではトランクが車の色に染まり、「SUV · 6×4」のように車の名前と大きさが付きます。道具を置いて残ったマスは1マスのダッフルバッグとウォータータンクで埋まるので、トランクが大きいほどその数も増えます。選んだ車は「荷づくり開始」を押したときに保存されます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "後車廂有四種，從小型車到露營車",
+      "summary": "換了車，後車廂格子也跟著變。這篇整理四台車和挑選的地方。",
+      "alt": "《Tentrunk》內部版本中，露營裝備填滿後車廂的 4×4 格子",
+      "body": [
+        "「裝備商店」裡有小型車 4×4、掀背車 5×4、休旅車 6×4、露營車 7×5 四台車，換算格數是 16、20、24、35 格。小型車一開始就有，其他用金幣購買，金幣不夠時購買按鈕無法點選。買下的車會加進「裝備配置」的「車輛」清單，主畫面的按鈕會像「裝備配置 · 小型車」一樣標上目前選的車名。「裝備配置」裡也會顯示選好的裝備佔後車廂幾格。",
+        "在「整理行李廂」畫面，後車廂會染上車子的顏色，並標上像「休旅車 · 6×4」這樣的車名和尺寸。擺好裝備後剩下的格子會用一格大小的旅行袋和水桶填滿，所以後車廂越大，數量也越多。選好的車會在按下「開始整理行李」時儲存。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "Cuatro maleteros, del Compacto al Camper",
+      "summary": "Si cambia el coche, cambia la cuadrícula del maletero. Aquí van los cuatro coches y dónde se elige.",
+      "alt": "Equipo de acampada que llena la cuadrícula de 4×4 del maletero en una versión interna de Tentrunk",
+      "body": [
+        "La “Tienda de equipo” ofrece cuatro coches: el Compacto de 4×4, el Coche de cinco puertas de 5×4, el SUV de 6×4 y el Camper de 7×5. Son 16, 20, 24 y 35 casillas. El Compacto lo tienes desde el principio; los demás se compran con monedas, y si no te alcanzan, el botón de compra queda desactivado. El coche que compras se suma a la lista “Vehículo” de “Equipo”, y el botón de la pantalla principal lleva el nombre del coche elegido, como “Equipo · Compacto”. En “Equipo” también ves cuántas casillas del maletero ocupa el equipo que elegiste.",
+        "En la pantalla “Preparar el maletero”, el maletero se tiñe del color del coche y lleva su nombre y tamaño, como “SUV · 6×4”. Las casillas que sobran tras colocar el equipo se llenan con piezas de una casilla, Bolsa de viaje y Bidón de agua, así que cuanto más grande es el maletero, más piezas hay. El coche elegido se guarda al tocar “Preparar el equipaje”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "Quatro porta-malas, do Compacto à Van de camping",
+      "summary": "Trocou de carro, mudou a grade do porta-malas. Veja os quatro carros e onde escolher.",
+      "alt": "Equipamentos de camping ocupando toda a grade 4×4 do porta-malas em uma versão interna de Tentrunk",
+      "body": [
+        "A “Loja de equipamentos” tem quatro carros: o Compacto de 4×4, o Hatch de 5×4, o SUV de 6×4 e a Van de camping de 7×5. São 16, 20, 24 e 35 espaços. O Compacto já é seu desde o início; os outros são comprados com moedas, e o botão de compra fica desativado quando faltam moedas. O carro comprado entra na lista “Veículo” de “Equipamento”, e o botão da tela principal mostra o nome do carro escolhido, como em “Equipamento · Compacto”. Em “Equipamento” também aparece quantos espaços do porta-malas o equipamento escolhido ocupa.",
+        "Na tela “Arrumar o porta-malas”, o porta-malas ganha a cor do carro e mostra o nome e o tamanho dele, como em “SUV · 6×4”. Os espaços que sobram depois do equipamento são preenchidos com peças de um espaço, Bolsa de viagem e Galão de água, então quanto maior o porta-malas, mais peças aparecem. O carro escolhido é salvo quando você toca em “Começar a arrumar”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "Quatre coffres, de la Citadine au Van aménagé",
+      "summary": "Changez de voiture, la grille du coffre change aussi. Voici les quatre voitures et où les choisir.",
+      "alt": "Matériel de camping qui remplit la grille de 4×4 du coffre dans une version interne de Tentrunk",
+      "body": [
+        "Le « Magasin de matériel » propose quatre voitures, avec un coffre de 4×4 pour la Citadine, de 5×4 pour la Compacte à hayon, de 6×4 pour le SUV et de 7×5 pour le Van aménagé. Cela fait 16, 20, 24 et 35 cases. La Citadine est à vous dès le départ ; les autres s’achètent avec des pièces, et le bouton d’achat reste désactivé s’il vous en manque. La voiture achetée rejoint la liste « Véhicule » de « Matériel », et le bouton de l’écran principal porte le nom de la voiture choisie, comme « Matériel · Citadine ». « Matériel » indique aussi combien de cases du coffre occupe le matériel choisi.",
+        "Sur l’écran « Remplir le coffre », le coffre prend la couleur de la voiture et affiche son nom et sa taille, comme « SUV · 6×4 ». Les cases restantes après le matériel sont comblées par des éléments d’une case, Sac de voyage et Bidon d’eau ; plus le coffre est grand, plus il y en a. La voiture choisie est enregistrée quand vous touchez « Préparer le coffre »."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Vier Kofferräume, vom Kleinwagen bis zum Campingbus",
+      "summary": "Mit dem Auto ändert sich auch das Kofferraumraster. Hier sind die vier Autos und wo du sie wählst.",
+      "alt": "Campingausrüstung füllt das 4×4-Raster des Kofferraums in einem internen Build von Tentrunk",
+      "body": [
+        "Im „Ausrüstungsladen“ stehen vier Autos: der Kleinwagen mit einem 4×4-Raster, das Schrägheck mit 5×4, der SUV mit 6×4 und der Campingbus mit 7×5. Das sind 16, 20, 24 und 35 Fächer. Den Kleinwagen hast du von Anfang an; die anderen kaufst du mit Münzen, und fehlen dir Münzen, lässt sich der Kaufknopf nicht drücken. Ein gekauftes Auto kommt in die Liste „Fahrzeug“ unter „Ausrüstung“, und der Knopf auf dem Hauptbildschirm trägt den Namen des gewählten Autos, etwa „Ausrüstung · Kleinwagen“. Unter „Ausrüstung“ siehst du außerdem, wie viele Fächer im Kofferraum deine gewählte Ausrüstung belegt.",
+        "Auf dem Bildschirm „Kofferraum packen“ färbt sich der Kofferraum in der Farbe des Autos und trägt Name und Größe, etwa „SUV · 6×4“. Die Fächer, die nach der Ausrüstung frei bleiben, werden mit Teilen aufgefüllt, die je ein Fach belegen: Reisetasche und Wasserkanister. Je größer der Kofferraum, desto mehr davon. Das gewählte Auto wird gespeichert, wenn du auf „Packen beginnen“ tippst."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Empat bagasi, dari Mobil kecil sampai Van kemah",
+      "summary": "Ganti mobil, kisi bagasinya ikut berubah. Ini empat mobilnya dan tempat memilihnya.",
+      "alt": "Perlengkapan kemah memenuhi petak bagasi 4×4 di versi uji internal Tentrunk",
+      "body": [
+        "“Toko perlengkapan” memajang empat mobil: Mobil kecil 4×4, Hatchback 5×4, SUV 6×4, dan Van kemah 7×5. Itu berarti 16, 20, 24, dan 35 petak. Mobil kecil sudah kamu miliki sejak awal; sisanya dibeli dengan koin, dan tombol beli tidak bisa ditekan bila koinmu kurang. Mobil yang dibeli masuk ke daftar “Kendaraan” di “Perlengkapan”, dan tombol di layar utama memuat nama mobil yang sedang dipilih, seperti “Perlengkapan · Mobil kecil”. Di “Perlengkapan” juga terlihat berapa petak bagasi yang dipakai perlengkapan pilihanmu.",
+        "Di layar “Isi bagasi”, bagasi diwarnai sesuai warna mobil dan diberi nama serta ukurannya, seperti “SUV · 6×4”. Petak yang tersisa setelah perlengkapan diisi dengan barang satu petak, Tas jinjing dan Jeriken air, jadi makin besar bagasinya, makin banyak jumlahnya. Mobil pilihanmu disimpan saat kamu mengetuk “Mulai mengepak”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "ท้ายรถมีสี่แบบ ตั้งแต่รถเล็กถึงรถบ้าน",
+      "summary": "เปลี่ยนรถ ตารางท้ายรถก็เปลี่ยนตาม นี่คือรถสี่คันและที่ที่ใช้เลือก",
+      "alt": "อุปกรณ์ตั้งแคมป์เต็มช่องท้ายรถขนาด 4×4 ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "“ร้านอุปกรณ์” มีรถสี่คัน ได้แก่ รถเล็ก 4×4 แฮตช์แบ็ก 5×4 SUV 6×4 และรถบ้าน 7×5 คิดเป็น 16, 20, 24 และ 35 ช่อง รถเล็กมีอยู่แล้วตั้งแต่แรก ส่วนคันอื่นซื้อด้วยเหรียญ และถ้าเหรียญไม่พอ ปุ่มซื้อจะกดไม่ได้ รถที่ซื้อแล้วจะเข้าไปอยู่ในรายการ “รถ” ของ “อุปกรณ์” และปุ่มบนหน้าหลักจะมีชื่อรถที่เลือกอยู่ เช่น “อุปกรณ์ · รถเล็ก” ในหน้า “อุปกรณ์” ยังบอกด้วยว่าอุปกรณ์ที่เลือกใช้ช่องท้ายรถกี่ช่อง",
+        "ในหน้า “จัดของท้ายรถ” ท้ายรถจะเป็นสีเดียวกับรถ และมีชื่อกับขนาดกำกับ เช่น “SUV · 6×4” ช่องที่เหลือหลังวางอุปกรณ์จะเติมด้วยของขนาดหนึ่งช่อง คือกระเป๋าดัฟเฟิลและถังน้ำ ท้ายรถยิ่งใหญ่ จำนวนก็ยิ่งมาก รถที่เลือกจะถูกบันทึกเมื่อกด “เริ่มจัดของ”"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Bốn cốp xe, từ Xe nhỏ đến Xe cắm trại",
+      "summary": "Đổi xe thì lưới cốp cũng đổi theo. Đây là bốn chiếc xe và nơi để chọn.",
+      "alt": "Đồ cắm trại lấp kín lưới 4×4 trong cốp xe ở bản thử nghiệm nội bộ của Tentrunk",
+      "body": [
+        "“Cửa hàng thiết bị” có bốn chiếc xe: Xe nhỏ 4×4, Hatchback 5×4, SUV 6×4 và Xe cắm trại 7×5, tức là 16, 20, 24 và 35 ô. Xe nhỏ có sẵn từ đầu; các xe còn lại mua bằng xu, và khi thiếu xu thì nút mua không bấm được. Xe đã mua sẽ vào danh sách “Xe” trong “Đồ mang theo”, và nút ở màn hình chính ghi tên xe đang chọn, như “Đồ mang theo · Xe nhỏ”. Trong “Đồ mang theo” còn hiện số ô cốp mà đồ đã chọn chiếm.",
+        "Ở màn hình “Xếp đồ vào cốp”, cốp xe được tô theo màu xe và ghi tên cùng kích thước, như “SUV · 6×4”. Những ô còn trống sau khi đặt đồ được lấp bằng các món một ô, Túi du lịch và Can nước, nên cốp càng lớn thì càng nhiều. Xe đã chọn được lưu khi bạn chạm “Bắt đầu xếp đồ”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Dört bagaj: Küçük arabadan Kamp karavanına",
+      "summary": "Araba değişince bagaj ızgarası da değişir. Dört arabayı ve nerede seçildiklerini anlattık.",
+      "alt": "Tentrunk’ın bir dahili sürümünde 4×4 bagaj ızgarasını dolduran kamp eşyaları",
+      "body": [
+        "“Ekipman mağazası”nda dört araba var: 4×4 Küçük araba, 5×4 Hatchback, 6×4 SUV ve 7×5 Kamp karavanı. Bu da 16, 20, 24 ve 35 göz demek. Küçük araba baştan sende; diğerleri jetonla alınır ve jetonun yetmezse satın alma düğmesine basılamaz. Aldığın araba “Malzemeler” içindeki “Araç” listesine girer, ana ekrandaki düğmede de seçtiğin arabanın adı yazar, örneğin “Malzemeler · Küçük araba”. “Malzemeler” ekranında seçtiğin malzemenin bagajda kaç göz kapladığı da görünür.",
+        "“Bagajı yerleştir” ekranında bagaj arabanın rengine boyanır ve adı ile boyutu yazar, örneğin “SUV · 6×4”. Malzemeden sonra boş kalan gözler, tek göz kaplayan parçalarla, Seyahat çantası ve Su bidonu ile doldurulur; bagaj büyüdükçe bunların sayısı da artar. Seçtiğin araba “Yerleştirmeye başla” düğmesine dokunduğunda kaydedilir."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  },
+  "date": "2026-12-28",
+  "time": "14:09"
+}
