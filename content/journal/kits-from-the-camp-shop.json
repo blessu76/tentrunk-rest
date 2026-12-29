@@ -1,0 +1,140 @@
+{
+  "image": "camp-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "매점 키트로 여는 할 거리",
+      "summary": "캠핑장 매점에서는 장작과 키트를 팝니다. 키트가 여는 할 거리와 줄마다 붙는 안내를 정리했습니다.",
+      "alt": "단풍 든 숲 캠핑장의 저녁, 흰 벨텐트 옆 화로에 불이 피어 있고 두 사람이 앉아 있는 캠핑장 화면 시안",
+      "body": [
+        "「매점」에는 장작 묶음과 키트 12가지가 있습니다. 키트 하나는 할 거리 하나를 엽니다. 체스판은 「도토리와 한 수」를, 접이식 연은 「바람 고리 통과」를 여는 식입니다. 키트는 코인으로 사고, 산 뒤에는 「보유 중」으로 바뀝니다. 코인이 모자라면 구매 버튼이 눌리지 않고 「코인이 부족해요」가 뜹니다. 장작이 하나도 없을 때 장작을 더하려고 하면 매점이 바로 열립니다.",
+        "키트 줄마다 할 거리 이름과 조건 한 줄이 붙습니다. 체스판은 「언제든지」, 접이식 연은 「낮 · 도심 · 맑음」입니다. 키트가 있고 조건이 맞으면 「지금 하기」 버튼이 나오고, 아니면 「이번 여행에서 완료」, 「구매하면 지금 가능」, 「아직 조건이 맞지 않아요」 가운데 하나가 보입니다. 「할 거리」 목록에도 같은 안내가 붙고, 키트가 없고 조건도 맞지 않으면 「키트 필요」가, 바로 할 수 있으면 「지금 가능」이 보입니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "en": {
+      "title": "Activities opened by camp shop kits",
+      "summary": "The camp shop sells firewood and kits. Here is what each kit opens and the notes on every row.",
+      "alt": "Campsite screen concept: an autumn forest campsite in the evening, with a fire lit beside a bell tent",
+      "body": [
+        "The “Camp shop” has the Firewood bundle and 12 kits. Each kit opens one activity: the Chess set opens “A move with Dotori”, and the Folding kite opens “Fly through wind rings”. Kits are bought with coins and switch to “Owned” once bought. When you are short on coins, the buy button stays disabled and “Not enough coins” appears. If you try to add firewood when you have none, the camp shop opens right away.",
+        "Every kit row shows the activity name and a line of conditions: the Chess set says “Any time”, the Folding kite says “Day · City · Clear”. When you own the kit and the conditions are met, a “Play now” button appears; otherwise you see one of “Completed this trip”, “Ready after purchase” or “Conditions not met yet”. The “Activities” list carries the same notes, with “Requires the kit” when you lack the kit and the conditions are not met, and “Ready now” when you can play right away."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "売店のキットで開くアクティビティ",
+      "summary": "キャンプ場の売店では薪とキットを売っています。キットが開くアクティビティと、行ごとに付く案内をまとめました。",
+      "alt": "紅葉した森のキャンプ場の夕方、白いベルテントのそばの焚き火台に火がともり、二人が座っているキャンプ場の画面案",
+      "body": [
+        "「売店」には薪セットとキット12種類があります。キット一つでアクティビティが一つ開きます。チェスセットなら「ドトリと一手」、折りたたみ凧なら「風の輪くぐり」といった具合です。キットはコインで買い、買うと「所持済み」に変わります。コインが足りないと購入ボタンは押せず、「コインが足りません」と表示されます。薪が一つもないときに薪を足そうとすると、すぐに売店が開きます。",
+        "キットの行には、アクティビティ名と条件が一行ずつ付きます。チェスセットは「いつでも」、折りたたみ凧は「昼 · 街 · 晴れ」です。キットがあって条件がそろうと「今すぐ遊ぶ」ボタンが出て、そうでなければ「今回の旅で完了」「購入後すぐに遊べます」「まだ条件がそろっていません」のどれかが表示されます。「アクティビティ」の一覧にも同じ案内が付き、キットがなく条件もそろわなければ「キットが必要です」、すぐ遊べるなら「今すぐ遊べます」と出ます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "用營地商店套件開啟的活動",
+      "summary": "營地商店賣木柴和套件。這篇整理套件能開啟的活動，以及每一列會出現的提示。",
+      "alt": "楓紅森林營地的傍晚，白色鐘形帳旁的焚火台燃著火，兩個人坐在一旁的營地畫面設計稿",
+      "body": [
+        "「營地商店」有木柴包和 12 種套件。一個套件開啟一項活動，例如西洋棋開啟「和多托里下一手」，摺疊風箏開啟「穿越風圈」。套件用金幣購買，買下後會變成「已擁有」。金幣不夠時購買按鈕無法點選，並顯示「金幣不足」。一根木柴都沒有時想添柴，營地商店會直接打開。",
+        "每一列套件都會標出活動名稱和一行條件：西洋棋是「隨時」，摺疊風箏是「白天 · 市區 · 晴天」。有套件且條件符合時會出現「現在開始」按鈕，否則會顯示「這次露營已完成」、「購買後立即可玩」、「條件尚未滿足」其中之一。「營地活動」清單也有同樣的提示，沒有套件、條件也不符時顯示「需要套件」，可以馬上玩時顯示「現在可玩」。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "Actividades que abren los kits de la tienda del camping",
+      "summary": "La tienda del camping vende leña y kits. Aquí va qué abre cada kit y los avisos de cada fila.",
+      "alt": "Boceto de pantalla del campamento: un bosque otoñal al atardecer, con fuego encendido junto a una tienda campana",
+      "body": [
+        "La “Tienda del camping” tiene el Lote de leña y 12 kits. Cada kit abre una actividad: el Juego de ajedrez abre “Una jugada con Dotori” y la Cometa plegable abre “Cometa entre aros”. Los kits se compran con monedas y, tras comprarlos, pasan a “En propiedad”. Si te faltan monedas, el botón de compra queda desactivado y aparece “No tienes suficientes monedas”. Si intentas añadir leña cuando no te queda ninguna, la tienda del camping se abre al momento.",
+        "Cada fila de kit muestra el nombre de la actividad y una línea de condiciones: el Juego de ajedrez dice “A cualquier hora” y la Cometa plegable, “Día · Ciudad · Despejado”. Si tienes el kit y se cumplen las condiciones, aparece el botón “Jugar ahora”; si no, ves “Completado en este viaje”, “Disponible tras la compra” o “Aún no se cumplen las condiciones”. La lista “Actividades” lleva los mismos avisos, con “Requiere el kit” si no tienes el kit ni se cumplen las condiciones, y “Disponible ahora” si puedes jugar ya."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "Atividades abertas pelos kits da loja do camping",
+      "summary": "A loja do camping vende lenha e kits. Veja o que cada kit abre e os avisos de cada linha.",
+      "alt": "Esboço da tela do acampamento: uma floresta de outono ao entardecer, com fogo aceso ao lado de uma barraca sino",
+      "body": [
+        "A “Loja do camping” tem o Pacote de lenha e 12 kits. Cada kit abre uma atividade: o Jogo de xadrez abre “Uma jogada com Dotori”, e a Pipa dobrável abre “Pipa entre argolas”. Os kits são comprados com moedas e, depois da compra, passam a “Adquirido”. Quando faltam moedas, o botão de compra fica desativado e aparece “Moedas insuficientes”. Se você tentar pôr lenha quando não tem nenhuma, a loja do camping abre na hora.",
+        "Cada linha de kit mostra o nome da atividade e uma linha de condições: o Jogo de xadrez diz “A qualquer hora”, e a Pipa dobrável, “Dia · Cidade · Céu limpo”. Com o kit em mãos e as condições cumpridas, aparece o botão “Jogar agora”; caso contrário, aparece “Concluído nesta viagem”, “Disponível após a compra” ou “As condições ainda não foram atendidas”. A lista “Atividades” traz os mesmos avisos, com “Requer o kit” quando falta o kit e as condições não são cumpridas, e “Disponível agora” quando dá para jogar na hora."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "Les activités qu’ouvrent les kits de la boutique du camping",
+      "summary": "La boutique du camping vend du bois et des kits. Voici ce qu’ouvre chaque kit et les mentions de chaque ligne.",
+      "alt": "Maquette de l’écran du camping : une forêt d’automne en soirée, avec un feu allumé près d’une tente cloche",
+      "body": [
+        "La « Boutique du camping » propose le Lot de bûches et 12 kits. Chaque kit ouvre une activité : le Jeu d’échecs ouvre « Un coup avec Dotori », le Cerf-volant pliant ouvre « Vol entre les anneaux ». Les kits s’achètent avec des pièces et passent à « Possédé » une fois achetés. S’il vous manque des pièces, le bouton d’achat reste désactivé et « Pas assez de pièces » s’affiche. Si vous essayez d’ajouter du bois alors qu’il ne vous en reste plus, la boutique du camping s’ouvre aussitôt.",
+        "Chaque ligne de kit affiche le nom de l’activité et une ligne de conditions : « À toute heure » pour le Jeu d’échecs, « Journée · Ville · Dégagé » pour le Cerf-volant pliant. Si vous avez le kit et que les conditions sont remplies, un bouton « Jouer maintenant » apparaît ; sinon, vous voyez « Terminé pour ce séjour », « Disponible après achat » ou « Conditions encore non remplies ». La liste « Activités » porte les mêmes mentions, avec « Kit requis » si vous n’avez pas le kit et que les conditions ne sont pas remplies, et « Disponible maintenant » si vous pouvez jouer tout de suite."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Aktivitäten, die Sets aus dem Campingplatzladen öffnen",
+      "summary": "Der Campingplatzladen verkauft Brennholz und Sets. Hier steht, was jedes Set öffnet und welche Hinweise jede Zeile trägt.",
+      "alt": "Entwurf des Campingplatz-Bildschirms: ein herbstlicher Wald am Abend, mit brennendem Feuer neben einem Glockenzelt",
+      "body": [
+        "Im „Campingplatzladen“ gibt es das Brennholzbündel und 12 Sets. Jedes Set öffnet eine Aktivität: Das Schachset öffnet „Ein Zug mit Dotori“, das Set Faltbarer Drachen öffnet „Drachen durch Windringe“. Sets kaufst du mit Münzen, danach steht dort „Im Besitz“. Fehlen dir Münzen, lässt sich der Kaufknopf nicht drücken, und „Nicht genug Münzen“ erscheint. Willst du Holz nachlegen, obwohl du keines mehr hast, öffnet sich sofort der Campingplatzladen.",
+        "Jede Set-Zeile zeigt den Namen der Aktivität und eine Zeile Bedingungen: beim Schachset „Jederzeit“, beim Set Faltbarer Drachen „Tag · Stadt · Klar“. Hast du das Set und sind die Bedingungen erfüllt, erscheint der Knopf „Jetzt spielen“; sonst steht dort „Auf dieser Reise erledigt“, „Nach dem Kauf verfügbar“ oder „Bedingungen fehlen noch“. Die Liste „Aktivitäten“ trägt dieselben Hinweise, dazu „Set erforderlich“, wenn dir das Set fehlt und die Bedingungen nicht erfüllt sind, und „Jetzt verfügbar“, wenn du sofort spielen kannst."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Aktivitas yang dibuka kit dari toko perkemahan",
+      "summary": "Toko di perkemahan menjual kayu bakar dan kit. Ini yang dibuka setiap kit dan keterangan di tiap baris.",
+      "alt": "Rancangan layar perkemahan: hutan musim gugur saat petang, dengan api menyala di samping tenda lonceng",
+      "body": [
+        "“Toko di perkemahan” menjual Paket kayu bakar dan 12 kit. Setiap kit membuka satu aktivitas: Set catur membuka “Satu langkah bersama Dotori”, dan Layang-layang lipat membuka “Terbang lewat lingkaran angin”. Kit dibeli dengan koin dan berubah menjadi “Dimiliki” setelah dibeli. Bila koinmu kurang, tombol beli tidak bisa ditekan dan muncul “Koin tidak cukup”. Jika kamu mencoba menambah kayu bakar saat tidak punya sama sekali, toko di perkemahan langsung terbuka.",
+        "Setiap baris kit menampilkan nama aktivitas dan satu baris syarat: Set catur bertuliskan “Kapan saja”, Layang-layang lipat bertuliskan “Siang · Kota · Cerah”. Bila kamu punya kitnya dan syaratnya terpenuhi, muncul tombol “Main sekarang”; jika tidak, tampil salah satu dari “Selesai di perjalanan ini”, “Bisa dimainkan setelah dibeli”, atau “Syarat belum terpenuhi”. Daftar “Aktivitas” memuat keterangan yang sama, dengan “Perlu perlengkapan” bila kit belum ada dan syarat belum terpenuhi, serta “Siap sekarang” bila bisa langsung dimainkan."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "กิจกรรมที่เปิดด้วยชุดอุปกรณ์จากร้านในแคมป์",
+      "summary": "ร้านในแคมป์ขายฟืนและชุดอุปกรณ์ นี่คือกิจกรรมที่แต่ละชุดเปิด และข้อความที่ขึ้นในแต่ละแถว",
+      "alt": "ภาพร่างหน้าลานแคมป์: ป่าใบไม้เปลี่ยนสีตอนเย็น มีไฟลุกในเตาไฟข้างเต็นท์ทรงกระดิ่งสีขาว และมีสองคนนั่งอยู่",
+      "body": [
+        "“ร้านในแคมป์” มีชุดฟืนและชุดอุปกรณ์ 12 แบบ ชุดหนึ่งเปิดกิจกรรมหนึ่งอย่าง เช่น ชุดหมากรุกเปิด “เดินหมากกับโดโทรี” และว่าวพับได้เปิด “บินผ่านวงลม” ชุดอุปกรณ์ซื้อด้วยเหรียญ และเมื่อซื้อแล้วจะเปลี่ยนเป็น “มีแล้ว” ถ้าเหรียญไม่พอ ปุ่มซื้อจะกดไม่ได้และขึ้นว่า “เหรียญไม่พอ” ถ้าพยายามเติมฟืนตอนที่ไม่มีฟืนเหลือเลย ร้านในแคมป์จะเปิดขึ้นทันที",
+        "แต่ละแถวของชุดอุปกรณ์มีชื่อกิจกรรมและเงื่อนไขหนึ่งบรรทัด ชุดหมากรุกคือ “ได้ทุกเวลา” ส่วนว่าวพับได้คือ “กลางวัน · เมือง · ฟ้าใส” ถ้ามีชุดอุปกรณ์และเงื่อนไขครบ จะมีปุ่ม “เล่นเลย” ไม่อย่างนั้นจะเห็น “ทำสำเร็จในทริปนี้แล้ว” “เล่นได้ทันทีหลังซื้อ” หรือ “เงื่อนไขยังไม่ครบ” อย่างใดอย่างหนึ่ง รายการ “กิจกรรม” ก็มีข้อความเดียวกัน โดยขึ้น “ต้องมีชุดอุปกรณ์” เมื่อยังไม่มีชุดอุปกรณ์และเงื่อนไขไม่ครบ และขึ้น “เล่นได้ตอนนี้” เมื่อเล่นได้ทันที"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Hoạt động mở bằng bộ dụng cụ ở quầy trong trại",
+      "summary": "Quầy bán đồ trong trại bán củi và bộ dụng cụ. Đây là hoạt động mỗi bộ mở ra và lời nhắc trên từng dòng.",
+      "alt": "Bản phác thảo màn hình khu cắm trại: rừng thu lúc chiều tối, lửa cháy trong bếp lửa cạnh chiếc lều chuông màu trắng, có hai người ngồi bên cạnh",
+      "body": [
+        "“Quầy bán đồ trong trại” có Bó củi và 12 bộ dụng cụ. Mỗi bộ mở một hoạt động: Bộ cờ vua mở “Một nước cờ với Dotori”, Diều gấp mở “Thả diều qua vòng gió”. Bộ dụng cụ mua bằng xu và sau khi mua sẽ chuyển thành “Đã sở hữu”. Khi thiếu xu, nút mua không bấm được và hiện “Không đủ xu”. Nếu bạn định thêm củi khi không còn khúc nào, quầy bán đồ trong trại sẽ mở ngay.",
+        "Mỗi dòng bộ dụng cụ ghi tên hoạt động và một dòng điều kiện: Bộ cờ vua là “Bất cứ lúc nào”, Diều gấp là “Ban ngày · Thành phố · Trời quang”. Nếu đã có bộ dụng cụ và đủ điều kiện, nút “Chơi ngay” sẽ hiện ra; nếu không, bạn sẽ thấy một trong “Đã hoàn thành trong chuyến này”, “Có thể chơi ngay sau khi mua” hoặc “Chưa đủ điều kiện”. Danh sách “Hoạt động” cũng có cùng lời nhắc, với “Cần có bộ dụng cụ” khi chưa có bộ dụng cụ và chưa đủ điều kiện, và “Có thể chơi ngay” khi chơi được liền."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Kamp dükkânı setlerinin açtığı etkinlikler",
+      "summary": "Kamp dükkânı odun ve set satar. Her setin neyi açtığını ve her satırdaki notları anlattık.",
+      "alt": "Kamp alanı ekran taslağı: akşamüstü sonbahar ormanı, beyaz çan çadırın yanında yanan bir ateş",
+      "body": [
+        "“Kamp dükkânı”nda Odun demeti ve 12 set var. Her set bir etkinlik açar: Satranç seti “Dotori ile bir hamle”yi, Katlanır uçurtma “Rüzgâr halkalarından uç”u açar. Setler jetonla alınır ve alındıktan sonra “Sende var” olarak görünür. Jetonun yetmezse satın alma düğmesine basılamaz ve “Yeterli jeton yok” yazısı çıkar. Hiç odunun yokken odun eklemeye çalışırsan Kamp dükkânı hemen açılır.",
+        "Her set satırında etkinliğin adı ve bir satır koşul yazar: Satranç seti için “Her zaman”, Katlanır uçurtma için “Gündüz · Şehir · Açık”. Set sende varsa ve koşullar uygunsa “Şimdi oyna” düğmesi çıkar; değilse “Bu gezide tamamlandı”, “Alınca hemen oynanabilir” ya da “Koşullar henüz karşılanmadı” yazılarından biri görünür. “Etkinlikler” listesinde de aynı notlar yer alır; set yoksa ve koşullar da uygun değilse “Set gerekli”, hemen oynanabiliyorsa “Şimdi hazır” yazar."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  },
+  "date": "2026-12-29",
+  "time": "12:54"
+}
