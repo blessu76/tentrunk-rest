@@ -1,0 +1,140 @@
+{
+  "image": "packing-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "여행 정산에는 무엇이 들어가나",
+      "summary": "아침이 오면 여행을 정산합니다. 정산 화면에 오르는 줄을 하나씩 짚었습니다.",
+      "alt": "트렁크 격자에 캠핑 장비를 배치하는 짐 싸기 시안",
+      "body": [
+        "캠핑장이 아침이 되면 버튼이 「여행 정산」으로 바뀝니다. 누르면 「여행 정산」 화면에 사진 한 장과 받은 코인 합계가 먼저 나오고, 여행을 마치면 늘 받는 몫 아래로 「감성」, 「한 일」, 「체크리스트」, 「짐싸기」, 「날씨」 줄이 이어지며 줄마다 더해진 값이 + 로 붙습니다. 「감성」은 캠핑장에 놓은 장비의 감성에서, 「한 일」은 해낸 할 거리에서 나오는데 키트 할 거리는 두 개까지만 셉니다. 「체크리스트」는 실어 간 장비로 채운 항목 수를 따릅니다.",
+        "「짐싸기」 줄에는 트렁크를 「딱 맞아요!」로 채웠을 때만 코인이 붙습니다. 「날씨」 줄은 날씨에 따라 달라집니다. 비나 눈 속에서 보낸 우중 캠핑·설중 캠핑은 어느 정도 더해지고, 태풍에 텐트 버팀이면 가장 크게, 텐트 회수면 그보다 적게 더해지며, 텐트 날아감이나 맑은 날에는 더해지지 않습니다. 정산을 본 뒤에는 「메인으로」나 「장비점」으로 나갑니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "en": {
+      "title": "What goes into the trip results",
+      "summary": "When morning comes, the trip is settled. Here is every row on the results screen.",
+      "alt": "Packing concept with camping gear on a trunk grid",
+      "body": [
+        "Once morning arrives at camp, the button changes to “See results”. Tap it and the “Trip results” screen opens with a photo and the total coins you earned, followed by the share you always get for finishing a trip and then the rows “Camp vibes”, “Activities”, “Checklist”, “Pack the trunk” and “Weather”, each marked with a + and the amount it added. “Camp vibes” comes from the vibe of the gear placed at camp, and “Activities” from the activities you completed, though kit activities count only up to two. “Checklist” follows how many lines your packed gear filled.",
+        "The “Pack the trunk” row adds coins only when the trunk was filled to “Perfect fit!”. The “Weather” row depends on the weather. A Rainy camp or Snowy camp spent in rain or snow adds a moderate amount; in a typhoon, Tent held adds the most and Tent recovered adds less, while Tent blown away or a clear day adds nothing. After the results, you leave through “Home” or the “Gear shop”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "ja": {
+      "title": "旅の結果には何が入るのか",
+      "summary": "朝が来たら旅を締めくくります。結果画面に並ぶ行を一つずつ見ていきます。",
+      "alt": "トランクのマスにキャンプ道具を並べた荷造りの画面案",
+      "body": [
+        "キャンプ場が朝になると、ボタンが「結果を見る」に変わります。押すと「旅の結果」画面に写真一枚と受け取ったコインの合計が先に出て、旅を終えるといつももらえる分の下に「雰囲気」「アクティビティ」「持ち物リスト」「荷づくり」「天気」の行が続き、行ごとに足された値が+付きで表示されます。「雰囲気」はキャンプ場に置いた道具の雰囲気から、「アクティビティ」はやり遂げたアクティビティから決まり、キットのアクティビティは二つまでしか数えません。「持ち物リスト」は積んでいった道具で埋めた項目の数で決まります。",
+        "「荷づくり」の行にコインが足されるのは、トランクを「ぴったり！」で埋めたときだけです。「天気」の行は天気によって変わります。雨や雪の中で過ごした雨のキャンプ・雪のキャンプはそれなりに足され、台風のときテントは無事なら最も大きく、テントを回収ならそれより少なく足されます。テントが飛ばされたときや晴れの日には足されません。結果を見たあとは「ホーム」か「道具屋」へ進みます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "zh-Hant": {
+      "title": "旅程結算裡有哪些項目",
+      "summary": "早晨一到就結算旅程。這篇逐一說明結算畫面上的每一列。",
+      "alt": "將露營裝備放進後車廂格子的收納畫面設計稿",
+      "body": [
+        "營地到了早晨，按鈕會變成「查看結果」。按下後，「旅程結算」畫面會先出現一張照片和拿到的金幣總數，接著在完成旅程固定會拿到的部分下方，依序列出「露營氣氛」、「已做活動」、「裝備清單」、「整理行李廂」、「天氣」，每一列都以 + 標出加上的數值。「露營氣氛」來自擺在營地的裝備氣氛，「已做活動」來自完成的活動，套件活動最多只算兩項。「裝備清單」則看裝上的裝備補齊了幾項。",
+        "「整理行李廂」這一列只有在行李廂裝到「剛剛好！」時才會加上金幣。「天氣」這一列隨天氣而不同：在雨中或雪中度過的雨中露營、雪地露營會加上一些；遇到颱風時，帳篷撐住了加得最多，找回帳篷了加得比較少；帳篷被吹走了或晴天則不會加。看完結算後，可以前往「首頁」或「裝備商店」。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "es": {
+      "title": "Qué entra en los resultados del viaje",
+      "summary": "Cuando llega la mañana, se cierra el viaje. Aquí repasamos cada fila de la pantalla de resultados.",
+      "alt": "Boceto de la cuadrícula del maletero con equipo de acampada",
+      "body": [
+        "Cuando llega la Mañana al campamento, el botón cambia a “Ver resultados”. Al tocarlo, la pantalla “Resultados del viaje” muestra primero una foto y el total de monedas ganadas; debajo de la parte que siempre recibes por terminar el viaje siguen las filas “Ambiente”, “Actividades”, “Lista de equipo”, “Preparar el maletero” y “Tiempo”, cada una con un + y lo que sumó. “Ambiente” sale del ambiente del equipo colocado en el campamento, y “Actividades”, de las actividades completadas, aunque las actividades de kit cuentan solo hasta dos. “Lista de equipo” depende de cuántas líneas cubrió el equipo cargado.",
+        "La fila “Preparar el maletero” solo suma cuando llenaste el maletero con “¡Encaja perfecto!”. La fila “Tiempo” cambia según el tiempo. Un Camping bajo la lluvia o un Camping en la nieve, pasado entre lluvia o nieve, suma algo; con tifón, La tienda resistió suma lo máximo y Tienda recuperada suma menos, mientras que La tienda salió volando o un día despejado no suman nada. Después de ver los resultados, sales por “Inicio” o por la “Tienda de equipo”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "pt-BR": {
+      "title": "O que entra nos resultados da viagem",
+      "summary": "Quando a manhã chega, a viagem é fechada. Aqui passamos por cada linha da tela de resultados.",
+      "alt": "Esboço da grade do porta-malas com equipamentos de acampamento",
+      "body": [
+        "Quando chega a Manhã no camping, o botão muda para “Ver resultados”. Ao tocar, a tela “Resultados da viagem” mostra primeiro uma foto e o total de moedas recebidas; abaixo da parte que você sempre ganha ao terminar a viagem vêm as linhas “Clima do acampamento”, “Atividades”, “Lista de equipamentos”, “Arrumar o porta-malas” e “Tempo”, cada uma com um + e o valor somado. “Clima do acampamento” vem do clima do equipamento colocado no camping, e “Atividades”, das atividades concluídas, mas atividades de kit contam só até duas. “Lista de equipamentos” segue quantas linhas o equipamento levado cumpriu.",
+        "A linha “Arrumar o porta-malas” só soma quando o porta-malas foi preenchido com “Encaixe perfeito!”. A linha “Tempo” varia com o tempo. Camping na chuva ou Camping na neve, passados sob chuva ou neve, somam um pouco; num tufão, A barraca resistiu soma o máximo e Barraca recuperada soma menos, enquanto O vento levou a barraca ou um dia de céu limpo não somam nada. Depois dos resultados, você sai por “Início” ou pela “Loja de equipamentos”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "fr": {
+      "title": "Ce que comptent les résultats du voyage",
+      "summary": "Au matin, on fait le bilan du voyage. Voici chaque ligne de l’écran des résultats.",
+      "alt": "Maquette de la grille du coffre avec du matériel de camping",
+      "body": [
+        "Quand le Matin arrive au camping, le bouton devient « Voir les résultats ». Touchez-le et l’écran « Résultats du voyage » affiche d’abord une photo et le total des pièces gagnées ; sous la part que l’on reçoit toujours en terminant un voyage viennent les lignes « Ambiance », « Activités », « Liste de matériel », « Remplir le coffre » et « Météo », chacune avec un + et ce qu’elle a ajouté. « Ambiance » vient de l’ambiance du matériel posé au camping, « Activités » des activités accomplies, mais les activités de kit ne comptent que jusqu’à deux. « Liste de matériel » dépend du nombre de lignes remplies par le matériel chargé.",
+        "La ligne « Remplir le coffre » ne rapporte des pièces que si le coffre a été rempli jusqu’à « Ça rentre pile ! ». La ligne « Météo » dépend du temps. Un Camping sous la pluie ou un Camping sous la neige, passé sous la pluie ou la neige, ajoute un peu ; dans un typhon, La tente a tenu ajoute le plus et Tente récupérée ajoute moins, tandis que La tente s’est envolée ou une journée dégagée n’ajoutent rien. Après les résultats, on sort par « Accueil » ou par le « Magasin de matériel »."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "de": {
+      "title": "Was ins Reiseergebnis einfließt",
+      "summary": "Wenn der Morgen kommt, wird die Reise ausgewertet. Hier gehen wir jede Zeile des Ergebnisbildschirms durch.",
+      "alt": "Entwurf des Kofferraumrasters mit Campingausrüstung",
+      "body": [
+        "Sobald am Campingplatz der Morgen anbricht, wird der Knopf zu „Reise auswerten“. Tippst du darauf, zeigt der Bildschirm „Reiseergebnis“ zuerst ein Foto und die Summe der erhaltenen Münzen; unter dem Anteil, den du für jede beendete Reise bekommst, folgen die Zeilen „Campingstimmung“, „Aktivitäten“, „Packliste“, „Kofferraum packen“ und „Wetter“, jeweils mit + und dem hinzugekommenen Wert. „Campingstimmung“ ergibt sich aus der Stimmung der aufgestellten Ausrüstung, „Aktivitäten“ aus den erledigten Aktivitäten, wobei Set-Aktivitäten nur bis zu zwei zählen. „Packliste“ richtet sich danach, wie viele Zeilen deine eingeladene Ausrüstung erfüllt hat.",
+        "Die Zeile „Kofferraum packen“ bringt nur dann Münzen, wenn der Kofferraum mit „Passt perfekt!“ gefüllt war. Die Zeile „Wetter“ hängt vom Wetter ab. Ein Camp im Regen oder Camp im Schnee bringt etwas; im Taifun bringt Zelt hält am meisten und Zelt zurückgeholt weniger, während Zelt weggeweht oder ein klarer Tag nichts bringen. Nach dem Ergebnis geht es weiter zur „Startseite“ oder in den „Ausrüstungsladen“."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "id": {
+      "title": "Apa saja yang masuk ke hasil perjalanan",
+      "summary": "Saat pagi tiba, perjalanan pun dihitung. Ini setiap baris di layar hasil.",
+      "alt": "Rancangan kisi bagasi dengan perlengkapan berkemah",
+      "body": [
+        "Begitu perkemahan memasuki Pagi, tombolnya berubah menjadi “Lihat hasil”. Ketuk, lalu layar “Hasil perjalanan” menampilkan sebuah foto dan total koin yang didapat lebih dulu; di bawah bagian yang selalu kamu terima saat menyelesaikan perjalanan, menyusul baris “Suasana”, “Aktivitas”, “Daftar perlengkapan”, “Isi bagasi”, dan “Cuaca”, masing-masing dengan tanda + dan nilai yang ditambahkan. “Suasana” berasal dari suasana perlengkapan yang diletakkan di perkemahan, dan “Aktivitas” dari aktivitas yang diselesaikan, tetapi aktivitas kit hanya dihitung sampai dua. “Daftar perlengkapan” mengikuti jumlah baris yang terisi oleh perlengkapan yang dibawa.",
+        "Baris “Isi bagasi” hanya menambah koin bila bagasi terisi sampai “Pas sekali!”. Baris “Cuaca” bergantung pada cuaca. Kemah saat hujan atau Kemah saat salju yang dilewati di tengah hujan atau salju menambah sedikit; saat topan, Tenda bertahan menambah paling banyak dan Tenda ditemukan menambah lebih sedikit, sedangkan Tenda tertiup angin atau hari yang cerah tidak menambah apa pun. Setelah melihat hasil, kamu keluar lewat “Beranda” atau “Toko perlengkapan”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "th": {
+      "title": "ผลทริปนับอะไรบ้าง",
+      "summary": "เมื่อถึงเช้า ทริปก็ถึงเวลาสรุป นี่คือทุกแถวในหน้าผลทริป",
+      "alt": "ภาพร่างช่องท้ายรถพร้อมอุปกรณ์ตั้งแคมป์",
+      "body": [
+        "เมื่อแคมป์เข้าสู่ช่วงเช้า ปุ่มจะเปลี่ยนเป็น “ดูผล” กดแล้วหน้า “ผลทริป” จะแสดงรูปหนึ่งใบและยอดรวมเหรียญที่ได้ก่อน ใต้ส่วนที่ได้ทุกครั้งเมื่อจบทริปจะตามด้วยแถว “บรรยากาศ” “กิจกรรม” “รายการอุปกรณ์” “จัดของท้ายรถ” และ “อากาศ” แต่ละแถวมีเครื่องหมาย + กับค่าที่เพิ่มเข้ามา “บรรยากาศ” มาจากบรรยากาศของอุปกรณ์ที่วางไว้ในแคมป์ “กิจกรรม” มาจากกิจกรรมที่ทำสำเร็จ แต่กิจกรรมจากชุดอุปกรณ์นับได้แค่สองอย่าง “รายการอุปกรณ์” ขึ้นกับจำนวนข้อที่อุปกรณ์ที่ขนไปทำให้ครบ",
+        "แถว “จัดของท้ายรถ” จะเพิ่มเฉพาะเมื่อจัดท้ายรถได้ “พอดีเป๊ะ!” แถว “อากาศ” เปลี่ยนไปตามอากาศ แคมป์กลางฝนหรือแคมป์กลางหิมะจะเพิ่มให้ระดับหนึ่ง ถ้าเจอไต้ฝุ่นแล้วเต็นท์ยังอยู่จะเพิ่มมากที่สุด ถ้าเก็บเต็นท์กลับมาแล้วจะเพิ่มน้อยกว่านั้น ส่วนเต็นท์ปลิวหรือวันฟ้าใสจะไม่เพิ่ม ดูผลเสร็จแล้วจะไปที่ “หน้าหลัก” หรือ “ร้านอุปกรณ์” ได้"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "vi": {
+      "title": "Kết quả chuyến đi tính những gì",
+      "summary": "Khi buổi sáng đến, chuyến đi được tổng kết. Đây là từng dòng trên màn hình kết quả.",
+      "alt": "Bản phác thảo màn hình xếp đồ cắm trại vào các ô trong cốp xe",
+      "body": [
+        "Khi khu cắm trại sang Buổi sáng, nút sẽ đổi thành “Xem kết quả”. Chạm vào, màn hình “Kết quả chuyến đi” hiện trước một tấm ảnh và tổng số xu nhận được; bên dưới phần luôn nhận được khi kết thúc chuyến đi là các dòng “Không khí trại”, “Hoạt động”, “Danh sách đồ”, “Xếp đồ vào cốp” và “Thời tiết”, mỗi dòng có dấu + và giá trị được cộng. “Không khí trại” đến từ không khí của đồ đặt ở khu cắm trại, “Hoạt động” đến từ các hoạt động đã làm xong, nhưng hoạt động của bộ dụng cụ chỉ tính tối đa hai. “Danh sách đồ” tùy vào số dòng mà đồ đã chất lên đáp ứng.",
+        "Dòng “Xếp đồ vào cốp” chỉ được cộng xu khi cốp được xếp “Vừa khít!”. Dòng “Thời tiết” thay đổi theo thời tiết. Cắm trại dưới mưa hay Cắm trại trong tuyết được cộng một phần; gặp bão, Lều đứng vững được cộng nhiều nhất, Đã tìm lại lều được cộng ít hơn, còn Lều bị thổi bay hay ngày trời quang thì không được cộng. Xem kết quả xong, bạn rời đi qua “Trang chủ” hoặc “Cửa hàng thiết bị”."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    },
+    "tr": {
+      "title": "Gezi sonuçlarına neler girer",
+      "summary": "Sabah olunca gezi hesaplanır. Sonuç ekranındaki her satırı tek tek anlattık.",
+      "alt": "Bagaj ızgarasına kamp malzemelerinin yerleştirildiği ekran taslağı",
+      "body": [
+        "Kamp alanında Sabah olunca düğme “Sonuçları gör” olur. Dokunduğunda “Gezi sonuçları” ekranı önce bir fotoğraf ve kazandığın jetonların toplamını gösterir; geziyi bitirince her zaman aldığın payın altında “Kamp havası”, “Etkinlikler”, “Kontrol listesi”, “Bagajı yerleştir” ve “Hava durumu” satırları gelir, her birinin yanında + ile eklenen değer yazar. “Kamp havası” kampa koyduğun malzemenin havasından, “Etkinlikler” tamamladığın etkinliklerden gelir; ancak set etkinlikleri en fazla iki tane sayılır. “Kontrol listesi”, yüklediğin malzemenin karşıladığı satır sayısına bağlıdır.",
+        "“Bagajı yerleştir” satırına yalnızca bagaj “Tam oturdu!” ile doldurulduğunda jeton eklenir. “Hava durumu” satırı havaya göre değişir. Yağmurda ya da karda geçen Yağmurda kamp ve Karda kamp biraz ekler; tayfunda Çadır dayandı en çok, Çadır bulundu daha az ekler, Çadır uçtu ya da açık bir gün ise hiçbir şey eklemez. Sonuçlara baktıktan sonra “Ana sayfa” ya da “Ekipman mağazası” ile çıkarsın."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-24"
+    }
+  },
+  "date": "2026-12-30",
+  "time": "15:40"
+}
