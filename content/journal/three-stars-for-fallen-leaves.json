@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "낙엽을 주울 땐 별 세 개를 톡톡",
+      "summary": "단풍은 한창인데 낙엽 줍기가 안 보인다면, 텐트 위쪽의 날씨부터 살펴보세요.",
+      "alt": "트렁크 캠핑 내부 빌드에서 태풍이 부는 낮, 숲 캠핑장에 놓인 텐트",
+      "body": [
+        "화면 속 텐트 뒤로 나무들이 주황빛으로 물들었어요. 그런데 날씨 표시를 보니 「태풍」이네요. 이런 날엔 「낙엽 줍기」가 나타나지 않아요. 다음 여행을 준비할 땐 계절을 「가을」로 두고 날씨만 「맑음」으로 바꿔 보세요.",
+        "캠핑장에 도착하면 낮이 지나기 전에 화면 아래쪽 버튼 줄을 옆으로 밀어 「낙엽 줍기」를 찾아보세요. 누르면 별 세 개가 나란히 나타납니다. 왼쪽부터 하나씩 톡톡 눌러 주세요."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "en": {
+      "title": "Three stars for a handful of leaves",
+      "summary": "The leaves have turned, but where’s “Collect leaves”? Check the weather above the tent.",
+      "alt": "A tent at Tentrunk’s forest campsite on a typhoon day in an internal build",
+      "body": [
+        "The trees behind the tent are bright orange. Look above them and you’ll see “Typhoon” on the weather display. That’s why you can’t collect leaves today. For your next trip, choose “Fall” for the season and “Clear” for the weather.",
+        "While it’s still daytime at camp, swipe along the bottom row of buttons until you find “Collect leaves” and give it a tap. Three stars will appear in a row. Tap them one at a time, from left to right."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "ja": {
+      "title": "星を三つタップして落ち葉拾い",
+      "summary": "木々はすっかり色づいたのに、落ち葉拾いが見当たらない。そんなときはテントの上の天気を見てみましょう。",
+      "alt": "『トランクキャンプ』の社内ビルドで、台風の昼に森のキャンプ場に張られたテント",
+      "body": [
+        "画面のテントの後ろは、一面オレンジ色です。でも、天気の表示は「台風」。こんな日は「落ち葉拾い」はお休みです。次の旅では、季節は「秋」のまま、天気を「晴れ」にしてみてください。",
+        "キャンプ場に着いたら、昼のうちに画面下のボタンの列を横にスワイプして「落ち葉拾い」をタップ。星が三つ並びます。左、真ん中、右の順に一つずつタップしましょう。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "zh-Hant": {
+      "title": "點三顆星，撿一把落葉",
+      "summary": "樹葉都變色了，怎麼找不到撿落葉的選項？先看看帳篷上方的天氣。",
+      "alt": "《Tentrunk》內部版本的森林營地，帳篷後方一片橘紅，畫面顯示時段為白天、天氣為颱風",
+      "body": [
+        "圖裡的帳篷後方一片橘紅。可惜這天颳颱風，沒辦法「撿落葉」。下次選季節和天氣時，保留「秋天」，把天氣換成「晴天」吧。",
+        "到了營地，趁白天橫向滑動畫面下方那排按鈕，點選「撿落葉」。三顆星會排成一列。先點左邊那顆，就能接著點中間那顆，最後再點右邊那顆。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "es": {
+      "title": "Tres estrellas para recoger hojas",
+      "summary": "Los árboles ya han cambiado de color. Si no ves «Recoger hojas», fíjate en el tiempo que indica la pantalla sobre la tienda.",
+      "alt": "Una tienda en el campamento del bosque durante un tifón, en una versión interna de Tentrunk",
+      "body": [
+        "En la imagen, los árboles detrás de la tienda se han teñido de naranja. Pero ese día hay un tifón y no aparece «Recoger hojas». Cuando prepares la próxima salida, deja «Otoño» como estación y elige «Despejado».",
+        "Cuando llegues al campamento, aprovecha que aún es de día. Desliza el dedo por la fila de botones de abajo y toca «Recoger hojas». Verás tres estrellas en fila. Tócalas una a una, de izquierda a derecha."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "pt-BR": {
+      "title": "Três estrelas para recolher folhas",
+      "summary": "As árvores já mudaram de cor, mas cadê a opção “Recolher folhas”? Confira o tempo indicado acima da barraca.",
+      "alt": "Uma barraca no acampamento da floresta em um dia de tufão, em uma versão interna de Tentrunk",
+      "body": [
+        "Na imagem, as árvores atrás da barraca estão todas alaranjadas. Só que nesse dia um tufão passa pelo acampamento e a opção “Recolher folhas” não aparece. Na próxima viagem, mantenha a estação “Outono” e escolha “Céu limpo”.",
+        "Ainda de dia, deslize o dedo pela fileira de botões na parte de baixo da tela e toque em “Recolher folhas”. Vão aparecer três estrelas lado a lado. Toque em uma de cada vez, da esquerda para a direita."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "fr": {
+      "title": "Trois étoiles pour ramasser des feuilles",
+      "summary": "Les arbres ont pris leurs couleurs d’automne, mais impossible de ramasser des feuilles ? Regardez la météo au-dessus de la tente.",
+      "alt": "Une tente au camping en forêt par un jour de typhon, dans une version interne de Tentrunk",
+      "body": [
+        "Sur l’image, les arbres derrière la tente sont tout orange. Mais un typhon traverse le camp, et l’option « Ramasser des feuilles » manque à l’appel. Pour la prochaine sortie, gardez « Automne » et choisissez « Dégagé » pour la météo.",
+        "Au camp, pendant la journée, faites défiler la rangée de boutons du bas et touchez « Ramasser des feuilles ». Trois étoiles apparaissent côte à côte. Touchez-les une à une, de gauche à droite."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "de": {
+      "title": "Drei Sterne zum Laubsammeln",
+      "summary": "Die Bäume sind schon bunt, aber die Option zum Laubsammeln fehlt? Schau dir die Wetteranzeige über dem Zelt an.",
+      "alt": "Ein Zelt auf dem Waldcampingplatz an einem Taifuntag in einem internen Build von Tentrunk",
+      "body": [
+        "Auf dem Bild leuchten die Bäume hinter dem Zelt orange. An diesem Tag fegt allerdings ein Taifun über den Platz. Deshalb fehlt „Laub sammeln“. Lass bei der nächsten Reise die Jahreszeit auf „Herbst“ und wähle beim Wetter „Klar“.",
+        "Wische tagsüber auf dem Campingplatz durch die untere Reihe der Schaltflächen und tippe auf „Laub sammeln“. Drei Sterne erscheinen nebeneinander. Tippe auf den linken Stern. Jetzt kannst du den mittleren antippen und zum Schluss den rechten."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "id": {
+      "title": "Tiga bintang untuk mengumpulkan daun",
+      "summary": "Daun sudah berubah warna, tapi tombol “Kumpulkan daun” belum terlihat? Coba cek cuaca yang tertera di atas tenda.",
+      "alt": "Tenda di perkemahan hutan saat topan pada siang hari di versi uji internal Tentrunk",
+      "body": [
+        "Di gambar ini, pepohonan di belakang tenda sudah berwarna jingga. Sayangnya, hari itu ada topan sehingga “Kumpulkan daun” tidak muncul. Saat memilih musim dan cuaca untuk perjalanan berikutnya, biarkan musimnya tetap “Gugur” dan pilih “Cerah”.",
+        "Selagi masih siang di perkemahan, geser deretan tombol di bagian bawah layar lalu ketuk “Kumpulkan daun”. Tiga bintang akan muncul berjajar. Ketuk satu per satu dari kiri ke kanan."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "th": {
+      "title": "แตะดาวสามดวงเพื่อเก็บใบไม้",
+      "summary": "ใบไม้เปลี่ยนสีแล้ว แต่หาปุ่มเก็บใบไม้ไม่เจอหรือเปล่า ลองดูสภาพอากาศเหนือเต็นท์สิ",
+      "alt": "เต็นท์ในลานตั้งแคมป์กลางป่าช่วงกลางวันขณะมีพายุไต้ฝุ่น ในเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "ในภาพนี้ ต้นไม้หลังเต็นท์เปลี่ยนเป็นสีส้มไปหมดแล้ว แต่วันนั้นมีพายุไต้ฝุ่นเลยไม่มีปุ่ม “เก็บใบไม้” ทริปหน้าตอนเลือกฤดูกับสภาพอากาศ ให้คงฤดู “ใบไม้ร่วง” ไว้แล้วเลือก “ฟ้าใส”",
+        "พอถึงลานแคมป์ตอนกลางวัน ให้ปัดแถวปุ่มด้านล่างไปด้านข้าง แล้วแตะ “เก็บใบไม้” จะเห็นดาวสามดวงเรียงกันอยู่ แตะดาวดวงซ้ายก่อน แล้วจะเลือกดวงกลางได้ แตะดวงกลางแล้วปิดท้ายด้วยดวงขวา"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "vi": {
+      "title": "Chạm ba ngôi sao để nhặt lá rụng",
+      "summary": "Lá đã chuyển màu mà vẫn chưa thấy nút nhặt lá? Hãy xem thời tiết ở phía trên lều.",
+      "alt": "Chiếc lều giữa rừng cây lá vàng cam vào một ngày có bão trong bản thử nghiệm nội bộ của Tentrunk.",
+      "body": [
+        "Trong ảnh, hàng cây sau lều đã ngả màu cam. Hôm ấy có bão nên nút “Nhặt lá rụng” không xuất hiện. Lần tới, khi chọn mùa và thời tiết, hãy giữ nguyên mùa “Thu” và chọn “Trời quang”.",
+        "Khi trời còn sáng, hãy vuốt ngang hàng nút phía dưới màn hình khu cắm trại rồi chạm vào “Nhặt lá rụng”. Ba ngôi sao sẽ hiện ra thành một hàng. Hãy chạm lần lượt vào từng ngôi sao từ trái sang phải."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "tr": {
+      "title": "Yaprak toplamak için üç yıldıza dokun",
+      "summary": "Ağaçlar renk değiştirmiş ama yaprak toplama seçeneği görünmüyor mu? Çadırın üstündeki hava durumuna bir bak.",
+      "alt": "Tentrunk’ın dahili test sürümünde tayfunlu bir günde orman kampındaki çadır ve arkasındaki turuncu ağaçlar",
+      "body": [
+        "Resimde çadırın arkasındaki ağaçlar turuncuya bürünmüş. Ama o gün kampta tayfun olduğu için “Yaprak topla” seçeneği çıkmıyor. Bir sonraki gezide mevsimi “Sonbahar” olarak bırakıp hava durumunu “Açık” olarak ayarla.",
+        "Kampta henüz gündüzken alttaki düğme sırasını yana kaydırıp “Yaprak topla” seçeneğine dokun. Yan yana üç yıldız göreceksin. Soldakine dokununca ortadaki yıldız etkinleşir. Şimdi ortadakine, son olarak da sağdakine dokun."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    }
+  },
+  "date": "2026-12-31",
+  "time": "17:40"
+}
