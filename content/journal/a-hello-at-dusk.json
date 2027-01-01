@@ -1,0 +1,140 @@
+{
+  "image": "journal-camp.webp",
+  "image_height": 979,
+  "editions": {
+    "ko": {
+      "title": "도토리에게는 낮에, 이웃에게는 저녁에",
+      "summary": "두 대화를 언제 나눌지는 자유예요. 이번엔 도토리에게 먼저 인사하고, 이웃과의 수다는 저녁까지 아껴 볼까요?",
+      "alt": "트렁크 캠핑 내부 빌드의 숲 캠핑장. 태풍이 부는 낮, 텐트 왼쪽 아래에 작은 도토리가 보입니다.",
+      "body": [
+        "화면 속 텐트 왼쪽 아래에 꼬마 도토리가 보이나요? 이번엔 낮에 화면 아래쪽의 「도토리랑 대화」를 눌러 보세요. 도토리가 좋은 캠핑 자리를 찾았대요. 「닫기」를 누르고 이웃과의 수다는 저녁까지 아껴 둡니다.",
+        "저녁이 되면 같은 줄에서 「지나가는 이웃과 수다」를 눌러 보세요. “캠핑하기 좋은 날이네요!” 비 오는 날에도 인사는 똑같아요. 그럴 땐 이웃도 빗소리를 좋아하나 싶어집니다."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "en": {
+      "title": "A daytime chat with Dotori and a hello at dusk",
+      "summary": "You choose when to start each chat. Try greeting Dotori when you arrive and saving a chat with the neighbor for dusk.",
+      "alt": "Little Dotori below and to the left of the tent at the forest campsite in an internal build of Tentrunk. The screen shows “Day” and “Typhoon” above the tent.",
+      "body": [
+        "Can you spot little Dotori down to the left of the tent in the picture? When you see “Talk to Dotori” at the bottom of the campsite screen, give it a tap. Dotori has found a good spot to camp. Tap “Close” and save your chat with the neighbor for later.",
+        "Come evening, tap “Chat with a neighbor” in that same row. “It's a good day for camping!” The greeting is the same even on a rainy evening. It makes me wonder if the neighbor likes the sound of rain, too."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "ja": {
+      "title": "昼はドトリに、夕方はお隣さんにごあいさつ",
+      "summary": "どちらにいつ話しかけるかは自由です。今回は昼にドトリと、夕方にお隣さんと話してみませんか。",
+      "alt": "『トランクキャンプ』の社内ビルド。台風の日の昼、森のキャンプ場のテントの左下に小さなドトリがいます。",
+      "body": [
+        "写真のテントの左下に、小さなドトリが見えますか？ キャンプ画面の下に「ドトリと話す」があったらタップ。いいキャンプ場所を見つけたそうです。「閉じる」を押して、お隣さんとのおしゃべりは夕方まで取っておきましょう。",
+        "夕方になったら、同じ列の「お隣さんとおしゃべり」をタップ。「キャンプ日和だね！」雨の夕方でもあいさつは同じです。お隣さんも雨音が好きなのかな、と思えてきます。"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "zh-Hant": {
+      "title": "白天找多托里，傍晚和鄰居打招呼",
+      "summary": "想什麼時候聊天，就由你決定。這回不妨白天先找多托里，傍晚再向鄰居打聲招呼。",
+      "alt": "《Tentrunk》內部版本的森林營地，帳篷左下方有小小的多托里。畫面顯示時段為白天、天氣為颱風。",
+      "body": [
+        "看到圖裡帳篷左下方小小的多托里了嗎？營地畫面下方有「和多托里說話」時，點一下試試。原來多托里找到了一處好營地。按下「關閉」，先把和鄰居聊天的機會留到傍晚。",
+        "到了傍晚，點一下同一排的「和鄰居聊天」。「今天適合露營！」就算下雨，鄰居也會這樣打招呼。這時我總會想，鄰居是不是也喜歡聽雨聲呢？"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "es": {
+      "title": "Una charla con Dotori y un saludo al atardecer",
+      "summary": "Tú eliges cuándo saludar a cada uno. Prueba a hablar con Dotori al llegar y deja la charla con el vecino para el atardecer.",
+      "alt": "Dotori aparece abajo a la izquierda de la tienda en el campamento del bosque, de día y en pleno tifón. Captura de una versión interna de Tentrunk.",
+      "body": [
+        "¿Ves a Dotori en la imagen, abajo a la izquierda de la tienda? Cuando aparezca «Hablar con Dotori» al pie de la pantalla del campamento, toca el botón. Dotori ha encontrado un buen sitio para acampar. Toca «Cerrar» y deja la charla con el vecino para más tarde.",
+        "Al atardecer, toca «Charlar con un vecino» en la misma fila. «¡Qué buen día para acampar!» El saludo es el mismo aunque llueva. Entonces me pregunto si al vecino también le gusta escuchar la lluvia."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "pt-BR": {
+      "title": "Um papo com Dotori e um alô ao entardecer",
+      "summary": "Você escolhe quando falar com cada um. Que tal dar um oi ao Dotori na chegada e deixar o papo com o vizinho para o entardecer?",
+      "alt": "Dotori à esquerda e um pouco abaixo da barraca no acampamento da floresta, em um dia de tufão. Imagem de uma versão interna de Tentrunk.",
+      "body": [
+        "Consegue ver o Dotori ali embaixo, à esquerda da barraca na imagem? Quando aparecer “Conversar com Dotori” na parte de baixo da tela do acampamento, toque no botão. Dotori achou um bom lugar para acampar. Toque em “Fechar” e deixe o papo com o vizinho para depois.",
+        "Ao entardecer, toque em “Bater papo com um vizinho” na mesma fileira. “Que dia bom para acampar!” Mesmo quando chove, o cumprimento é o mesmo. Fico pensando se o vizinho também gosta do barulhinho da chuva."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "fr": {
+      "title": "Un mot à Dotori, un bonsoir au voisin",
+      "summary": "À vous de choisir le moment de chaque conversation. Et si vous saluiez Dotori à l’arrivée et le voisin à la tombée du jour ?",
+      "alt": "Le petit Dotori en bas à gauche de la tente au camping en forêt, un jour de typhon. Capture d’une version interne de Tentrunk.",
+      "body": [
+        "Vous voyez le petit Dotori en bas à gauche de la tente sur l’image ? Quand « Parler avec Dotori » apparaît en bas de l’écran du camping, touchez ce bouton. Dotori a trouvé un bel endroit où camper. Touchez « Fermer » et réservez votre conversation avec le voisin pour plus tard.",
+        "Le soir venu, touchez « Bavarder avec un voisin » dans la même rangée. « Quelle belle journée pour camper ! » Même quand il pleut, le voisin me salue de la même façon. Je me demande alors si lui aussi aime le bruit de la pluie."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "de": {
+      "title": "Erst ein Hallo an Dotori, abends ein Plausch nebenan",
+      "summary": "Wann du mit wem plauderst, entscheidest du. Wie wäre es, wenn du bei der Ankunft Dotori begrüßt und abends mit den Nachbarn plauderst?",
+      "alt": "Der kleine Dotori links unterhalb des Zelts auf dem Waldcampingplatz an einem Taifuntag. Aufnahme aus einer internen Version von Tentrunk.",
+      "body": [
+        "Entdeckst du den kleinen Dotori links unten neben dem Zelt? Tippe tagsüber am unteren Bildschirmrand auf „Mit Dotori sprechen“. Dotori hat einen guten Zeltplatz gefunden. Tippe auf „Schließen“ und heb dir den Plausch mit den Nachbarn für später auf.",
+        "Tippe am Abend in derselben Reihe auf „Mit Nachbarn plaudern“. „Heute ist ein guter Tag zum Campen!“ So begrüßen mich die Nachbarn auch bei Regen. Dann frage ich mich, ob sie auch so gern dem Regen lauschen."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "id": {
+      "title": "Sapa Dotori siang hari, ngobrol dengan tetangga saat senja",
+      "summary": "Kamu bebas memilih waktu untuk mengobrol. Coba sapa Dotori saat tiba di perkemahan dan ajak tetangga mengobrol saat senja.",
+      "alt": "Dotori kecil di sebelah kiri bawah tenda di perkemahan hutan pada siang hari saat topan melanda. Cuplikan versi uji internal Tentrunk.",
+      "body": [
+        "Kelihatan Dotori yang mungil di sebelah kiri bawah tenda dalam gambar? Saat muncul tombol “Bicara dengan Dotori” di bagian bawah layar perkemahan, coba ketuk. Rupanya Dotori menemukan tempat yang bagus untuk berkemah. Ketuk “Tutup” dan simpan obrolan dengan tetangga untuk nanti.",
+        "Saat senja, ketuk “Mengobrol dengan tetangga” di deretan tombol yang sama. “Hari yang bagus untuk berkemah!” Meski hujan, sapaannya tetap sama. Aku jadi penasaran, apa tetangga juga suka mendengarkan rintik hujan?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "th": {
+      "title": "ทักโดโทริตอนกลางวัน คุยกับเพื่อนข้างแคมป์ตอนเย็น",
+      "summary": "เลือกได้เลยว่าจะทักใครตอนไหน ลองทักโดโทริเมื่อมาถึงลานแคมป์ แล้วค่อยคุยกับเพื่อนข้างแคมป์ตอนเย็นดูไหม",
+      "alt": "โดโทริอยู่ทางซ้ายล่างของเต็นท์ในลานแคมป์กลางป่าตอนกลางวันที่มีพายุไต้ฝุ่น ภาพจากเวอร์ชันทดสอบภายในของ Tentrunk",
+      "body": [
+        "เห็นโดโทริตัวเล็ก ๆ ตรงมุมซ้ายล่างของเต็นท์ในภาพไหม ถ้าเห็นปุ่ม “คุยกับโดโทริ” ด้านล่างของหน้าลานแคมป์ ลองแตะดูสิ โดโทริเจอจุดตั้งแคมป์ดี ๆ แล้ว แตะ “ปิด” แล้วเก็บเรื่องคุยกับเพื่อนข้างแคมป์ไว้ก่อน",
+        "พอตกเย็น ให้แตะ “คุยกับเพื่อนข้างแคมป์” ในแถวเดิม “วันนี้เหมาะกับการตั้งแคมป์จัง!” แม้ในวันที่ฝนตกก็ยังทักกันแบบนี้ เลยอดสงสัยไม่ได้ว่าเพื่อนข้างแคมป์ชอบฟังเสียงฝนเหมือนกันหรือเปล่า"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "vi": {
+      "title": "Ban ngày chào Dotori, chiều tối trò chuyện với hàng xóm",
+      "summary": "Bạn có thể tự chọn lúc trò chuyện với từng người. Lần này, hãy chào Dotori khi vừa đến và để dành cuộc trò chuyện với hàng xóm đến chiều tối.",
+      "alt": "Dotori bé xíu ở phía dưới, bên trái chiếc lều trong khu cắm trại giữa rừng. Cảnh ban ngày có bão trong bản thử nghiệm nội bộ của Tentrunk.",
+      "body": [
+        "Bạn có thấy Dotori bé xíu ở phía dưới, bên trái chiếc lều trong ảnh không? Hãy chạm vào “Trò chuyện với Dotori” ở cuối màn hình khu cắm trại. Hóa ra Dotori đã tìm được một chỗ cắm trại đẹp. Chạm vào “Đóng” và để dành cuộc trò chuyện với hàng xóm đến chiều tối.",
+        "Đến chiều tối, hãy chạm vào “Tán gẫu với hàng xóm” trong cùng hàng nút ấy. “Hôm nay thật hợp để cắm trại!” Dù trời mưa, lời chào vẫn thế. Tôi tự hỏi liệu người hàng xóm cũng thích nghe tiếng mưa rơi như mình không."
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "tr": {
+      "title": "Gündüz Dotori’ye merhaba, akşam komşuyla sohbet",
+      "summary": "Kime ne zaman selam vereceğin sana kalmış. Bu kez kampa varınca Dotori’ye selam verip komşuyla sohbeti akşama saklamaya ne dersin?",
+      "alt": "Tentrunk’ın dahili test sürümünde tayfunlu bir günde orman kampı. Minik Dotori çadırın sol alt tarafında.",
+      "body": [
+        "Resimde çadırın sol alt tarafındaki minik Dotori’yi görebiliyor musun? Kamp ekranının altında “Dotori ile konuş” düğmesini görünce dokun. Meğer Dotori kamp kurmak için güzel bir yer bulmuş. “Kapat” düğmesine dokun ve komşuyla sohbeti sonraya bırak.",
+        "Akşam olunca aynı sıradaki “Komşuyla sohbet et” düğmesine dokun. “Kamp için harika bir gün!” Yağmur yağsa da komşu aynı sözlerle selam veriyor. O zaman düşünüyorum da acaba o da yağmur sesini seviyor mu?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    }
+  },
+  "date": "2027-01-01",
+  "time": "15:55"
+}
