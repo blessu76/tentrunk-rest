@@ -1,0 +1,140 @@
+{
+  "image": "camp-preview.webp",
+  "image_height": 975,
+  "editions": {
+    "ko": {
+      "title": "은하수를 본 자리에서 맞는 아침",
+      "summary": "밤에서 아침으로 넘어갈 때, 산등성이 위 하늘이 어떤 빛으로 바뀌는지 살펴보세요.",
+      "alt": "단풍 든 숲 캠핑장의 저녁, 흰 벨텐트 옆 화로에 불이 피어 있고 두 사람이 앉아 있는 캠핑장 화면 시안",
+      "body": [
+        "여행을 준비할 때 장소는 「산」, 날씨는 「맑음」으로 골라 보세요. 캠핑장에 밤이 오면 「은하수 보기」를 누르고 막대가 찰 때까지 기다립니다. 다시 캠핑장이 보이면 산등성이 위로 보이는 밤하늘 한쪽을 눈에 담아 두세요.",
+        "이제 「다음」을 눌러 아침으로 넘어가세요. 「일출 보기」를 누르고 막대가 다 차면 어젯밤에 봐 둔 자리를 다시 찾아보세요. 그새 하늘이 무슨 빛으로 바뀌었나요?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "en": {
+      "title": "From the Milky Way to sunrise",
+      "summary": "Pick a patch of sky above the hills and see how its color changes from night to morning.",
+      "alt": "Campsite screen concept: an autumn forest campsite in the evening, with a fire lit beside a bell tent",
+      "body": [
+        "For your next trip, choose “Forest” for the place and “Clear” for the weather. At night, tap “See the Milky Way” and wait for the bar to fill. Once you’re back at camp, pick out a patch of sky just above the hills.",
+        "Tap “Next” to move on to morning. Tap “Watch the sunrise” and wait for the bar to fill again. Now look for that same patch of sky. What color is it this morning?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "ja": {
+      "title": "天の川を眺めた場所で迎える朝",
+      "summary": "夜から朝へ。山の稜線のすぐ上で、空がどんな色に変わるか見てみましょう。",
+      "alt": "紅葉した森のキャンプ場の夕方、白いベルテントのそばの焚き火台に火がともり、二人が座っているキャンプ場の画面案",
+      "body": [
+        "旅の準備で、場所は「森」、天気は「晴れ」を選びます。キャンプ場で夜になったら「天の川を見る」をタップ。バーがいっぱいになってキャンプ場の画面に戻ったら、山の稜線のすぐ上に見える夜空の一角を覚えておきましょう。",
+        "「次へ」を押すと朝になります。「朝日を見る」をタップして、バーがいっぱいになったら、昨夜と同じところを探してみてください。空は何色に変わりましたか？"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "zh-Hant": {
+      "title": "在看銀河的地方迎接日出",
+      "summary": "從夜晚到早晨，看看山稜線上方那片天空換了什麼顏色。",
+      "alt": "楓紅森林營地的傍晚，白色鐘形帳旁的焚火台燃著火，兩個人坐在一旁的營地畫面設計稿",
+      "body": [
+        "準備出發時，地點選「森林」，天氣選「晴天」。營地入夜後，點選「看銀河」，等進度條跑完。回到營地畫面後，記住山稜線上方的一小片夜空。",
+        "按「下一步」來到早晨。點選「看日出」，等進度條跑完，再找找昨晚那片天空。現在變成什麼顏色了呢？"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "es": {
+      "title": "De la Vía Láctea al amanecer",
+      "summary": "Elige un trocito de cielo sobre las montañas y fíjate en cómo cambia de color de la noche a la mañana.",
+      "alt": "Boceto de pantalla del campamento: un bosque otoñal al atardecer, con fuego encendido junto a una tienda campana",
+      "body": [
+        "Al preparar el viaje, elige «Bosque» como destino y «Despejado» para el tiempo. Cuando se haga de noche en el campamento, toca «Ver la Vía Láctea» y espera a que se llene la barra. De vuelta en el campamento, fíjate en un trocito de cielo justo por encima de las montañas.",
+        "Toca «Siguiente» para pasar a la mañana. Toca «Ver el amanecer» y, cuando se llene la barra, busca ese mismo trocito de cielo. ¿De qué color es ahora?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "pt-BR": {
+      "title": "Da Via Láctea ao nascer do sol",
+      "summary": "Escolha um pedacinho do céu acima dos morros e repare na mudança de cor da noite para a manhã.",
+      "alt": "Esboço da tela do acampamento: uma floresta de outono ao entardecer, com fogo aceso ao lado de uma barraca sino",
+      "body": [
+        "Ao preparar a viagem, escolha “Floresta” como destino e “Céu limpo” para o clima. Quando anoitecer no acampamento, toque em “Ver a Via Láctea” e espere a barra encher. De volta à tela do acampamento, escolha um pedacinho do céu logo acima dos morros.",
+        "Toque em “Próximo” para passar para a manhã. Toque em “Ver o nascer do sol” e, quando a barra encher, procure aquele mesmo pedacinho do céu. De que cor ele está agora?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "fr": {
+      "title": "De la Voie lactée au lever du soleil",
+      "summary": "Choisissez un coin de ciel au-dessus des collines et observez comme sa couleur change entre la nuit et le matin.",
+      "alt": "Maquette de l’écran du camping : une forêt d’automne en soirée, avec un feu allumé près d’une tente cloche",
+      "body": [
+        "En préparant votre voyage, choisissez « Forêt » pour le lieu et « Dégagé » pour la météo. À la nuit tombée, touchez « Voir la Voie lactée » et attendez que la barre se remplisse. De retour au camp, repérez un petit coin de ciel juste au-dessus des collines.",
+        "Touchez « Suivant » pour passer au matin, puis « Regarder le lever du soleil ». Une fois la barre remplie, retrouvez ce même coin de ciel. De quelle couleur est-il maintenant ?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "de": {
+      "title": "Von der Milchstraße bis zum Sonnenaufgang",
+      "summary": "Such dir ein Stück Himmel über den Hügeln aus und achte darauf, wie sich seine Farbe bis zum Morgen verändert.",
+      "alt": "Entwurf des Campingplatz-Bildschirms: ein herbstlicher Wald am Abend, mit brennendem Feuer neben einem Glockenzelt",
+      "body": [
+        "Wähle bei der Reiseplanung als Ort „Wald“ und beim Wetter „Klar“. Tippe nachts auf „Milchstraße ansehen“ und warte, bis der Balken voll ist. Wenn du den Zeltplatz wieder siehst, merk dir ein Stück Nachthimmel direkt über den Hügeln.",
+        "Mit „Weiter“ beginnt der Morgen. Tippe auf „Sonnenaufgang ansehen“. Sobald der Balken voll ist, such dir dieselbe Stelle am Himmel wie in der Nacht. Welche Farbe hat der Himmel dort jetzt?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "id": {
+      "title": "Dari Bima Sakti hingga matahari terbit",
+      "summary": "Pilih sepetak langit di atas perbukitan dan perhatikan perubahan warnanya dari malam hingga pagi.",
+      "alt": "Rancangan layar perkemahan: hutan musim gugur saat petang, dengan api menyala di samping tenda lonceng",
+      "body": [
+        "Saat menyiapkan perjalanan, pilih “Hutan” untuk lokasi dan “Cerah” untuk cuaca. Begitu malam tiba di perkemahan, ketuk “Lihat Bima Sakti” dan tunggu sampai bilah terisi penuh. Saat layar perkemahan muncul kembali, ingat baik-baik sepetak langit malam tepat di atas perbukitan.",
+        "Ketuk “Berikutnya” untuk beralih ke pagi hari. Ketuk “Lihat matahari terbit” dan tunggu sampai bilah terisi penuh. Coba cari lagi bagian langit yang kamu lihat semalam. Sekarang warnanya apa?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "th": {
+      "title": "จากทางช้างเผือกถึงแสงแรกของวัน",
+      "summary": "ลองเลือกท้องฟ้าสักมุมเหนือแนวเขา แล้วสังเกตว่าสีเปลี่ยนไปอย่างไรจากกลางคืนถึงตอนเช้า",
+      "alt": "ภาพร่างหน้าลานแคมป์: ป่าใบไม้เปลี่ยนสีตอนเย็น มีไฟลุกในเตาไฟข้างเต็นท์ทรงกระดิ่งสีขาว และมีสองคนนั่งอยู่",
+      "body": [
+        "ตอนเตรียมทริป ลองเลือกสถานที่เป็น “ป่า” และสภาพอากาศเป็น “ฟ้าใส” พอตกกลางคืนที่ลานแคมป์ ให้แตะ “ดูทางช้างเผือก” แล้วรอจนแถบเต็ม เมื่อกลับมาที่หน้าลานแคมป์ ลองจำท้องฟ้ายามค่ำคืนสักมุมเหนือแนวเขาไว้",
+        "แตะ “ถัดไป” เพื่อไปยังช่วงเช้า แล้วแตะ “ดูพระอาทิตย์ขึ้น” พอแถบเต็ม ลองมองหาท้องฟ้ามุมเดียวกับเมื่อคืน ตอนนี้ท้องฟ้าตรงนั้นเปลี่ยนเป็นสีอะไรแล้วนะ"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "vi": {
+      "title": "Từ Dải Ngân Hà đến bình minh",
+      "summary": "Chọn một khoảng trời phía trên dãy núi rồi để ý xem màu trời thay đổi thế nào từ đêm sang sáng.",
+      "alt": "Bản phác thảo màn hình khu cắm trại: rừng thu lúc chiều tối, lửa cháy trong bếp lửa cạnh chiếc lều chuông màu trắng, có hai người ngồi bên cạnh",
+      "body": [
+        "Khi chuẩn bị chuyến đi, hãy chọn “Rừng” làm điểm đến và “Trời quang” cho mục thời tiết. Khi màn đêm buông xuống khu cắm trại, chạm vào “Ngắm Dải Ngân Hà” rồi đợi thanh tiến trình đầy. Khi màn hình khu cắm trại hiện trở lại, hãy ghi nhớ một khoảng trời đêm ngay phía trên dãy núi.",
+        "Chạm vào “Tiếp theo” để chuyển sang buổi sáng rồi chọn “Ngắm bình minh”. Khi thanh tiến trình đã đầy, hãy tìm lại khoảng trời đêm qua bạn đã ngắm. Bây giờ khoảng trời ấy có màu gì?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    },
+    "tr": {
+      "title": "Samanyolu’ndan gün doğumuna",
+      "summary": "Tepelerin hemen üzerinde gökyüzünün bir köşesini seç ve geceden sabaha renginin nasıl değiştiğine bak.",
+      "alt": "Kamp alanı ekran taslağı: akşamüstü sonbahar ormanı, beyaz çan çadırın yanında yanan bir ateş",
+      "body": [
+        "Geziye hazırlanırken yer olarak “Orman”, hava durumu olarak “Açık” seç. Kampta gece olunca “Samanyolu’nu izle” düğmesine dokun ve çubuğun dolmasını bekle. Kamp ekranına döndüğünde tepelerin hemen üzerinde gökyüzünün bir köşesini gözüne kestir.",
+        "Sabaha geçmek için “İleri” düğmesine, ardından “Gün doğumunu izle” düğmesine dokun. Çubuk dolunca gökyüzünde dün gece baktığın yeri tekrar bul. Şimdi ne renk?"
+      ],
+      "copy_review": "iris",
+      "copy_review_date": "2026-12-30"
+    }
+  },
+  "date": "2027-01-02",
+  "time": "14:56"
+}
